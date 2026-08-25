@@ -1,6 +1,6 @@
 /* Electric Blueprint × Quantum Bolt: compact mission-control hero preserving the live countdown, six-tool carousel, status rail, conversion actions, and topic strip. */
-import { useEffect, useState } from "react";
-import { Download, Zap } from "lucide-react";
+import { useEffect, useState, type CSSProperties } from "react";
+import { BookOpen, CalendarDays, Download, Film, FolderOpen, Zap } from "lucide-react";
 import ClassCountdown from "@/components/ClassCountdown";
 import HeroCarousel, { AI_TOOL_LOGOS } from "@/components/HeroCarousel";
 import { PDF_URLS, TOPIC_PAGES } from "@/lib/constants";
@@ -13,6 +13,49 @@ const statusCards = [
   { label: "ACTIVE PRODUCERS", value: "11,000+", color: "oklch(0.62 0.18 280)", icon: "👥" },
   { label: "NETWORK STRENGTH", value: "98.7%", color: "oklch(0.78 0.14 75)", icon: "🌐" },
   { label: "AI TOOLS READY", value: "5 FREE", color: "oklch(0.68 0.15 240)", icon: "🤖" },
+];
+
+const resourceLinks = [
+  {
+    label: "Docs",
+    ariaLabel: "Open AI Leverage Lab Google Drive documents",
+    href: "https://drive.google.com/drive/folders/1tR2fmwFxFq9xd3RYwWYO3OJdZ07YMojA?usp=sharing",
+    icon: FolderOpen,
+    color: "#F4C542",
+    external: true,
+  },
+  {
+    label: "Film",
+    ariaLabel: "Watch the AI Era film",
+    href: "/ai-era/",
+    icon: Film,
+    color: "#00E7E0",
+    external: false,
+  },
+  {
+    label: "Genie Team",
+    ariaLabel: "Open the AI Genie Team",
+    href: "/genies/",
+    icon: Zap,
+    color: "#63A7FF",
+    external: false,
+  },
+  {
+    label: "Library",
+    ariaLabel: "Explore the AI Leverage Lab field guide library",
+    href: "https://dbrlibrary.com/aileveragelab/",
+    icon: BookOpen,
+    color: "#55E6CA",
+    external: true,
+  },
+  {
+    label: "Agenda",
+    ariaLabel: "View the AI Learning Lab class agenda",
+    href: "/agenda/#overview",
+    icon: CalendarDays,
+    color: "#9B8CFF",
+    external: false,
+  },
 ];
 
 export default function HeroSection() {
@@ -136,49 +179,39 @@ export default function HeroSection() {
                 12-week live training for independent producers. <strong style={{ color: "#EAFBFF" }}>USE AI</strong> to prospect more, follow up better, and automate the busywork. <span style={{ color: "#F4C542", fontWeight: 600 }}>No coding. Just more business.</span>
               </p>
 
-              <div className="dbr-genie-action-row flex flex-wrap justify-center gap-2 md:justify-start">
+              <div className="flex flex-col items-center gap-2 md:items-start">
                 <a
                   href="https://myhumanos.pro/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="rounded-full px-5 py-2.5 font-bold transition-all duration-200"
+                  className="rounded-full px-5 py-2.5 font-bold transition-all duration-200 hover:scale-[1.04]"
                   style={{ background: "#00E7E0", color: "#03090D", fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(0.78rem, 1.3vw, 0.88rem)", boxShadow: "0 0 24px rgba(0,231,224,0.28)" }}
                 >
                   Human Intelligence Operating System →
                 </a>
-                <a
-                  href="https://drive.google.com/drive/folders/1tR2fmwFxFq9xd3RYwWYO3OJdZ07YMojA?usp=sharing"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-1.5 rounded-full px-4 py-2.5 font-bold transition-all duration-200"
-                  style={{ background: "rgba(244,197,66,0.1)", color: "#F4C542", border: "1px solid rgba(244,197,66,0.35)", fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(0.78rem, 1.3vw, 0.88rem)" }}
-                >
-                  <Download size={13} /> Google Drive Docs
-                </a>
-                <a
-                  href="https://zoom.dreamsresources.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-full px-4 py-2.5 font-bold transition-all duration-200"
-                  style={{ background: "transparent", color: "oklch(0.55 0.04 175)", border: "1px solid oklch(0.78 0.15 175 / 0.18)", fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(0.78rem, 1.3vw, 0.88rem)" }}
-                >
-                  Zoom Link
-                </a>
-                <a
-                  href="/genies/"
-                  className="dbr-genie-hero-link inline-flex items-center gap-1.5 rounded-full px-4 py-2.5 font-bold transition-all duration-200"
-                  aria-label="Open AI Genie Team"
-                  style={{
-                    background: "linear-gradient(135deg, rgba(42,140,255,0.14), rgba(0,231,224,0.07))",
-                    color: "#8DF3EF",
-                    border: "1px solid rgba(42,140,255,0.34)",
-                    boxShadow: "inset 0 0 18px rgba(42,140,255,0.05)",
-                    fontFamily: "'Space Grotesk', sans-serif",
-                    fontSize: "clamp(0.78rem, 1.3vw, 0.88rem)",
-                  }}
-                >
-                  AI Genie Team <Zap size={14} style={{ color: "#F4C542" }} aria-hidden="true" />
-                </a>
+
+                <nav className="hero-resource-dock" aria-label="AI Leverage Lab resources">
+                  <span className="hero-resource-dock__label" aria-hidden="true">Resources</span>
+                  <div className="hero-resource-dock__scroller">
+                    {resourceLinks.map((resource) => {
+                      const Icon = resource.icon;
+                      return (
+                        <a
+                          key={resource.label}
+                          href={resource.href}
+                          target={resource.external ? "_blank" : undefined}
+                          rel={resource.external ? "noopener noreferrer" : undefined}
+                          aria-label={resource.ariaLabel}
+                          className="hero-resource-dock__link"
+                          style={{ "--resource-color": resource.color } as CSSProperties}
+                        >
+                          <Icon size={14} strokeWidth={2} aria-hidden="true" />
+                          <span>{resource.label}</span>
+                        </a>
+                      );
+                    })}
+                  </div>
+                </nav>
               </div>
 
               <div className="mt-4 lg:hidden">

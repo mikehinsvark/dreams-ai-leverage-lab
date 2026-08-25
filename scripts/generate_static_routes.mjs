@@ -308,7 +308,7 @@ function preserveCoreScripts(html) {
 
 function normalizeInternalRouteLinks(html) {
   return html.replace(
-    /href=(["'])\/(curriculum|faq|tool-stack|genies|savemyseat|whileyousleep|bundle)(?:\/)?(?=[?#]|\1)/gi,
+    /href=(["'])\/(curriculum|faq|tool-stack|genies|savemyseat|whileyousleep|bundle|agenda|ai-era)(?:\/)?(?=[?#]|\1)/gi,
     (_match, quote, route) => `href=${quote}/${route}/`,
   );
 }
@@ -451,6 +451,8 @@ const sitemapEntries = [
   { path: "", changefreq: "weekly", priority: "1.0" },
   { path: "savemyseat", changefreq: "weekly", priority: "1.0" },
   { path: "whileyousleep", changefreq: "monthly", priority: "0.9" },
+  { path: "agenda", changefreq: "weekly", priority: "0.9" },
+  { path: "ai-era", changefreq: "monthly", priority: "0.8" },
   { path: "genies", changefreq: "monthly", priority: "0.9" },
   { path: "curriculum", changefreq: "monthly", priority: "0.9" },
   { path: "faq", changefreq: "monthly", priority: "0.7" },

@@ -278,3 +278,196 @@
     padding-top: 5rem;
   }
 }
+
+/* Compact hero resource dock: keeps five utility links in one restrained row. */
+.hero-resource-dock {
+  display: flex;
+  width: min(100%, 34rem);
+  min-width: 0;
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid oklch(0.78 0.15 175 / 0.2);
+  border-radius: 999px;
+  background: linear-gradient(135deg, oklch(0.1 0.025 240 / 0.92), oklch(0.08 0.02 240 / 0.96));
+  box-shadow: inset 0 0 24px oklch(0.78 0.15 175 / 0.035), 0 0 18px oklch(0.78 0.15 175 / 0.055);
+  backdrop-filter: blur(10px);
+  padding: 3px;
+}
+
+.hero-resource-dock__label {
+  flex: none;
+  padding: 0 0.55rem 0 0.65rem;
+  border-right: 1px solid oklch(0.78 0.15 175 / 0.13);
+  color: oklch(0.5 0.045 175);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.hero-resource-dock__scroller {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  align-items: center;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.hero-resource-dock__scroller::-webkit-scrollbar {
+  display: none;
+}
+
+.hero-resource-dock__link {
+  --resource-color: #00E7E0;
+  display: inline-flex;
+  min-height: 32px;
+  flex: none;
+  scroll-snap-align: start;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  border-radius: 999px;
+  padding: 0.35rem 0.52rem;
+  color: color-mix(in oklch, var(--resource-color) 78%, #EAFBFF);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  transition: color 180ms ease, background 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.hero-resource-dock__link svg {
+  flex: none;
+  color: var(--resource-color);
+  filter: drop-shadow(0 0 5px color-mix(in oklch, var(--resource-color) 45%, transparent));
+}
+
+.hero-resource-dock__link:hover {
+  background: color-mix(in oklch, var(--resource-color) 10%, transparent);
+  color: #F2FEFF;
+  box-shadow: inset 0 0 14px color-mix(in oklch, var(--resource-color) 8%, transparent);
+  transform: translateY(-1px);
+}
+
+.hero-resource-dock__link:focus-visible {
+  outline: 1px solid var(--resource-color);
+  outline-offset: -1px;
+  background: color-mix(in oklch, var(--resource-color) 12%, transparent);
+}
+
+@media (max-width: 639px) {
+  .hero-resource-dock {
+    width: min(100%, calc(100vw - 2rem));
+    border-radius: 18px;
+  }
+
+  .hero-resource-dock__label {
+    display: none;
+  }
+
+  .hero-resource-dock__scroller {
+    padding-right: 1.25rem;
+    mask-image: linear-gradient(90deg, #000 0%, #000 calc(100% - 1.25rem), transparent 100%);
+  }
+
+  .hero-resource-dock__link {
+    min-height: 40px;
+    padding-inline: 0.7rem;
+    font-size: 11px;
+  }
+}
+
+/* Existing floating film utility, now maintained in React instead of post-build HTML. */
+.floating-film-cta {
+  position: fixed;
+  right: clamp(18px, 2.2vw, 42px);
+  bottom: clamp(18px, 2.5vw, 34px);
+  z-index: 1000;
+  display: flex;
+  max-width: calc(100vw - 36px);
+  align-items: center;
+  gap: 13px;
+  border: 1px solid rgba(164, 251, 255, 0.64);
+  border-radius: 15px;
+  background: linear-gradient(135deg, rgba(4, 35, 51, 0.97), rgba(2, 19, 31, 0.98));
+  box-shadow: 0 16px 44px rgba(0, 0, 0, 0.56), 0 0 28px rgba(0, 214, 178, 0.3);
+  padding: 12px 17px 12px 12px;
+  color: #c9fffa;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.15;
+  text-decoration: none;
+  transition: transform 220ms ease, box-shadow 220ms ease, filter 220ms ease;
+}
+
+.floating-film-cta:hover {
+  transform: translateY(-4px) scale(1.025);
+  filter: brightness(1.08);
+  box-shadow: 0 0 0 1px rgba(164, 251, 255, 0.95), 0 19px 52px rgba(0, 0, 0, 0.62), 0 0 40px rgba(0, 214, 178, 0.54);
+}
+
+.floating-film-cta:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+
+.floating-film-cta__icon {
+  display: grid;
+  width: 31px;
+  height: 31px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: #042333;
+  color: #c9fffa;
+  box-shadow: inset 0 0 0 1px rgba(200, 255, 249, 0.16);
+}
+
+.floating-film-cta__copy,
+.floating-film-cta__kicker,
+.floating-film-cta__title {
+  display: block;
+}
+
+.floating-film-cta__kicker {
+  margin-bottom: 3px;
+  opacity: 0.66;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 1.35px;
+  text-transform: uppercase;
+}
+
+.floating-film-cta__title {
+  white-space: nowrap;
+}
+
+@media (max-width: 680px) {
+  .floating-film-cta {
+    right: 16px;
+    bottom: 16px;
+    gap: 10px;
+    border-radius: 12px;
+    padding: 12px 15px 12px 12px;
+    font-size: 12px;
+  }
+
+  .floating-film-cta__icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .floating-film-cta__kicker {
+    font-size: 7px;
+    letter-spacing: 1.05px;
+  }
+}

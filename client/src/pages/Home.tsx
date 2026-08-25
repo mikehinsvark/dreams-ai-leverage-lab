@@ -11,6 +11,7 @@ import CTASection from "@/components/sections/CTASection";
 import Footer from "@/components/Footer";
 import SectionScrollNav from "@/components/SectionScrollNav";
 import Dawnline from "@/components/Dawnline";
+import FloatingFilmCTA from "@/components/FloatingFilmCTA";
 
 export default function Home() {
   return (
@@ -57,8 +58,9 @@ export default function Home() {
           <Footer />
         </div>
       </div>
-      {/* Scroll navigator — fixed position, outside the box */}
+      {/* Fixed utilities live outside the boxed canvas. */}
       <SectionScrollNav />
+      <FloatingFilmCTA />
     </div>
   );
 }
