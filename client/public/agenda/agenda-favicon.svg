@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">AI Learning Lab agenda icon</title>
+  <desc id="desc">A premium dark calendar tile with the AI Leverage Lab quantum bolt.</desc>
+  <defs>
+    <linearGradient id="agenda-bg" x1="46" y1="26" x2="468" y2="486" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#092337"/>
+      <stop offset="1" stop-color="#03090D"/>
+    </linearGradient>
+    <linearGradient id="agenda-border" x1="40" y1="42" x2="470" y2="472" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E7E0" stop-opacity=".88"/>
+      <stop offset="1" stop-color="#2A8CFF" stop-opacity=".34"/>
+    </linearGradient>
+    <linearGradient id="agenda-bolt" x1="206" y1="180" x2="316" y2="386" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E7E0"/>
+      <stop offset=".55" stop-color="#19B7F4"/>
+      <stop offset="1" stop-color="#2A8CFF"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="476" height="476" rx="112" fill="url(#agenda-bg)"/>
+  <rect x="25" y="25" width="462" height="462" rx="105" fill="none" stroke="url(#agenda-border)" stroke-width="3"/>
+  <rect x="104" y="132" width="304" height="264" rx="48" fill="#071722" stroke="#00E7E0" stroke-width="15"/>
+  <path d="M104 214H408" stroke="#00E7E0" stroke-width="15"/>
+  <path d="M184 104V164M328 104V164" fill="none" stroke="#F4C542" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="365" cy="169" r="10" fill="#F4C542"/>
+  <path d="M227 236H286L259 296H331L261 374L277 318H211Z" fill="url(#agenda-bolt)"/>
+</svg>
