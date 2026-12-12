@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { type CSSProperties, useState } from "react";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 import { ChevronDown, ExternalLink, Gift } from "lucide-react";
 
@@ -160,12 +160,13 @@ function WeekRow({ week, phaseColor }: { week: typeof phases[0]["weeks"][0]; pha
 
   return (
     <div
-      className="rounded-xl overflow-hidden transition-all duration-200"
+      className="lab-week-card rounded-xl overflow-hidden transition-all duration-200"
       style={{
+        "--phase-accent": phaseColor,
         background: "var(--lab-fill-2ac98ed8)",
         border: `1px solid ${open ? phaseColor + " / 0.3" : "var(--lab-line-095264fe)"}`,
         boxShadow: open ? `0 0 20px ${phaseColor} / 0.08` : "none",
-      }}
+      } as CSSProperties}
     >
       <button
         className="w-full flex items-center gap-4 p-4 text-left"

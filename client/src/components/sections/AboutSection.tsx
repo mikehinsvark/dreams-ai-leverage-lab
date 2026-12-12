@@ -93,7 +93,7 @@ export default function AboutSection() {
             {differentiators.map((d, i) => (
               <div
                 key={i}
-                className="reveal rounded-xl overflow-hidden"
+                className="lab-comparison reveal rounded-xl overflow-hidden"
                 style={{
                   background: "var(--lab-fill-2ac98ed8)",
                   border: "1px solid var(--lab-line-095264fe)",
@@ -142,7 +142,7 @@ export default function AboutSection() {
           ].map((s, i) => (
             <div
               key={i}
-              className="text-center p-6 rounded-2xl"
+              className="lab-stat-card text-center p-6 rounded-2xl"
               style={{
                 background: "var(--lab-fill-2ac98ed8)",
                 border: "1px solid var(--lab-line-71f7c2b1)",

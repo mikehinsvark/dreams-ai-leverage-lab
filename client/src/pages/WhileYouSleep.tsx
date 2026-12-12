@@ -37,6 +37,7 @@ import duplicateArt from "@/assets/while-you-sleep/while-you-sleep-duplicate.web
 import quantumBolt from "@/assets/brand/ai-leverage-lab-icon.svg";
 import "./while-you-sleep.css";
 import ThemeToggle from "@/components/ThemeToggle";
+import Footer from "@/components/Footer";
 
 const CLAUDE_REFERRAL_URL = "https://claude.ai/referral/UhFq2KPTiQ?s=cowork&v=apps";
 const AI_LEVERAGE_LAB_HOME_URL = "https://aileveragelab.pro/";
@@ -233,7 +234,7 @@ export default function WhileYouSleep() {
         <span style={{ width: `${scrollProgress}%` }} />
       </div>
 
-      <header className="wys-topbar">
+      <header className="wys-topbar" data-theme-island="dark">
         <div className="wys-shell wys-topbar__inner">
           <a className="wys-brand" href={AI_LEVERAGE_LAB_HOME_URL} aria-label="Return to the live AI Leverage Lab homepage">
             <span className="wys-brand__mark"><img src={quantumBolt} alt="" /></span>
@@ -254,6 +255,7 @@ export default function WhileYouSleep() {
 
       <main>
         <section className="wys-hero">
+          <div className="lab-wys-cap"><span>DBR AI Agent Team · 3-Session Training</span></div>
           <div className="wys-hero__image" style={{ backgroundImage: `url(${heroArt})` }} />
           <div className="wys-hero__veil" />
           <div className="wys-hero__grid" />
@@ -453,6 +455,7 @@ export default function WhileYouSleep() {
         </section>
       </main>
 
+      <Footer />
       <footer className="wys-footer">
         <div className="wys-shell">
           <div><a className="wys-brand" href={AI_LEVERAGE_LAB_HOME_URL} aria-label="Return to the live AI Leverage Lab homepage"><span className="wys-brand__mark"><img src={quantumBolt} alt="" /></span><span><strong>AI Leverage Lab™</strong><small>Dreams Business Resources</small></span></a><p>Practical AI leverage for leaders building sales, recruiting, and B2B distribution teams.</p></div>

@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, type CSSProperties } from "react";
 import { useRoute } from "wouter";
 import { ArrowLeft, Download } from "lucide-react";
 import Navbar from "@/components/Navbar";
@@ -307,11 +307,12 @@ export default function TopicPage() {
 
       {/* Hero */}
       <section
-        className="pt-12 pb-16 relative overflow-hidden"
+        className="lab-topic-hero pt-12 pb-16 relative overflow-hidden"
         style={{
           background: `linear-gradient(135deg, var(--lab-fill-500c10eb) 0%, color-mix(in oklch, ${topic.color} 5%, var(--lab-fill-500c10eb)) 100%)`,
         }}
       >
+        <div className="lab-topic-cap"><a href="/"><ArrowLeft size={16} /> Back to AI Leverage Lab</a></div>
         <div
           className="absolute inset-0 pointer-events-none"
           style={{
@@ -322,7 +323,7 @@ export default function TopicPage() {
           {/* Back nav */}
           <a
             href="/"
-            className="flex items-center gap-2 mb-8 text-sm font-semibold transition-opacity duration-150"
+            className="lab-topic-back flex items-center gap-2 mb-8 text-sm font-semibold transition-opacity duration-150"
             style={{ color: "var(--lab-ink-86a2f68a)", fontFamily: "'DM Sans', sans-serif" }}
             onMouseEnter={(e) => ((e.currentTarget as HTMLElement).style.opacity = "0.7")}
             onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.opacity = "1")}
@@ -369,7 +370,7 @@ export default function TopicPage() {
           <div className="flex flex-wrap gap-3">
             <a
               href="/savemyseat/"
-              className="px-7 py-3 rounded-full font-bold text-sm transition-all duration-200"
+              className="lab-topic-primary px-7 py-3 rounded-full font-bold text-sm transition-all duration-200"
               style={{
                 background: topic.color,
                 color: "var(--lab-ink-50baacb8)",
@@ -420,12 +421,13 @@ export default function TopicPage() {
             {content.sections.map((sec, i) => (
               <div
                 key={i}
-                className="rounded-2xl p-8"
+                className="lab-topic-card rounded-2xl p-8"
                 style={{
+                  "--topic-accent": topic.color,
                   background: "var(--lab-fill-2ac98ed8)",
                   border: `1px solid color-mix(in oklch, ${topic.color} 15%, transparent)`,
                   boxShadow: `0 0 24px color-mix(in oklch, ${topic.color} 5%, transparent)`,
-                }}
+                } as CSSProperties}
               >
                 <div className="flex items-center gap-3 mb-4">
                   <div

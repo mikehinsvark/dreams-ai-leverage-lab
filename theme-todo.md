@@ -21,3 +21,15 @@
 - [x] Apply site-specific light palettes with high-contrast navy text, restrained cyan/gold glows, pale reading surfaces, and original artwork.
 - [x] Validate both additional sites in both themes on desktop/mobile, including links, calculators/forms, persistence, and contrast. My Human OS study portal passes; Lifestyle four-page/16-view matrix passes. Corrected the inherited Blueprint relative import and verified its restored carousel in four theme/viewport cases.
 - [x] Publish each through its existing canonical host and verify live: My Human OS 5209ea4, Lifestyle a47ac56; exact Pages builds built. Both additional sites passed live desktop/mobile dark/light checks, reload preference, study portal, Lifestyle calculator/cross-pages/Blueprint carousel, with zero overflow/runtime errors. All three review links are ready for delivery.
+
+## Daylight Contrast refinement
+
+- [x] Add richer light-mode color families, deeper text inks and visible colored card edges.
+- [x] Keep headers dark and add coherent approximately 96px dark upper hero bands while preserving complete cinematic heroes.
+- [x] Add the reference-matched Dreams ecosystem footer and official transparent logos across all eighteen Lab routes.
+- [x] Preserve original footer links, /bundle/ gold treatment, disclosures, downloads and interactions.
+- [x] Correct the inherited mobile While You Sleep viewing-control visibility and anchor styling.
+- [x] Complete My Human OS and the four requested Renewals pages with scoped contrast and matching footers.
+- [x] Pass canonical and managed TypeScript/static builds, complete 72-case Lab generated-static QA, and the additional-site interaction suites.
+
+Release gates: publish tested canonical artifacts to the existing GitHub Pages main branches, verify exact builds and live themes/footers/preferences, and save one managed review checkpoint. Publication evidence is recorded separately so build success is never mistaken for live release success.

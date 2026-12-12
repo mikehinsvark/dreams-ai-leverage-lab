@@ -1,0 +1,283 @@
+/* AI Leverage Lab standalone contrast layer · 2026-12-12.
+   Load AFTER lab-static-theme.css. Original dark artwork/layout are untouched.
+   Semantic card roles, not arbitrary descendant colors, own the light palette. */
+
+.lab-contrast-intro { display: none; }
+
+html[data-theme="light"]:has(body[data-lab-route]) {
+  --lab-static-ink: #102b48;
+  --lab-static-muted: #3e5572;
+  --lab-static-teal: #006c75;
+  --lab-static-gold: #865700;
+  --lab-static-blue: #245ca6;
+  --lab-static-purple: #6436a0;
+  --lab-static-edge: #88bec7;
+  --muted: #3e5572;
+  --gray: #3e5572;
+  --dim: #3e5572;
+  --teal: #006c75;
+  --cyan: #006c75;
+  --gold: #865700;
+  --blue: #245ca6;
+  --purple: #6436a0;
+  --violet: #6436a0;
+  --green: #22683c;
+  --coral: #a63353;
+}
+/* Genies uses --muted as a background token. */
+html[data-theme="light"]:has(body[data-lab-route="genies"]) {
+  --muted: #e4edf7;
+  --muted-foreground: #3e5572;
+  --primary: #006c75;
+  --ring: #006c75;
+}
+html[data-theme="light"] body[data-lab-route] {
+  color: #102b48;
+  background: #eef4fb !important;
+  --contrast-edge: #268798;
+  --contrast-fill: #daf4f6;
+  --contrast-accent: #006c75;
+}
+
+/* A dark brand bar in either viewing preference. No full-page color inversion. */
+html[data-theme="light"] body[data-lab-route] :is(header:not(.hero), .navbar, .site-header, .lab-static-theme-rail),
+html[data-theme="light"] body[data-lab-route="ai-era"] .nav {
+  background: #071525 !important;
+  color: #f4faff !important;
+  border-color: #28546b !important;
+  box-shadow: 0 8px 24px rgba(7,21,37,.16);
+}
+html[data-theme="light"] body[data-lab-route] :is(header:not(.hero), .navbar, .site-header) :is(a:not(.nav-cta):not(.nav-download), .logo-title, .nav-wordmark, .brand-lockup, .menu-trigger),
+html[data-theme="light"] body[data-lab-route="ai-era"] .nav :is(.brand, .nav-link) {
+  color: #f4faff !important;
+  -webkit-text-fill-color: currentColor;
+}
+html[data-theme="light"] body[data-lab-route] :is(header:not(.hero), .navbar, .site-header) :is(.logo-sub, .nav-byline),
+html[data-theme="light"] body[data-lab-route="genies"] header [class*="text-white/"] {
+  color: #bad2e4 !important;
+}
+html[data-theme="light"] body[data-lab-route] :is(header:not(.hero), .navbar, .site-header) :is(a.active, a:hover, .logo-title, .nav-wordmark span, .brand-lockup b),
+html[data-theme="light"] body[data-lab-route="ai-era"] .nav :is(.brand-mark, .brand em, .nav-link:hover) {
+  color: #73e6ef !important;
+}
+html[data-theme="light"] body[data-lab-route="genies"] header .text-white { color: #f4faff !important; }
+html[data-theme="light"] body[data-lab-route="genies"] header :is(.text-livewire, .text-lime-signal) { color: #73e6ef !important; }
+html[data-theme="light"] body[data-lab-route="savemyseat"] .navbar .nav-cta {
+  color: #73e6ef !important;
+  border-color: #65b8c7;
+  background: #122d45 !important;
+}
+html[data-theme="light"] body[data-lab-route] :is(header:not(.hero), .navbar, .site-header, .lab-static-theme-rail, .nav) .lab-theme-toggle {
+  color: #f4faff !important;
+  background: #122d45 !important;
+  border: 1px solid #65b8c7 !important;
+  box-shadow: 0 0 16px rgba(0,216,255,.1);
+}
+html[data-theme="light"] body[data-lab-route] :is(header:not(.hero), .navbar, .site-header, .lab-static-theme-rail, .nav) .lab-theme-toggle:focus-visible { outline-color: #ffc83d; }
+html[data-theme="light"] body[data-lab-route="agenda"] :is(.mobile-menu, .mobile-menu a) {
+  background: #071525 !important;
+  color: #f4faff !important;
+}
+html[data-theme="light"] body[data-lab-route="ai-era"] .nav {
+  width: 100%;
+  padding-inline: 24px;
+  min-height: 96px;
+}
+/* Agenda's display control floats over an already-dark, coherent hero. */
+html[data-theme="light"] body[data-lab-route="agenda"] .lab-static-theme-rail {
+  background: transparent !important;
+  box-shadow: none;
+  border: 0 !important;
+}
+
+/* Reading-first pages get a genuine intro ribbon. Its natural 96px minimum
+   can grow on narrow screens; the main headline never straddles a color cut. */
+html[data-theme="light"] body[data-lab-route] .lab-contrast-intro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px 32px;
+  flex-wrap: wrap;
+  min-height: 96px;
+  padding: 20px 24px;
+  background: radial-gradient(ellipse at 80% 20%,rgba(38,156,189,.14),transparent 65%),#071525;
+  color: #f4faff;
+  border-bottom: 3px solid #318a99;
+  text-align: center;
+}
+html[data-theme="light"] body[data-lab-route] .lab-contrast-intro strong {
+  color: #73e6ef;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+html[data-theme="light"] body[data-lab-route] .lab-contrast-intro span { color: #d7e7f5; font-size: 14px; }
+/* Keep the existing cinematic dark islands whole. */
+html[data-theme="light"] body[data-lab-route="genies"] section#top,
+html[data-theme="light"] body[data-lab-route="agenda"] .hero-section,
+html[data-theme="light"] body[data-lab-route="ai-era"] header.hero,
+html[data-theme="light"] body[data-lab-route="savemyseat"] .hero { background-color: #071525 !important; }
+
+/* Card family: saturated tints with an explicit, visible 2px frame and 3px
+   leading edge. These rules do not touch images, media, forms or side rails. */
+html[data-theme="light"] body[data-lab-route] :is(.week-card, .skill-card, .stat-box, .faq-item, .tool-card, .glow-card, .prod-card, .cap-card, .action-card, .signal-panel, .system, .phase, .module-panel, .module-tab, .active-module, .agenda-pdf-card, .live-class-card, .reg-panel, .pack-panel, .cta-section),
+html[data-theme="light"] body[data-lab-route="genies"] section:not(#top) :is(.accent-card, .glass-panel) {
+  background: linear-gradient(135deg,#ffffff 0%,var(--contrast-fill) 100%) !important;
+  border: 2px solid var(--contrast-edge) !important;
+  border-left-width: 3px !important;
+  box-shadow: 0 8px 22px rgba(16,43,72,.065),0 0 18px color-mix(in srgb,var(--contrast-edge) 12%,transparent) !important;
+  color: #102b48;
+}
+html[data-theme="light"] body[data-lab-route] :is(.week-card, .skill-card, .stat-box, .faq-item, .tool-card, .glow-card, .prod-card, .cap-card, .action-card, .system, .phase, .module-panel):hover,
+html[data-theme="light"] body[data-lab-route="genies"] section:not(#top) .accent-card:hover {
+  box-shadow: 0 10px 26px rgba(16,43,72,.1),0 0 24px color-mix(in srgb,var(--contrast-edge) 18%,transparent) !important;
+}
+
+/* Color roles mirror the existing branded product labels. */
+html[data-theme="light"] body[data-lab-route] :is(.blue, .is-blue),
+html[data-theme="light"] body[data-lab-route="genies"] section:not(#top) .accent-blue,
+html[data-theme="light"] body[data-lab-route="curriculum"] #grow .week-card,
+html[data-theme="light"] body[data-lab-route="tool-stack"] #chatgpt .tool-card,
+html[data-theme="light"] body[data-lab-route="ai-era"] :is(.system:nth-child(4), .phase:nth-child(1)),
+html[data-theme="light"] body[data-lab-route="faq"] .faq-category:nth-child(2) .faq-item {
+  --contrast-edge: #527fc6; --contrast-fill: #dfebff; --contrast-accent: #245ca6;
+}
+html[data-theme="light"] body[data-lab-route] :is(.purple, .violet, .is-violet),
+html[data-theme="light"] body[data-lab-route="genies"] section:not(#top) .accent-purple,
+html[data-theme="light"] body[data-lab-route="curriculum"] #automate .week-card,
+html[data-theme="light"] body[data-lab-route="tool-stack"] #cowork .tool-card,
+html[data-theme="light"] body[data-lab-route="ai-era"] :is(.system:nth-child(2), .phase:nth-child(2)),
+html[data-theme="light"] body[data-lab-route="faq"] .faq-category:nth-child(3) .faq-item {
+  --contrast-edge: #9564c8; --contrast-fill: #eee0ff; --contrast-accent: #6436a0;
+}
+html[data-theme="light"] body[data-lab-route] :is(.gold, .amber, .is-gold),
+html[data-theme="light"] body[data-lab-route="genies"] section:not(#top) .accent-gold,
+html[data-theme="light"] body[data-lab-route="curriculum"] #scale .week-card,
+html[data-theme="light"] body[data-lab-route="tool-stack"] #notebooklm .tool-card,
+html[data-theme="light"] body[data-lab-route="ai-era"] .system:nth-child(3),
+html[data-theme="light"] body[data-lab-route="faq"] .faq-category:nth-child(4) .faq-item,
+html[data-theme="light"] body[data-lab-route] :is(.action-card.toolkit, .agenda-pdf-card, .pack-panel) {
+  --contrast-edge: #ba8b2d; --contrast-fill: #fff0c7; --contrast-accent: #865700;
+}
+html[data-theme="light"] body[data-lab-route] :is(.green, .is-green),
+html[data-theme="light"] body[data-lab-route="genies"] section:not(#top) .accent-green,
+html[data-theme="light"] body[data-lab-route="tool-stack"] #manus .tool-card,
+html[data-theme="light"] body[data-lab-route="ai-era"] .phase:nth-child(3),
+html[data-theme="light"] body[data-lab-route="faq"] .faq-category:nth-child(5) .faq-item,
+html[data-theme="light"] body[data-lab-route] .live-class-card {
+  --contrast-edge: #479567; --contrast-fill: #def3e5; --contrast-accent: #22683c;
+}
+html[data-theme="light"] body[data-lab-route] :is(.coral, .rose, .is-coral),
+html[data-theme="light"] body[data-lab-route="genies"] section:not(#top) .accent-coral {
+  --contrast-edge: #c65f7f; --contrast-fill: #ffe1e9; --contrast-accent: #a63353;
+}
+/* Utility-free cards still have distinct, purposeful visual groupings. */
+html[data-theme="light"] body[data-lab-route="curriculum"] :is(.skill-card:nth-child(3n+2), .stat-box:nth-child(2)),
+html[data-theme="light"] body[data-lab-route="genies"] #loop .glass-panel:nth-child(even) {
+  --contrast-edge: #527fc6; --contrast-fill: #dfebff; --contrast-accent: #245ca6;
+}
+html[data-theme="light"] body[data-lab-route="curriculum"] :is(.skill-card:nth-child(3n), .stat-box:nth-child(3)) {
+  --contrast-edge: #9564c8; --contrast-fill: #eee0ff; --contrast-accent: #6436a0;
+}
+html[data-theme="light"] body[data-lab-route="curriculum"] .stat-box:nth-child(4) {
+  --contrast-edge: #ba8b2d; --contrast-fill: #fff0c7; --contrast-accent: #865700;
+}
+html[data-theme="light"] body[data-lab-route] :is(.week-card, .tool-card)::before { background: var(--contrast-edge) !important; }
+html[data-theme="light"] body[data-lab-route="faq"] :is(.faq-question, .faq-answer) { background: transparent !important; }
+html[data-theme="light"] body[data-lab-route="faq"] .faq-item.open {
+  border-color: var(--contrast-accent) !important;
+  box-shadow: 0 8px 26px rgba(16,43,72,.1),0 0 20px color-mix(in srgb,var(--contrast-edge) 18%,transparent) !important;
+}
+html[data-theme="light"] body[data-lab-route="tool-stack"] .compare-table th { background: #d9ecf4; color: #102b48; border-bottom: 2px solid #268798; }
+html[data-theme="light"] body[data-lab-route="tool-stack"] .compare-table td { color: #3e5572; border-color: #a5c9d4; }
+html[data-theme="light"] body[data-lab-route="tool-stack"] .compare-table tbody tr:nth-child(even) { background: #e6f2f9; }
+/* Bundle's original product/capability rows have no .glow-card padding.
+   Give the new colored reading panels breathing room without affecting dark. */
+html[data-theme="light"] body[data-lab-route="bundle"] :is(.prod-card, .cap-card) { padding: 22px; border-radius: 16px; }
+html[data-theme="light"] body[data-lab-route="bundle"] .flow-step {
+  background: linear-gradient(135deg,#fff,#daf4f6);
+  border: 2px solid #268798;
+  box-shadow: 0 8px 22px rgba(16,43,72,.065);
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .flow-step:nth-child(2) { background: linear-gradient(135deg,#fff,#dfebff); border-color: #527fc6; }
+html[data-theme="light"] body[data-lab-route="bundle"] .flow-step:nth-child(3) { background: linear-gradient(135deg,#fff,#eee0ff); border-color: #9564c8; }
+
+/* Reading hierarchy. Keep the bright ink limited to signals rather than every
+   paragraph; no blanket '*' selector can recolor inline SVG/logo artwork. */
+html[data-theme="light"] body[data-lab-route] :is(.week-outcome, .skill-desc, .phase-desc, .stat-label, .section-intro, .section-intro p, .tool-desc, .tool-bullets li, .faq-answer, .cap-desc, .prod-desc, .prod-tag, .flow-hint, .step-desc, .use-desc, .sec-intro, .pack-sub, .reg-sub, .pack-panel-sub),
+html[data-theme="light"] body[data-lab-route="ai-era"] :is(.section-head p, .signal-panel p, .signal-scale, .system p, .phase p, .closing p),
+html[data-theme="light"] body[data-lab-route="agenda"] :is(.module-subtitle, .active-description, .active-title-row p, .library-note, .standard-list p, .quiz-intro p, .quiz-feedback, .quiz-progress p, .live-class-card p) {
+  color: #3e5572 !important;
+  text-shadow: none;
+}
+html[data-theme="light"] body[data-lab-route] :is(.week-title, .skill-title, .tool-name, .tool-tagline, .faq-q-text, .cap-title, .prod-name, .use-title, .flow-title),
+html[data-theme="light"] body[data-lab-route="ai-era"] :is(.signal-panel h3, .system h3, .phase h3),
+html[data-theme="light"] body[data-lab-route="agenda"] :is(.module-copy h3, .active-title-row h3, .standard-list h3, .quiz-question legend, .live-class-card strong),
+html[data-theme="light"] body[data-lab-route="genies"] section:not(#top) .text-white {
+  color: #102b48 !important;
+}
+html[data-theme="light"] body[data-lab-route] :is(.week-num, .stat-num, .tool-role, .faq-toggle, .cap-icon, .prod-icon-wrap, .flow-num, .use-emoji),
+html[data-theme="light"] body[data-lab-route="ai-era"] :is(.system-no, .phase .num) {
+  color: var(--contrast-accent,#006c75) !important;
+  text-shadow: none;
+}
+html[data-theme="light"] body[data-lab-route="curriculum"] .hero :is(h1 span, p),
+html[data-theme="light"] body[data-lab-route="faq"] .hero :is(h1 span, p),
+html[data-theme="light"] body[data-lab-route="tool-stack"] .hero :is(h1 span, p) {
+  -webkit-background-clip: initial;
+  background-clip: initial;
+}
+html[data-theme="light"] body:is([data-lab-route="curriculum"], [data-lab-route="faq"], [data-lab-route="tool-stack"]) .hero p { color: #3e5572; }
+html[data-theme="light"] body:is([data-lab-route="curriculum"], [data-lab-route="faq"], [data-lab-route="tool-stack"]) .hero h1 span { color: #006c75; }
+html[data-theme="light"] body[data-lab-route] .prod-feat { color: #102b48; }
+html[data-theme="light"] body[data-lab-route] :is(.section-label, .sec-label, .category-label, .faq-answer a, .faq-answer strong) { color: #006c75; }
+html[data-theme="light"] body[data-lab-route] :is(.week-tool, .tool-week, .phase-pill) { background: #e1edf6; border-color: #88b8c9; color: #3e5572; }
+
+/* Genie accent labels stay in the same role as their strongly tinted frame. */
+html[data-theme="light"] body[data-lab-route="genies"] section:not(#top) :is(.accent-cyan, .accent-blue, .accent-purple, .accent-gold, .accent-green, .accent-coral) { --agent-accent: var(--contrast-accent,#006c75); }
+html[data-theme="light"] body[data-lab-route="genies"] section:not(#top) [class*="text-white/"] { color: #3e5572 !important; }
+html[data-theme="light"] body[data-lab-route="genies"] section:not(#top) .accent-bg { background: color-mix(in srgb,var(--agent-accent) 14%,white) !important; }
+
+/* Agenda carries semantic color variables on each module. Preserve those
+   choices and artwork while strengthening the reading panels around them. */
+html[data-theme="light"] body[data-lab-route="agenda"] :is(.module-panel, .module-tab, .active-module) {
+  background: linear-gradient(135deg,#ffffff,color-mix(in srgb,var(--module-color,var(--tab-color,var(--active-color,#2bd9e9))) 20%,#edf4fc)) !important;
+  border-color: color-mix(in srgb,var(--module-color,var(--tab-color,var(--active-color,#2bd9e9))) 58%,#214b70) !important;
+}
+html[data-theme="light"] body[data-lab-route="agenda"] :is(.module-meta, .module-action, .module-tab span, .active-weeks, .field-move, .field-move span) { color: #006c75 !important; }
+html[data-theme="light"] body[data-lab-route="agenda"] .module-tab { color: #3e5572 !important; }
+html[data-theme="light"] body[data-lab-route="agenda"] .module-tab.selected { color: #102b48 !important; box-shadow: inset 0 -3px 0 #006c75 !important; }
+html[data-theme="light"] body[data-lab-route="agenda"] .quiz-shell { background: #f9fcff; border: 2px solid #88b8c9; }
+html[data-theme="light"] body[data-lab-route="agenda"] .quiz-options label { background: #e5edf9; border: 2px solid #97b4cf; color: #102b48 !important; }
+html[data-theme="light"] body[data-lab-route="agenda"] .quiz-options label.selected { background: #d6f1e0; border-color: #479567; }
+
+/* Retained legal/link footers are a compact tail, never discarded. This is the
+   only intentional dark-mode change, accompanying the shared ecosystem block.
+   Scope excludes the new .ecosystem-footer and its brand/logo artwork. */
+body[data-lab-route] :is(footer:not(.ecosystem-footer), .site-footer) { padding-block: 24px !important; margin-top: 0 !important; }
+body[data-lab-route] :is(.footer-grid, .footer-inner) { margin-bottom: 12px; }
+body[data-lab-route] .footer-grid { gap: 18px; }
+body[data-lab-route] .footer-brand { margin-bottom: 8px; }
+body[data-lab-route] :is(.footer-sub, .footer-links) { margin-bottom: 12px; }
+body[data-lab-route] .footer-legal { padding-top: 12px; }
+body[data-lab-route="genies"] #root footer .blueprint-rule { margin-block: 16px; }
+body[data-lab-route="agenda"] .dreams-footer { padding-block: 20px; }
+html[data-theme="light"] body[data-lab-route] :is(footer:not(.ecosystem-footer), .site-footer, .dreams-footer-shell, .dreams-footer) {
+  background: #e5eef8 !important;
+  color: #3e5572 !important;
+  border-color: #9cb8ce;
+  box-shadow: none;
+}
+html[data-theme="light"] body[data-lab-route] :is(footer:not(.ecosystem-footer), .site-footer) :is(.footer-brand, .footer-sub, .footer-copy, .footer-tagline, .footer-col a, .footer-note, .footer-legal, .nav-wordmark, .dreams-footer-bottom p),
+html[data-theme="light"] body[data-lab-route="genies"] #root footer [class*="text-white"] { color: #3e5572 !important; }
+html[data-theme="light"] body[data-lab-route] :is(footer:not(.ecosystem-footer), .site-footer) :is(a, .footer-dbr, .footer-col h4) { color: #006c75; }
+/* The footer SVG/white lockup needs its original dark backing, not a light
+   repaint. The new full-color Dreams family logos are independently scoped. */
+html[data-theme="light"] body[data-lab-route="savemyseat"] .footer-brand img { background: #071525; border-radius: 6px; padding: 6px; }
+
+@media (max-width: 640px) {
+  html[data-theme="light"] body[data-lab-route] .lab-contrast-intro { gap: 8px; flex-direction: column; padding-inline: 16px; }
+  html[data-theme="light"] body[data-lab-route="ai-era"] .nav { padding-inline: 18px; }
+  html[data-theme="light"] body[data-lab-route="bundle"] .bh-left h1 { padding-right: 36px; }
+}
