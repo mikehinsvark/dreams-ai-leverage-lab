@@ -45,43 +45,43 @@ export default function AboutSection() {
                 fontFamily: "'Space Grotesk', sans-serif",
                 fontSize: "clamp(1.8rem, 4vw, 2.8rem)",
                 fontWeight: 800,
-                color: "oklch(0.93 0.02 175)",
+                color: "var(--lab-ink-698f925b)",
                 lineHeight: 1.15,
               }}
             >
               This Class Is{" "}
-              <span style={{ color: "oklch(0.78 0.15 175)", textShadow: "0 0 30px oklch(0.78 0.15 175 / 0.4)" }}>
+              <span style={{ color: "var(--lab-ink-415bc7c0)", textShadow: "0 0 30px var(--lab-shadow-bad1c3d9)" }}>
                 Different
               </span>
             </h2>
             <p
               className="mb-6 text-base leading-relaxed reveal"
-              style={{ color: "oklch(0.65 0.05 175)", fontFamily: "'DM Sans', sans-serif" }}
+              style={{ color: "var(--lab-ink-376fb9df)", fontFamily: "'DM Sans', sans-serif" }}
             >
               Most AI training online teaches people to build tools, write code, or start AI agencies.
               This program does the opposite. It teaches working producers how to{" "}
-              <strong style={{ color: "oklch(0.93 0.02 175)" }}>USE AI</strong> to do the three things
+              <strong style={{ color: "var(--lab-ink-698f925b)" }}>USE AI</strong> to do the three things
               that actually pay: prospect more people, follow up better, and get hours back every week
               through automation.
             </p>
             <p
               className="mb-8 text-base leading-relaxed reveal"
-              style={{ color: "oklch(0.65 0.05 175)", fontFamily: "'DM Sans', sans-serif" }}
+              style={{ color: "var(--lab-ink-376fb9df)", fontFamily: "'DM Sans', sans-serif" }}
             >
               Nobody graduates as a programmer. Everybody graduates with{" "}
-              <strong style={{ color: "oklch(0.78 0.14 75)" }}>working systems running inside their own business.</strong>
+              <strong style={{ color: "var(--lab-ink-29cbe045)" }}>working systems running inside their own business.</strong>
             </p>
             <div
               className="inline-flex items-center gap-3 px-5 py-3 rounded-xl reveal"
               style={{
-                background: "oklch(0.78 0.14 75 / 0.08)",
-                border: "1px solid oklch(0.78 0.14 75 / 0.3)",
+                background: "var(--lab-fill-74f71de7)",
+                border: "1px solid var(--lab-line-916853d5)",
               }}
             >
               <span style={{ fontSize: "1.5rem" }}>🎯</span>
               <span
                 className="text-sm font-semibold"
-                style={{ color: "oklch(0.78 0.14 75)", fontFamily: "'Space Grotesk', sans-serif" }}
+                style={{ color: "var(--lab-ink-29cbe045)", fontFamily: "'Space Grotesk', sans-serif" }}
               >
                 One skill per week · Live demos · Homework that makes you money
               </span>
@@ -95,8 +95,8 @@ export default function AboutSection() {
                 key={i}
                 className="reveal rounded-xl overflow-hidden"
                 style={{
-                  background: "oklch(0.11 0.025 240)",
-                  border: "1px solid oklch(0.78 0.15 175 / 0.1)",
+                  background: "var(--lab-fill-2ac98ed8)",
+                  border: "1px solid var(--lab-line-095264fe)",
                   transitionDelay: `${i * 60}ms`,
                 }}
               >
@@ -104,12 +104,12 @@ export default function AboutSection() {
                   {/* Wrong side */}
                   <div
                     className="flex-1 px-4 py-3 flex items-center gap-3"
-                    style={{ borderRight: "1px solid oklch(0.78 0.15 175 / 0.1)" }}
+                    style={{ borderRight: "1px solid var(--lab-line-095264fe)" }}
                   >
                     <span className="text-base flex-shrink-0">❌</span>
                     <span
                       className="text-xs line-through"
-                      style={{ color: "oklch(0.45 0.04 175)", fontFamily: "'DM Sans', sans-serif" }}
+                      style={{ color: "var(--lab-ink-62952d30)", fontFamily: "'DM Sans', sans-serif" }}
                     >
                       {d.wrong}
                     </span>
@@ -119,7 +119,7 @@ export default function AboutSection() {
                     <span className="text-base flex-shrink-0">✅</span>
                     <span
                       className="text-xs font-medium"
-                      style={{ color: "oklch(0.78 0.15 175)", fontFamily: "'DM Sans', sans-serif" }}
+                      style={{ color: "var(--lab-ink-415bc7c0)", fontFamily: "'DM Sans', sans-serif" }}
                     >
                       {d.right}
                     </span>
@@ -144,30 +144,30 @@ export default function AboutSection() {
               key={i}
               className="text-center p-6 rounded-2xl"
               style={{
-                background: "oklch(0.11 0.025 240)",
-                border: "1px solid oklch(0.78 0.15 175 / 0.15)",
-                boxShadow: "0 0 20px oklch(0.78 0.15 175 / 0.05)",
+                background: "var(--lab-fill-2ac98ed8)",
+                border: "1px solid var(--lab-line-71f7c2b1)",
+                boxShadow: "0 0 20px var(--lab-shadow-ac48918e)",
               }}
             >
               <div
                 className="text-4xl font-black mb-2"
                 style={{
                   fontFamily: "'Space Grotesk', sans-serif",
-                  color: "oklch(0.78 0.15 175)",
-                  textShadow: "0 0 24px oklch(0.78 0.15 175 / 0.4)",
+                  color: "var(--lab-ink-415bc7c0)",
+                  textShadow: "0 0 24px var(--lab-shadow-bad1c3d9)",
                 }}
               >
                 {s.num}
               </div>
               <div
                 className="text-sm font-bold mb-1"
-                style={{ color: "oklch(0.93 0.02 175)", fontFamily: "'Space Grotesk', sans-serif" }}
+                style={{ color: "var(--lab-ink-698f925b)", fontFamily: "'Space Grotesk', sans-serif" }}
               >
                 {s.label}
               </div>
               <div
                 className="text-xs"
-                style={{ color: "oklch(0.55 0.06 175)", fontFamily: "'DM Sans', sans-serif" }}
+                style={{ color: "var(--lab-ink-86a2f68a)", fontFamily: "'DM Sans', sans-serif" }}
               >
                 {s.sub}
               </div>
@@ -177,7 +177,7 @@ export default function AboutSection() {
 
         <p
           className="text-center mt-6 text-sm font-semibold reveal"
-          style={{ color: "oklch(0.78 0.14 75)", fontFamily: "'Space Grotesk', sans-serif" }}
+          style={{ color: "var(--lab-ink-29cbe045)", fontFamily: "'Space Grotesk', sans-serif" }}
         >
           The producers who learn this FIRST win the next five years.
         </p>

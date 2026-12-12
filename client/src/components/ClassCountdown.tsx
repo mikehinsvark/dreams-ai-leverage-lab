@@ -92,13 +92,13 @@ function CountdownUnit({ value, label }: { value: string; label: string }) {
     <div className="flex flex-col items-center" style={{ minWidth: "38px" }}>
       <span
         className="font-black leading-none tabular-nums"
-        style={{ fontFamily: "'Space Grotesk', sans-serif", color: "oklch(0.95 0.02 175)", fontSize: "clamp(1.05rem, 2vw, 1.5rem)" }}
+        style={{ fontFamily: "'Space Grotesk', sans-serif", color: "var(--lab-ink-208705b0)", fontSize: "clamp(1.05rem, 2vw, 1.5rem)" }}
       >
         {value}
       </span>
       <span
         className="mt-0.5 uppercase tracking-widest"
-        style={{ fontFamily: "'Space Grotesk', sans-serif", color: "oklch(0.5 0.06 175)", fontSize: "8px" }}
+        style={{ fontFamily: "'Space Grotesk', sans-serif", color: "var(--lab-ink-87f668e0)", fontSize: "8px" }}
       >
         {label}
       </span>
@@ -110,7 +110,7 @@ function Separator() {
   return (
     <span
       className="pb-2.5 font-black leading-none"
-      style={{ color: "oklch(0.78 0.15 175)", fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(1rem, 1.8vw, 1.35rem)", opacity: 0.5 }}
+      style={{ color: "var(--lab-ink-415bc7c0)", fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(1rem, 1.8vw, 1.35rem)", opacity: 0.5 }}
     >
       :
     </span>
@@ -176,24 +176,24 @@ export default function ClassCountdown() {
     <div
       className="inline-flex flex-col gap-2 rounded-xl px-4 py-3"
       style={{
-        background: "oklch(0.1 0.025 240 / 0.92)",
-        border: "1px solid oklch(0.78 0.15 175 / 0.25)",
+        background: "var(--lab-fill-0be67358)",
+        border: "1px solid var(--lab-line-50aeb09f)",
         backdropFilter: "blur(8px)",
-        boxShadow: "0 0 24px oklch(0.78 0.15 175 / 0.14)",
+        boxShadow: "0 0 24px var(--lab-shadow-5721fb98)",
       }}
     >
       <div className="flex items-center gap-2">
         <span
           className="h-2 w-2 shrink-0 rounded-full"
-          style={{ background: "oklch(0.78 0.15 175)", boxShadow: "0 0 8px oklch(0.78 0.15 175)", animation: "pulse-anim 1.6s infinite" }}
+          style={{ background: "var(--lab-fill-e1965260)", boxShadow: "0 0 8px var(--lab-shadow-5635282a)", animation: "pulse-anim 1.6s infinite" }}
         />
         <span
           className="font-bold uppercase tracking-widest"
-          style={{ fontFamily: "'Space Grotesk', sans-serif", color: "oklch(0.78 0.15 175)", fontSize: "9px" }}
+          style={{ fontFamily: "'Space Grotesk', sans-serif", color: "var(--lab-ink-415bc7c0)", fontSize: "9px" }}
         >
           {ready && live ? "Class Is Live" : "Next Live Class"}
         </span>
-        <span className="font-bold" style={{ fontFamily: "'Space Grotesk', sans-serif", color: "oklch(0.85 0.03 175)", fontSize: "11px" }}>
+        <span className="font-bold" style={{ fontFamily: "'Space Grotesk', sans-serif", color: "var(--lab-ink-997d834a)", fontSize: "11px" }}>
           {ready ? dateLabel : "Loading schedule…"}
         </span>
       </div>
@@ -220,9 +220,9 @@ export default function ClassCountdown() {
           <button
             type="button"
             className="mt-0.5 inline-flex cursor-pointer items-center gap-1.5 self-start transition-all duration-200"
-            style={{ fontFamily: "'Space Grotesk', sans-serif", color: "oklch(0.6 0.08 175)", fontSize: "10px", letterSpacing: "0.04em", background: "transparent", border: "none", padding: 0 }}
-            onMouseEnter={(event) => { event.currentTarget.style.color = "oklch(0.85 0.13 175)"; }}
-            onMouseLeave={(event) => { event.currentTarget.style.color = "oklch(0.6 0.08 175)"; }}
+            style={{ fontFamily: "'Space Grotesk', sans-serif", color: "var(--lab-ink-8ff90845)", fontSize: "10px", letterSpacing: "0.04em", background: "transparent", border: "none", padding: 0 }}
+            onMouseEnter={(event) => { event.currentTarget.style.color = "var(--lab-ink-25f5a262)"; }}
+            onMouseLeave={(event) => { event.currentTarget.style.color = "var(--lab-ink-8ff90845)"; }}
           >
             <CalendarPlus size={12} />
             <span className="font-bold uppercase tracking-widest">Add to Calendar</span>
@@ -232,9 +232,9 @@ export default function ClassCountdown() {
           align="start"
           sideOffset={8}
           className="w-52 p-1.5"
-          style={{ background: "oklch(0.12 0.03 240 / 0.98)", border: "1px solid oklch(0.78 0.15 175 / 0.25)", backdropFilter: "blur(10px)", boxShadow: "0 12px 40px oklch(0.05 0.02 240 / 0.6)" }}
+          style={{ background: "var(--lab-fill-e848c84f)", border: "1px solid var(--lab-line-50aeb09f)", backdropFilter: "blur(10px)", boxShadow: "0 12px 40px var(--lab-shadow-61223040)" }}
         >
-          <div className="px-2 pb-1.5 pt-1 text-[8px] font-bold uppercase tracking-widest" style={{ fontFamily: "'Space Grotesk', sans-serif", color: "#00E7E0", opacity: 0.85 }}>
+          <div className="px-2 pb-1.5 pt-1 text-[8px] font-bold uppercase tracking-widest" style={{ fontFamily: "'Space Grotesk', sans-serif", color: "var(--lab-ink-29a7d192)", opacity: 0.85 }}>
             Weekly · {CLASS_SCHEDULE.tzLabel} · pick your calendar
           </div>
           {[
@@ -247,11 +247,11 @@ export default function ClassCountdown() {
               href={item.href}
               {...(item.external ? { target: "_blank", rel: "noopener noreferrer" } : { download: "ai-leverage-lab-class.ics" })}
               className="flex items-center gap-2 rounded-md px-2 py-2 transition-colors duration-150"
-              style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "11px", fontWeight: 600, color: "oklch(0.9 0.02 175)" }}
-              onMouseEnter={(event) => { event.currentTarget.style.background = "oklch(0.78 0.15 175 / 0.12)"; }}
+              style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "11px", fontWeight: 600, color: "var(--lab-ink-b4e00ecb)" }}
+              onMouseEnter={(event) => { event.currentTarget.style.background = "var(--lab-fill-1a8de21d)"; }}
               onMouseLeave={(event) => { event.currentTarget.style.background = "transparent"; }}
             >
-              {item.external ? <CalendarPlus size={13} style={{ color: "#00E7E0" }} /> : <Download size={13} style={{ color: "#00E7E0" }} />}
+              {item.external ? <CalendarPlus size={13} style={{ color: "var(--lab-ink-29a7d192)" }} /> : <Download size={13} style={{ color: "var(--lab-ink-29a7d192)" }} />}
               {item.label}
             </a>
           ))}

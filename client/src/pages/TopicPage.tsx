@@ -238,40 +238,40 @@ export default function TopicPage() {
 
   if (!topic || !content) {
     return (
-      <div className="min-h-screen" style={{ background: "oklch(0.045 0.015 240)" }}>
-        <div className="blueprint-grid relative mx-auto min-h-screen w-full overflow-hidden" style={{ maxWidth: "1100px", background: "#03090D", boxShadow: "0 0 0 1px rgba(0,231,224,0.08), 0 0 80px rgba(3,9,13,0.85)" }}>
+      <div className="min-h-screen" style={{ background: "var(--lab-fill-0bfb3bf2)" }}>
+        <div className="blueprint-grid relative mx-auto min-h-screen w-full overflow-hidden" style={{ maxWidth: "1100px", background: "var(--lab-fill-df808076)", boxShadow: "0 0 0 1px var(--lab-shadow-9dd9f458), 0 0 80px var(--lab-shadow-91f4a02c)" }}>
           <Navbar />
           <main className="relative overflow-hidden px-[clamp(22px,5vw,64px)] py-[clamp(56px,8vw,96px)]">
-            <div className="absolute inset-0 pointer-events-none" style={{ background: "radial-gradient(60% 65% at 82% 34%, rgba(42,140,255,0.11), transparent 68%)" }} />
+            <div className="absolute inset-0 pointer-events-none" style={{ background: "radial-gradient(60% 65% at 82% 34%, var(--lab-fill-fb7f7229), transparent 68%)" }} />
             <div className="relative grid items-center gap-10 lg:grid-cols-[1fr_330px]">
               <section>
-                <div className="mb-5 inline-flex items-center gap-2 rounded-full px-3 py-1.5" style={{ border: "1px solid rgba(244,197,66,0.28)", background: "rgba(244,197,66,0.07)" }}>
-                  <span className="h-1.5 w-1.5 rounded-full" style={{ background: "#F4C542", boxShadow: "0 0 8px #F4C542" }} />
-                  <span className="font-bold uppercase tracking-[0.22em]" style={{ color: "#F4C542", fontFamily: "'IBM Plex Mono', monospace", fontSize: "9px" }}>Route 404 · Signal Interrupted</span>
+                <div className="mb-5 inline-flex items-center gap-2 rounded-full px-3 py-1.5" style={{ border: "1px solid var(--lab-line-7b91e902)", background: "var(--lab-fill-86b7993f)" }}>
+                  <span className="h-1.5 w-1.5 rounded-full" style={{ background: "var(--lab-fill-198e9968)", boxShadow: "0 0 8px var(--lab-shadow-ea14edf7)" }} />
+                  <span className="font-bold uppercase tracking-[0.22em]" style={{ color: "var(--lab-ink-fe08e893)", fontFamily: "'IBM Plex Mono', monospace", fontSize: "9px" }}>Route 404 · Signal Interrupted</span>
                 </div>
-                <h1 className="max-w-2xl" style={{ color: "#EAFBFF", fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(2.8rem, 6vw, 5.6rem)", fontWeight: 800, letterSpacing: "-0.055em", lineHeight: 0.92 }}>
-                  Signal lost.<br /><span style={{ color: "#00E7E0" }}>Choose a live sector.</span>
+                <h1 className="max-w-2xl" style={{ color: "var(--lab-ink-8fca3120)", fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(2.8rem, 6vw, 5.6rem)", fontWeight: 800, letterSpacing: "-0.055em", lineHeight: 0.92 }}>
+                  Signal lost.<br /><span style={{ color: "var(--lab-ink-29a7d192)" }}>Choose a live sector.</span>
                 </h1>
-                <p className="mt-6 max-w-xl text-base leading-relaxed" style={{ color: "rgba(159,195,202,0.78)", fontFamily: "'DM Sans', sans-serif" }}>
+                <p className="mt-6 max-w-xl text-base leading-relaxed" style={{ color: "var(--lab-ink-532f25d0)", fontFamily: "'DM Sans', sans-serif" }}>
                   This topic coordinate is not active. Return to the main command deck or route directly into one of the eight operating systems below.
                 </p>
-                <a href="/" className="mt-7 inline-flex rounded-full px-6 py-3 font-bold transition-all duration-200" style={{ background: "#00E7E0", color: "#03090D", boxShadow: "0 0 24px rgba(0,231,224,0.22)", fontFamily: "'Space Grotesk', sans-serif" }}>
+                <a href="/" className="mt-7 inline-flex rounded-full px-6 py-3 font-bold transition-all duration-200" style={{ background: "var(--lab-fill-ca2c6120)", color: "var(--lab-ink-cca2f1e8)", boxShadow: "0 0 24px var(--lab-shadow-d11b2e1c)", fontFamily: "'Space Grotesk', sans-serif" }}>
                   Return to AI Leverage Lab →
                 </a>
               </section>
-              <aside className="relative overflow-hidden rounded-2xl p-6" style={{ background: "linear-gradient(160deg, rgba(7,27,42,0.95), rgba(3,9,13,0.95))", border: "1px solid rgba(0,231,224,0.18)", boxShadow: "0 24px 70px rgba(0,0,0,0.36)" }}>
-                <div className="absolute inset-x-0 top-0 h-px" style={{ background: "linear-gradient(90deg, #00E7E0, #2A8CFF 62%, transparent)" }} />
+              <aside className="relative overflow-hidden rounded-2xl p-6" style={{ background: "linear-gradient(160deg, var(--lab-fill-b6010c58), var(--lab-fill-6cb615dc))", border: "1px solid var(--lab-line-40161716)", boxShadow: "0 24px 70px var(--lab-shadow-d69ce167)" }}>
+                <div className="absolute inset-x-0 top-0 h-px" style={{ background: "linear-gradient(90deg, var(--lab-fill-ca2c6120), var(--lab-fill-3de674e1) 62%, transparent)" }} />
                 <img src={quantumBolt} alt="" aria-hidden="true" className="mb-5 h-20 w-20" />
-                <div className="font-bold uppercase tracking-[0.2em]" style={{ color: "rgba(159,195,202,0.56)", fontFamily: "'IBM Plex Mono', monospace", fontSize: "8px" }}>Recovery Console</div>
-                <div className="mt-3 flex items-end justify-between border-b pb-3" style={{ borderColor: "rgba(0,231,224,0.1)" }}>
-                  <span style={{ color: "#EAFBFF", fontFamily: "'Space Grotesk', sans-serif", fontWeight: 700 }}>Valid sectors</span>
-                  <span className="tabular-nums" style={{ color: "#00E7E0", fontFamily: "'IBM Plex Mono', monospace", fontSize: "1.4rem", fontWeight: 700 }}>{String(TOPIC_PAGES.length).padStart(2, "0")}</span>
+                <div className="font-bold uppercase tracking-[0.2em]" style={{ color: "var(--lab-ink-e3522125)", fontFamily: "'IBM Plex Mono', monospace", fontSize: "8px" }}>Recovery Console</div>
+                <div className="mt-3 flex items-end justify-between border-b pb-3" style={{ borderColor: "var(--lab-line-177af9ef)" }}>
+                  <span style={{ color: "var(--lab-ink-8fca3120)", fontFamily: "'Space Grotesk', sans-serif", fontWeight: 700 }}>Valid sectors</span>
+                  <span className="tabular-nums" style={{ color: "var(--lab-ink-29a7d192)", fontFamily: "'IBM Plex Mono', monospace", fontSize: "1.4rem", fontWeight: 700 }}>{String(TOPIC_PAGES.length).padStart(2, "0")}</span>
                 </div>
                 <div className="mt-4 space-y-2">
                   {["NAVIGATION", "BRAND LINK", "TOPIC INDEX"].map((label, index) => (
                     <div key={label} className="flex items-center justify-between">
-                      <span style={{ color: "rgba(159,195,202,0.62)", fontFamily: "'IBM Plex Mono', monospace", fontSize: "8px" }}>{label}</span>
-                      <span className="flex items-center gap-1.5" style={{ color: "#00E7E0", fontFamily: "'IBM Plex Mono', monospace", fontSize: "8px" }}><span className="h-1.5 w-1.5 rounded-full" style={{ background: index === 0 ? "#F4C542" : "#00E7E0" }} />READY</span>
+                      <span style={{ color: "var(--lab-ink-761936e5)", fontFamily: "'IBM Plex Mono', monospace", fontSize: "8px" }}>{label}</span>
+                      <span className="flex items-center gap-1.5" style={{ color: "var(--lab-ink-29a7d192)", fontFamily: "'IBM Plex Mono', monospace", fontSize: "8px" }}><span className="h-1.5 w-1.5 rounded-full" style={{ background: index === 0 ? "var(--lab-fill-198e9968)" : "#00E7E0" }} />READY</span>
                     </div>
                   ))}
                 </div>
@@ -279,14 +279,14 @@ export default function TopicPage() {
             </div>
 
             <div className="relative mt-14 flex items-center gap-3" aria-hidden="true">
-              <span style={{ color: "#F4C542", fontFamily: "'IBM Plex Mono', monospace", fontSize: "8px" }}>RECOVERY PATH</span>
-              <div className="h-px flex-1" style={{ background: "linear-gradient(90deg, #00E7E0, #2A8CFF 55%, #F4C542)" }} />
+              <span style={{ color: "var(--lab-ink-fe08e893)", fontFamily: "'IBM Plex Mono', monospace", fontSize: "8px" }}>RECOVERY PATH</span>
+              <div className="h-px flex-1" style={{ background: "linear-gradient(90deg, var(--lab-fill-ca2c6120), var(--lab-fill-3de674e1) 55%, var(--lab-fill-198e9968))" }} />
             </div>
             <div className="relative mt-5 grid grid-cols-2 gap-2 md:grid-cols-4">
               {TOPIC_PAGES.map((item, index) => (
-                <a key={item.id} href={`${item.path}/`} className="flex items-center gap-2 rounded-lg px-3 py-3 text-left transition-all duration-200" style={{ background: "rgba(7,27,42,0.78)", border: "1px solid rgba(0,231,224,0.12)" }}>
+                <a key={item.id} href={`${item.path}/`} className="flex items-center gap-2 rounded-lg px-3 py-3 text-left transition-all duration-200" style={{ background: "var(--lab-fill-5679536f)", border: "1px solid var(--lab-line-35ad0022)" }}>
                   <span className="h-1.5 w-1.5 shrink-0 rounded-full" style={{ background: item.color, boxShadow: `0 0 7px ${item.color}` }} />
-                  <span className="min-w-0"><span className="block tabular-nums" style={{ color: "rgba(159,195,202,0.48)", fontFamily: "'IBM Plex Mono', monospace", fontSize: "7px" }}>{String(index + 1).padStart(2, "0")}</span><span className="block truncate font-bold" style={{ color: "#EAFBFF", fontFamily: "'Space Grotesk', sans-serif", fontSize: "10px" }}>{item.label}</span></span>
+                  <span className="min-w-0"><span className="block tabular-nums" style={{ color: "var(--lab-ink-0fe5b8a9)", fontFamily: "'IBM Plex Mono', monospace", fontSize: "7px" }}>{String(index + 1).padStart(2, "0")}</span><span className="block truncate font-bold" style={{ color: "var(--lab-ink-8fca3120)", fontFamily: "'Space Grotesk', sans-serif", fontSize: "10px" }}>{item.label}</span></span>
                 </a>
               ))}
             </div>
@@ -301,15 +301,15 @@ export default function TopicPage() {
   const pdfLabel = content.relatedPdf === "starterGuide" ? "AI Starter Guide" : "Week 1 Deck";
 
   return (
-    <div className="min-h-screen" style={{ background: "oklch(0.045 0.015 240)" }}>
-    <div className="mx-auto w-full relative blueprint-grid" style={{ maxWidth: "1100px", background: "oklch(0.08 0.02 240)", boxShadow: "0 0 0 1px oklch(0.78 0.15 175 / 0.08), 0 0 80px oklch(0.07 0.02 240 / 0.8)", minHeight: "100vh" }}>
+    <div className="min-h-screen" style={{ background: "var(--lab-fill-0bfb3bf2)" }}>
+    <div className="mx-auto w-full relative blueprint-grid" style={{ maxWidth: "1100px", background: "var(--lab-fill-500c10eb)", boxShadow: "0 0 0 1px var(--lab-shadow-2ba7caa9), 0 0 80px var(--lab-shadow-52cd2a43)", minHeight: "100vh" }}>
       <Navbar />
 
       {/* Hero */}
       <section
         className="pt-12 pb-16 relative overflow-hidden"
         style={{
-          background: `linear-gradient(135deg, oklch(0.08 0.02 240) 0%, color-mix(in oklch, ${topic.color} 5%, oklch(0.08 0.02 240)) 100%)`,
+          background: `linear-gradient(135deg, var(--lab-fill-500c10eb) 0%, color-mix(in oklch, ${topic.color} 5%, var(--lab-fill-500c10eb)) 100%)`,
         }}
       >
         <div
@@ -323,7 +323,7 @@ export default function TopicPage() {
           <a
             href="/"
             className="flex items-center gap-2 mb-8 text-sm font-semibold transition-opacity duration-150"
-            style={{ color: "oklch(0.55 0.06 175)", fontFamily: "'DM Sans', sans-serif" }}
+            style={{ color: "var(--lab-ink-86a2f68a)", fontFamily: "'DM Sans', sans-serif" }}
             onMouseEnter={(e) => ((e.currentTarget as HTMLElement).style.opacity = "0.7")}
             onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.opacity = "1")}
           >
@@ -351,7 +351,7 @@ export default function TopicPage() {
               fontFamily: "'Space Grotesk', sans-serif",
               fontSize: "clamp(2rem, 5vw, 3.5rem)",
               fontWeight: 800,
-              color: "oklch(0.93 0.02 175)",
+              color: "var(--lab-ink-698f925b)",
               letterSpacing: "-0.03em",
               lineHeight: 1.1,
             }}
@@ -360,7 +360,7 @@ export default function TopicPage() {
           </h1>
           <p
             className="text-lg max-w-2xl mb-8"
-            style={{ color: "oklch(0.65 0.05 175)", fontFamily: "'DM Sans', sans-serif", lineHeight: 1.6 }}
+            style={{ color: "var(--lab-ink-376fb9df)", fontFamily: "'DM Sans', sans-serif", lineHeight: 1.6 }}
           >
             {content.sub}
           </p>
@@ -372,7 +372,7 @@ export default function TopicPage() {
               className="px-7 py-3 rounded-full font-bold text-sm transition-all duration-200"
               style={{
                 background: topic.color,
-                color: "oklch(0.08 0.02 240)",
+                color: "var(--lab-ink-50baacb8)",
                 fontFamily: "'Space Grotesk', sans-serif",
                 boxShadow: `0 0 28px color-mix(in oklch, ${topic.color} 45%, transparent)`,
               }}
@@ -422,7 +422,7 @@ export default function TopicPage() {
                 key={i}
                 className="rounded-2xl p-8"
                 style={{
-                  background: "oklch(0.11 0.025 240)",
+                  background: "var(--lab-fill-2ac98ed8)",
                   border: `1px solid color-mix(in oklch, ${topic.color} 15%, transparent)`,
                   boxShadow: `0 0 24px color-mix(in oklch, ${topic.color} 5%, transparent)`,
                 }}
@@ -441,7 +441,7 @@ export default function TopicPage() {
                 </div>
                 <p
                   className="text-base leading-relaxed mb-4"
-                  style={{ color: "oklch(0.65 0.05 175)", fontFamily: "'DM Sans', sans-serif" }}
+                  style={{ color: "var(--lab-ink-376fb9df)", fontFamily: "'DM Sans', sans-serif" }}
                 >
                   {sec.body}
                 </p>
@@ -455,7 +455,7 @@ export default function TopicPage() {
                         />
                         <span
                           className="text-sm leading-relaxed"
-                          style={{ color: "oklch(0.72 0.04 175)", fontFamily: "'DM Sans', sans-serif" }}
+                          style={{ color: "var(--lab-ink-a0ac7bed)", fontFamily: "'DM Sans', sans-serif" }}
                         >
                           {b}
                         </span>
@@ -471,7 +471,7 @@ export default function TopicPage() {
           <div
             className="mt-12 p-8 rounded-2xl text-center"
             style={{
-              background: `linear-gradient(135deg, color-mix(in oklch, ${topic.color} 7%, oklch(0.11 0.025 240)), oklch(0.11 0.025 240))`,
+              background: `linear-gradient(135deg, color-mix(in oklch, ${topic.color} 7%, var(--lab-fill-2ac98ed8)), var(--lab-fill-2ac98ed8))`,
               border: `1px solid color-mix(in oklch, ${topic.color} 25%, transparent)`,
             }}
           >
@@ -482,13 +482,13 @@ export default function TopicPage() {
             </div>
             <h3
               className="text-xl font-bold mb-3"
-              style={{ fontFamily: "'Space Grotesk', sans-serif", color: "oklch(0.93 0.02 175)" }}
+              style={{ fontFamily: "'Space Grotesk', sans-serif", color: "var(--lab-ink-698f925b)" }}
             >
               Ready to master {topic.label}?
             </h3>
             <p
               className="text-sm mb-6"
-              style={{ color: "oklch(0.55 0.06 175)", fontFamily: "'DM Sans', sans-serif" }}
+              style={{ color: "var(--lab-ink-86a2f68a)", fontFamily: "'DM Sans', sans-serif" }}
             >
               Join AI Leverage Lab — live weekly training, real demos, and practical homework designed to help you build more business.
             </p>
@@ -498,7 +498,7 @@ export default function TopicPage() {
                 className="px-8 py-3 rounded-full font-bold text-sm"
                 style={{
                   background: topic.color,
-                  color: "oklch(0.08 0.02 240)",
+                  color: "var(--lab-ink-50baacb8)",
                   fontFamily: "'Space Grotesk', sans-serif",
                   boxShadow: `0 0 28px color-mix(in oklch, ${topic.color} 40%, transparent)`,
                 }}
@@ -525,11 +525,11 @@ export default function TopicPage() {
       <Dawnline index="TOPIC / 02" label="Action Protocol" state="COMPLETE" warm />
 
       {/* Other topics nav */}
-      <section className="py-12" style={{ background: "oklch(0.09 0.022 240)" }}>
+      <section className="py-12" style={{ background: "var(--lab-fill-04c2bc37)" }}>
         <div className="container">
           <div
             className="text-center mb-6 text-xs tracking-widest uppercase font-bold"
-            style={{ color: "oklch(0.45 0.04 175)", fontFamily: "'Space Grotesk', sans-serif" }}
+            style={{ color: "var(--lab-ink-62952d30)", fontFamily: "'Space Grotesk', sans-serif" }}
           >
             Explore Other Topics
           </div>
@@ -540,23 +540,23 @@ export default function TopicPage() {
                 href={`${t.path}/`}
                 className="flex flex-col items-center gap-1.5 p-3 rounded-xl text-center transition-all duration-200"
                 style={{
-                  background: "oklch(0.11 0.025 240)",
+                  background: "var(--lab-fill-2ac98ed8)",
                   border: `1px solid color-mix(in oklch, ${t.color} 18%, transparent)`,
                 }}
                 onMouseEnter={(e) => {
                   const el = e.currentTarget as HTMLElement;
-                  el.style.background = `color-mix(in oklch, ${t.color} 8%, oklch(0.11 0.025 240))`;
+                  el.style.background = `color-mix(in oklch, ${t.color} 8%, var(--lab-fill-2ac98ed8))`;
                   el.style.transform = "translateY(-2px)";
                 }}
                 onMouseLeave={(e) => {
                   const el = e.currentTarget as HTMLElement;
-                  el.style.background = "oklch(0.11 0.025 240)";
+                  el.style.background = "var(--lab-fill-2ac98ed8)";
                   el.style.transform = "translateY(0)";
                 }}
               >
                 <span className="flex items-center gap-1.5" aria-hidden="true">
                   <span className="h-1.5 w-1.5 rounded-full" style={{ background: t.color, boxShadow: `0 0 7px ${t.color}` }} />
-                  <span className="tabular-nums" style={{ color: "rgba(159,195,202,0.56)", fontFamily: "'IBM Plex Mono', monospace", fontSize: "8px" }}>{String(index + 1).padStart(2, "0")}</span>
+                  <span className="tabular-nums" style={{ color: "var(--lab-ink-e3522125)", fontFamily: "'IBM Plex Mono', monospace", fontSize: "8px" }}>{String(index + 1).padStart(2, "0")}</span>
                 </span>
                 <span className="text-xs font-bold" style={{ color: t.color, fontFamily: "'Space Grotesk', sans-serif" }}>
                   {t.label}

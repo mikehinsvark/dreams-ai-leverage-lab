@@ -10,8 +10,8 @@ const REFERRAL_BANNERS: Record<number, { icon: string; label: string; offer: str
     offer: "Gift a friend one FREE week of Claude Cowork Pro. If they subscribe, you get $10 in usage credits per referral.",
     cta: "Get Your Claude Cowork Guest Pass →",
     url: "https://claude.ai/referral/UhFq2KPTiQ?s=cowork&v=apps",
-    color: "oklch(0.78 0.14 75)",
-    bg: "oklch(0.78 0.14 75 / 0.07)",
+    color: "var(--lab-ink-29cbe045)",
+    bg: "var(--lab-fill-e85a933e)",
   },
   9: {
     icon: "⚡",
@@ -19,8 +19,8 @@ const REFERRAL_BANNERS: Record<number, { icon: string; label: string; offer: str
     offer: "Enroll in Manus.ai through Mike's link and get 500 FREE credits to start delegating your first real project.",
     cta: "Claim 500 Free Manus Credits →",
     url: "https://manus.im/invitation/JBXFSN7KDYKZ?utm_source=invitation&utm_medium=social&utm_campaign=copy_link",
-    color: "oklch(0.62 0.18 280)",
-    bg: "oklch(0.62 0.18 280 / 0.07)",
+    color: "var(--lab-ink-49cec45e)",
+    bg: "var(--lab-fill-01136c20)",
   },
 };
 
@@ -28,7 +28,7 @@ const phases = [
   {
     phase: "Weeks 1–2",
     label: "Foundations",
-    color: "oklch(0.78 0.15 175)",
+    color: "var(--lab-ink-415bc7c0)",
     desc: "Tools set up, prompting like a pro, and your personal Business Brief that makes every AI answer sound like YOU.",
     weeks: [
       {
@@ -52,7 +52,7 @@ const phases = [
   {
     phase: "Weeks 3–6",
     label: "Grow",
-    color: "oklch(0.62 0.18 280)",
+    color: "var(--lab-ink-49cec45e)",
     desc: "Ideal client research, outreach that gets replies, 30-day follow-up machines, and a month of content from one hour of work.",
     weeks: [
       {
@@ -92,7 +92,7 @@ const phases = [
   {
     phase: "Weeks 7–9",
     label: "Automate",
-    color: "oklch(0.78 0.14 75)",
+    color: "var(--lab-ink-29cbe045)",
     desc: "NotebookLM for learning on the go, Claude Cowork for real documents and scheduled briefings, and delegating whole projects to AI agents.",
     weeks: [
       {
@@ -124,7 +124,7 @@ const phases = [
   {
     phase: "Weeks 10–12",
     label: "Scale",
-    color: "oklch(0.68 0.18 25)",
+    color: "var(--lab-ink-69956997)",
     desc: "A 5-star client experience system, your AI-powered weekly rhythm, and a 90-day growth plan — plus new income streams most producers never see.",
     weeks: [
       {
@@ -162,8 +162,8 @@ function WeekRow({ week, phaseColor }: { week: typeof phases[0]["weeks"][0]; pha
     <div
       className="rounded-xl overflow-hidden transition-all duration-200"
       style={{
-        background: "oklch(0.11 0.025 240)",
-        border: `1px solid ${open ? phaseColor + " / 0.3" : "oklch(0.78 0.15 175 / 0.1)"}`,
+        background: "var(--lab-fill-2ac98ed8)",
+        border: `1px solid ${open ? phaseColor + " / 0.3" : "var(--lab-line-095264fe)"}`,
         boxShadow: open ? `0 0 20px ${phaseColor} / 0.08` : "none",
       }}
     >
@@ -187,13 +187,13 @@ function WeekRow({ week, phaseColor }: { week: typeof phases[0]["weeks"][0]; pha
         <div className="flex-1 min-w-0">
           <div
             className="text-sm font-bold"
-            style={{ color: "oklch(0.93 0.02 175)", fontFamily: "'Space Grotesk', sans-serif" }}
+            style={{ color: "var(--lab-ink-698f925b)", fontFamily: "'Space Grotesk', sans-serif" }}
           >
             {week.title}
           </div>
           <div
             className="text-xs mt-0.5"
-            style={{ color: "oklch(0.55 0.06 175)", fontFamily: "'DM Sans', sans-serif" }}
+            style={{ color: "var(--lab-ink-86a2f68a)", fontFamily: "'DM Sans', sans-serif" }}
           >
             Tool focus: {week.tools}
           </div>
@@ -212,7 +212,7 @@ function WeekRow({ week, phaseColor }: { week: typeof phases[0]["weeks"][0]; pha
         <ChevronDown
           size={16}
           style={{
-            color: "oklch(0.55 0.06 175)",
+            color: "var(--lab-ink-86a2f68a)",
             transform: open ? "rotate(180deg)" : "rotate(0deg)",
             transition: "transform 0.2s",
             flexShrink: 0,
@@ -222,29 +222,29 @@ function WeekRow({ week, phaseColor }: { week: typeof phases[0]["weeks"][0]; pha
       {open && (
         <div
           className="px-4 pb-4 pt-0"
-          style={{ borderTop: "1px solid oklch(0.78 0.15 175 / 0.08)" }}
+          style={{ borderTop: "1px solid var(--lab-line-46538ef9)" }}
         >
           <p
             className="text-sm leading-relaxed mb-3 pt-3"
-            style={{ color: "oklch(0.65 0.05 175)", fontFamily: "'DM Sans', sans-serif" }}
+            style={{ color: "var(--lab-ink-376fb9df)", fontFamily: "'DM Sans', sans-serif" }}
           >
             {week.detail}
           </p>
           <div
             className="flex items-start gap-2 p-3 rounded-lg"
-            style={{ background: "oklch(0.78 0.14 75 / 0.06)", border: "1px solid oklch(0.78 0.14 75 / 0.2)" }}
+            style={{ background: "var(--lab-fill-830690a3)", border: "1px solid var(--lab-line-7cebec22)" }}
           >
             <span className="text-base flex-shrink-0">📋</span>
             <div>
               <span
                 className="text-xs font-bold"
-                style={{ color: "oklch(0.78 0.14 75)", fontFamily: "'Space Grotesk', sans-serif" }}
+                style={{ color: "var(--lab-ink-29cbe045)", fontFamily: "'Space Grotesk', sans-serif" }}
               >
                 Homework:{" "}
               </span>
               <span
                 className="text-xs"
-                style={{ color: "oklch(0.65 0.05 175)", fontFamily: "'DM Sans', sans-serif" }}
+                style={{ color: "var(--lab-ink-376fb9df)", fontFamily: "'DM Sans', sans-serif" }}
               >
                 {week.homework}
               </span>
@@ -285,7 +285,7 @@ function WeekRow({ week, phaseColor }: { week: typeof phases[0]["weeks"][0]; pha
                   </div>
                   <div
                     className="text-xs leading-relaxed"
-                    style={{ color: "oklch(0.65 0.05 175)", fontFamily: "'DM Sans', sans-serif" }}
+                    style={{ color: "var(--lab-ink-376fb9df)", fontFamily: "'DM Sans', sans-serif" }}
                   >
                     {r.offer}
                   </div>
@@ -331,14 +331,14 @@ export default function CurriculumSection() {
               fontFamily: "'Space Grotesk', sans-serif",
               fontSize: "clamp(1.8rem, 4vw, 2.6rem)",
               fontWeight: 800,
-              color: "oklch(0.93 0.02 175)",
+              color: "var(--lab-ink-698f925b)",
             }}
           >
             The Complete Curriculum
           </h2>
           <p
             className="text-base max-w-xl mx-auto reveal"
-            style={{ color: "oklch(0.65 0.05 175)", fontFamily: "'DM Sans', sans-serif" }}
+            style={{ color: "var(--lab-ink-376fb9df)", fontFamily: "'DM Sans', sans-serif" }}
           >
             By Week 12, you'll have a complete AI-powered operating system running inside your business. Click any week to see the full plan.
           </p>
@@ -347,15 +347,15 @@ export default function CurriculumSection() {
         {/* Phase progress bar */}
         <div
           className="grid grid-cols-2 sm:grid-cols-4 rounded-xl overflow-hidden mb-10 reveal"
-          style={{ border: "1px solid oklch(0.78 0.15 175 / 0.15)" }}
+          style={{ border: "1px solid var(--lab-line-71f7c2b1)" }}
         >
           {phases.map((p, i) => (
             <div
               key={i}
               className="p-4 text-center"
               style={{
-                background: "oklch(0.11 0.025 240)",
-                borderRight: i < phases.length - 1 ? "1px solid oklch(0.78 0.15 175 / 0.1)" : "none",
+                background: "var(--lab-fill-2ac98ed8)",
+                borderRight: i < phases.length - 1 ? "1px solid var(--lab-line-095264fe)" : "none",
               }}
             >
               <div
@@ -366,7 +366,7 @@ export default function CurriculumSection() {
               </div>
               <div
                 className="text-sm font-black"
-                style={{ color: "oklch(0.93 0.02 175)", fontFamily: "'Space Grotesk', sans-serif" }}
+                style={{ color: "var(--lab-ink-698f925b)", fontFamily: "'Space Grotesk', sans-serif" }}
               >
                 {p.label}
               </div>
@@ -396,7 +396,7 @@ export default function CurriculumSection() {
               </div>
               <p
                 className="text-sm mb-4"
-                style={{ color: "oklch(0.55 0.06 175)", fontFamily: "'DM Sans', sans-serif" }}
+                style={{ color: "var(--lab-ink-86a2f68a)", fontFamily: "'DM Sans', sans-serif" }}
               >
                 {phase.desc}
               </p>

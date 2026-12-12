@@ -9,10 +9,10 @@ import quantumBolt from "@/assets/brand/ai-leverage-lab-icon.svg";
 const HERO_IMAGE = "https://d2xsxph8kpxj0f.cloudfront.net/310519663540400260/NPKEju6a8tZEcsR375b28w/hero-main-6pXgkmpBShCiMeNcqm3tLH.webp";
 
 const statusCards = [
-  { label: "SYSTEM STATUS", value: "ONLINE", color: "oklch(0.78 0.15 175)", icon: "⚡", pulse: true },
-  { label: "ACTIVE PRODUCERS", value: "11,000+", color: "oklch(0.62 0.18 280)", icon: "👥" },
-  { label: "NETWORK STRENGTH", value: "98.7%", color: "oklch(0.78 0.14 75)", icon: "🌐" },
-  { label: "AI TOOLS READY", value: "5 FREE", color: "oklch(0.68 0.15 240)", icon: "🤖" },
+  { label: "SYSTEM STATUS", value: "ONLINE", color: "var(--lab-ink-415bc7c0)", icon: "⚡", pulse: true },
+  { label: "ACTIVE PRODUCERS", value: "11,000+", color: "var(--lab-ink-49cec45e)", icon: "👥" },
+  { label: "NETWORK STRENGTH", value: "98.7%", color: "var(--lab-ink-29cbe045)", icon: "🌐" },
+  { label: "AI TOOLS READY", value: "5 FREE", color: "var(--lab-ink-425a60be)", icon: "🤖" },
 ];
 
 const resourceLinks = [
@@ -21,7 +21,7 @@ const resourceLinks = [
     ariaLabel: "Open AI Leverage Lab Google Drive documents",
     href: "https://drive.google.com/drive/folders/1tR2fmwFxFq9xd3RYwWYO3OJdZ07YMojA?usp=sharing",
     icon: FolderOpen,
-    color: "#F4C542",
+    color: "var(--lab-ink-fe08e893)",
     external: true,
   },
   {
@@ -29,7 +29,7 @@ const resourceLinks = [
     ariaLabel: "Watch the AI Era film",
     href: "/ai-era/",
     icon: Film,
-    color: "#00E7E0",
+    color: "var(--lab-ink-29a7d192)",
     external: false,
   },
   {
@@ -37,7 +37,7 @@ const resourceLinks = [
     ariaLabel: "Open the AI Genie Team",
     href: "/genies/",
     icon: Zap,
-    color: "#63A7FF",
+    color: "var(--lab-ink-51d91e12)",
     external: false,
   },
   {
@@ -45,7 +45,7 @@ const resourceLinks = [
     ariaLabel: "Explore the AI Leverage Lab field guide library",
     href: "https://dbrlibrary.com/aileveragelab/",
     icon: BookOpen,
-    color: "#55E6CA",
+    color: "var(--lab-ink-55953eb9)",
     external: true,
   },
   {
@@ -53,7 +53,7 @@ const resourceLinks = [
     ariaLabel: "View the AI Learning Lab class agenda",
     href: "/agenda/#overview",
     icon: CalendarDays,
-    color: "#9B8CFF",
+    color: "var(--lab-ink-3305b7ee)",
     external: false,
   },
 ];
@@ -67,16 +67,16 @@ export default function HeroSection() {
   }, []);
 
   return (
-    <section className="relative flex flex-col overflow-hidden" style={{ background: "#03090D" }}>
+    <section data-theme-island="dark" className="lab-hero relative flex flex-col overflow-hidden" style={{ background: "var(--lab-fill-df808076)" }}>
       <div className="absolute inset-0 z-0" aria-hidden="true">
         <img src={HERO_IMAGE} alt="" className="h-full w-full object-cover" style={{ opacity: 0.18 }} />
         <div
           className="absolute inset-0"
-          style={{ background: "linear-gradient(135deg, rgba(3,9,13,0.98) 0%, rgba(7,27,42,0.82) 55%, rgba(3,9,13,0.94) 100%)" }}
+          style={{ background: "linear-gradient(135deg, var(--lab-fill-57194185) 0%, var(--lab-fill-e6b21d75) 55%, var(--lab-fill-1c223ad9) 100%)" }}
         />
         <div
           className="absolute inset-0"
-          style={{ background: "radial-gradient(65% 55% at 62% 42%, rgba(0,231,224,0.08) 0%, transparent 65%)" }}
+          style={{ background: "radial-gradient(65% 55% at 62% 42%, var(--lab-fill-adea3081) 0%, transparent 65%)" }}
         />
       </div>
 
@@ -96,11 +96,11 @@ export default function HeroSection() {
                 <div
                   key={card.label}
                   className="rounded-lg px-3 py-2"
-                  style={{ background: "oklch(0.1 0.025 240 / 0.92)", border: "1px solid oklch(0.78 0.15 175 / 0.14)", backdropFilter: "blur(8px)" }}
+                  style={{ background: "var(--lab-fill-0be67358)", border: "1px solid var(--lab-line-98d7b8ad)", backdropFilter: "blur(8px)" }}
                 >
                   <div className="mb-0.5 flex items-center gap-1.5">
                     <span style={{ fontSize: "11px" }}>{card.icon}</span>
-                    <span className="text-xs uppercase tracking-wider" style={{ color: "oklch(0.4 0.04 175)", fontFamily: "'Space Grotesk', sans-serif", fontSize: "9px" }}>
+                    <span className="text-xs uppercase tracking-wider" style={{ color: "var(--lab-ink-374d3e6e)", fontFamily: "'Space Grotesk', sans-serif", fontSize: "9px" }}>
                       {card.label}
                     </span>
                   </div>
@@ -122,7 +122,7 @@ export default function HeroSection() {
                 href={PDF_URLS.starterGuide}
                 download="DBR-AI-Starter-Guide.pdf"
                 className="mt-0.5 flex items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-bold transition-all duration-200"
-                style={{ background: "oklch(0.78 0.15 175 / 0.07)", border: "1px solid oklch(0.78 0.15 175 / 0.28)", color: "oklch(0.78 0.15 175)", fontFamily: "'Space Grotesk', sans-serif", fontSize: "10px" }}
+                style={{ background: "var(--lab-fill-77576b0c)", border: "1px solid var(--lab-line-ad906694)", color: "var(--lab-ink-415bc7c0)", fontFamily: "'Space Grotesk', sans-serif", fontSize: "10px" }}
               >
                 <Download size={11} /> AI Starter Guide PDF
               </a>
@@ -138,7 +138,7 @@ export default function HeroSection() {
             >
               <div
                 className="mb-3 inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-xs font-semibold uppercase tracking-widest"
-                style={{ background: "rgba(0,231,224,0.08)", border: "1px solid rgba(0,231,224,0.26)", color: "#00E7E0", fontFamily: "'Space Grotesk', sans-serif", fontSize: "10px" }}
+                style={{ background: "var(--lab-fill-adea3081)", border: "1px solid var(--lab-line-bf0055b5)", color: "var(--lab-ink-29a7d192)", fontFamily: "'Space Grotesk', sans-serif", fontSize: "10px" }}
               >
                 <img src={quantumBolt} alt="" aria-hidden="true" className="h-4 w-4" />
                 Quantum Bolt · Live AI Accelerator
@@ -151,7 +151,7 @@ export default function HeroSection() {
               <div className="mb-2 flex flex-col items-center justify-center gap-2 sm:flex-row sm:gap-3 md:justify-start">
                 <div
                   className="flex h-[82px] w-[82px] shrink-0 items-center justify-center sm:h-[92px] sm:w-[92px]"
-                  style={{ background: "radial-gradient(circle, rgba(0,231,224,0.13) 0%, rgba(42,140,255,0.04) 52%, transparent 72%)" }}
+                  style={{ background: "radial-gradient(circle, var(--lab-fill-f4ca63fe) 0%, var(--lab-fill-c9b0bcbd) 52%, transparent 72%)" }}
                 >
                   <img src={quantumBolt} alt="" aria-hidden="true" className="h-[84%] w-[84%] object-contain" />
                 </div>
@@ -159,24 +159,24 @@ export default function HeroSection() {
                   className="leading-[0.88]"
                   style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(2.2rem, 4.8vw, 3.6rem)", fontWeight: 800, letterSpacing: "-0.045em" }}
                 >
-                  <span style={{ color: "#00E7E0", textShadow: "0 0 28px rgba(0,231,224,0.2)" }}>AI</span>{" "}
-                  <span style={{ color: "#EAFBFF" }}>Leverage</span>
+                  <span style={{ color: "var(--lab-ink-29a7d192)", textShadow: "0 0 28px var(--lab-shadow-e41bea96)" }}>AI</span>{" "}
+                  <span style={{ color: "var(--lab-ink-8fca3120)" }}>Leverage</span>
                   <br />
-                  <span style={{ color: "#00E7E0", textShadow: "0 0 28px rgba(42,140,255,0.18)" }}>Lab</span>
-                  <sup className="ml-1 align-top text-[0.28em] tracking-normal" style={{ color: "#00E7E0" }}>™</sup>
+                  <span style={{ color: "var(--lab-ink-29a7d192)", textShadow: "0 0 28px var(--lab-shadow-398da392)" }}>Lab</span>
+                  <sup className="ml-1 align-top text-[0.28em] tracking-normal" style={{ color: "var(--lab-ink-29a7d192)" }}>™</sup>
                 </h1>
               </div>
 
               <div className="mb-2 flex items-center justify-center gap-2 md:justify-start">
-                <div className="h-px w-6" style={{ background: "#F4C542" }} />
-                <span className="text-xs font-bold uppercase tracking-[0.23em]" style={{ color: "#9FC3CA", fontFamily: "'Space Grotesk', sans-serif", fontSize: "9px" }}>
+                <div className="h-px w-6" style={{ background: "var(--lab-fill-198e9968)" }} />
+                <span className="text-xs font-bold uppercase tracking-[0.23em]" style={{ color: "var(--lab-ink-b687147c)", fontFamily: "'Space Grotesk', sans-serif", fontSize: "9px" }}>
                   Leverage · Speed · Action
                 </span>
-                <div className="h-px w-6" style={{ background: "#F4C542" }} />
+                <div className="h-px w-6" style={{ background: "var(--lab-fill-198e9968)" }} />
               </div>
 
-              <p className="mx-auto mb-3 max-w-md leading-snug md:mx-0" style={{ color: "oklch(0.7 0.04 175)", fontFamily: "'DM Sans', sans-serif", fontSize: "clamp(0.8rem, 1.4vw, 0.93rem)" }}>
-                12-week live training for independent producers. <strong style={{ color: "#EAFBFF" }}>USE AI</strong> to prospect more, follow up better, and automate the busywork. <span style={{ color: "#F4C542", fontWeight: 600 }}>No coding. Just more business.</span>
+              <p className="mx-auto mb-3 max-w-md leading-snug md:mx-0" style={{ color: "var(--lab-ink-6c3435a1)", fontFamily: "'DM Sans', sans-serif", fontSize: "clamp(0.8rem, 1.4vw, 0.93rem)" }}>
+                12-week live training for independent producers. <strong style={{ color: "var(--lab-ink-8fca3120)" }}>USE AI</strong> to prospect more, follow up better, and automate the busywork. <span style={{ color: "var(--lab-ink-fe08e893)", fontWeight: 600 }}>No coding. Just more business.</span>
               </p>
 
               <div className="flex flex-col items-center gap-2 md:items-start">
@@ -185,7 +185,7 @@ export default function HeroSection() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="rounded-full px-5 py-2.5 font-bold transition-all duration-200 hover:scale-[1.04]"
-                  style={{ background: "#00E7E0", color: "#03090D", fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(0.78rem, 1.3vw, 0.88rem)", boxShadow: "0 0 24px rgba(0,231,224,0.28)" }}
+                  style={{ background: "var(--lab-fill-ca2c6120)", color: "var(--lab-ink-cca2f1e8)", fontFamily: "'Space Grotesk', sans-serif", fontSize: "clamp(0.78rem, 1.3vw, 0.88rem)", boxShadow: "0 0 24px var(--lab-shadow-f9eaa5d2)" }}
                 >
                   Human Intelligence Operating System →
                 </a>
@@ -215,7 +215,7 @@ export default function HeroSection() {
               </div>
 
               <div className="mt-4 lg:hidden">
-                <div className="mb-2 text-center text-xs font-bold uppercase tracking-widest md:text-left" style={{ color: "oklch(0.38 0.04 175)", fontFamily: "'Space Grotesk', sans-serif", fontSize: "9px" }}>
+                <div className="mb-2 text-center text-xs font-bold uppercase tracking-widest md:text-left" style={{ color: "var(--lab-ink-3cb05f29)", fontFamily: "'Space Grotesk', sans-serif", fontSize: "9px" }}>
                   Master These AI Tools
                 </div>
                 <div className="flex flex-wrap justify-center gap-2 md:justify-start">
@@ -223,7 +223,7 @@ export default function HeroSection() {
                     <div
                       key={tool.name}
                       className="flex items-center justify-center overflow-hidden"
-                      style={{ width: "52px", height: "52px", borderRadius: "14px", background: "oklch(0.06 0.015 240)", border: "1px solid oklch(0.78 0.15 175 / 0.2)" }}
+                      style={{ width: "52px", height: "52px", borderRadius: "14px", background: "var(--lab-fill-51f855a1)", border: "1px solid var(--lab-line-9357156d)" }}
                       title={tool.name}
                     >
                       <img src={tool.src} alt={tool.name} className="h-full w-full object-cover" />
@@ -252,10 +252,10 @@ export default function HeroSection() {
               opacity: visible ? 1 : 0,
               transform: visible ? "translateY(0)" : "translateY(10px)",
               transition: "opacity 0.6s cubic-bezier(0.23,1,0.32,1) 0.45s, transform 0.6s cubic-bezier(0.23,1,0.32,1) 0.45s",
-              borderTop: "1px solid oklch(0.78 0.15 175 / 0.1)",
+              borderTop: "1px solid var(--lab-line-095264fe)",
             }}
           >
-            <div className="mb-2 text-center text-xs font-bold uppercase tracking-widest" style={{ color: "oklch(0.38 0.04 175)", fontFamily: "'Space Grotesk', sans-serif", fontSize: "9px" }}>
+            <div className="mb-2 text-center text-xs font-bold uppercase tracking-widest" style={{ color: "var(--lab-ink-3cb05f29)", fontFamily: "'Space Grotesk', sans-serif", fontSize: "9px" }}>
               Explore Topics
             </div>
             <div className="grid grid-cols-4 gap-1.5 sm:grid-cols-8">
@@ -265,25 +265,25 @@ export default function HeroSection() {
                   href={`${topic.path}/`}
                   className="flex flex-col items-center gap-1 rounded-lg px-1 py-2 text-center transition-all duration-200"
                   style={{
-                    background: "oklch(0.1 0.025 240 / 0.85)",
+                    background: "var(--lab-fill-0a8f1459)",
                     border: `1px solid color-mix(in oklch, ${topic.color} 18%, transparent)`,
                     backdropFilter: "blur(8px)",
                     transitionDelay: `${index * 30}ms`,
                   }}
                   onMouseEnter={(event) => {
-                    event.currentTarget.style.background = `color-mix(in oklch, ${topic.color} 9%, oklch(0.1 0.025 240))`;
+                    event.currentTarget.style.background = `color-mix(in oklch, ${topic.color} 9%, var(--lab-fill-14f3c060))`;
                     event.currentTarget.style.transform = "translateY(-2px)";
                     event.currentTarget.style.boxShadow = `0 0 18px color-mix(in oklch, ${topic.color} 18%, transparent)`;
                   }}
                   onMouseLeave={(event) => {
-                    event.currentTarget.style.background = "oklch(0.1 0.025 240 / 0.85)";
+                    event.currentTarget.style.background = "var(--lab-fill-0a8f1459)";
                     event.currentTarget.style.transform = "translateY(0)";
                     event.currentTarget.style.boxShadow = "none";
                   }}
                 >
                   <span className="flex items-center gap-1" aria-hidden="true">
                     <span className="h-1.5 w-1.5 rounded-full" style={{ background: topic.color, boxShadow: `0 0 7px ${topic.color}` }} />
-                    <span className="tabular-nums" style={{ color: "rgba(159,195,202,0.7)", fontFamily: "'IBM Plex Mono', monospace", fontSize: "8px" }}>
+                    <span className="tabular-nums" style={{ color: "var(--lab-ink-eedcc7cd)", fontFamily: "'IBM Plex Mono', monospace", fontSize: "8px" }}>
                       {String(index + 1).padStart(2, "0")}
                     </span>
                   </span>

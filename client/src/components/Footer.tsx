@@ -1,6 +1,8 @@
 /* Electric Blueprint × Quantum Bolt footer: official brand lockup, restrained cyan accents, and clear DBR parent-company attribution. */
 import brandLogo from "@/assets/brand/ai-leverage-lab-logo-dark.svg";
 
+import brandLogoLight from "@/assets/brand/ai-leverage-lab-logo-light.svg";
+
 const footerLinks = [
   { label: "Fast Start", href: "https://dreamsfaststart.com" },
   { label: "Renewals For Life", href: "https://renewalsforlife.com/" },
@@ -12,8 +14,8 @@ export default function Footer() {
   return (
     <footer
       style={{
-        background: "oklch(0.06 0.018 240)",
-        borderTop: "1px solid oklch(0.78 0.15 175 / 0.12)",
+        background: "var(--lab-fill-76a76fc5)",
+        borderTop: "1px solid var(--lab-line-af879ab3)",
       }}
     >
       <div className="container py-8">
@@ -28,12 +30,13 @@ export default function Footer() {
               <img
                 src={brandLogo}
                 alt="AI Leverage Lab — While You Sleep"
-                className="h-auto w-[280px] max-w-full"
+                className="lab-brand-dark h-auto w-[280px] max-w-full"
               />
+              <img src={brandLogoLight} alt="AI Leverage Lab — While You Sleep" className="lab-brand-light h-auto w-[280px] max-w-full" />
             </a>
             <div
               className="mt-1 text-xs"
-              style={{ color: "oklch(0.45 0.04 175)", fontFamily: "'DM Sans', sans-serif" }}
+              style={{ color: "var(--lab-ink-62952d30)", fontFamily: "'DM Sans', sans-serif" }}
             >
               A Dreams Business Resources innovation · dreamsfaststart.com
             </div>
@@ -49,11 +52,11 @@ export default function Footer() {
                 rel={link.featured ? undefined : "noopener noreferrer"}
                 className="text-sm font-semibold rounded-full px-1.5 py-0.5 transition-all duration-150"
                 style={{
-                  color: link.featured ? "oklch(0.82 0.15 75)" : "oklch(0.78 0.15 175)",
+                  color: link.featured ? "var(--lab-ink-668141aa)" : "var(--lab-ink-415bc7c0)",
                   fontFamily: "'DM Sans', sans-serif",
-                  textShadow: link.featured ? "0 0 12px oklch(0.78 0.14 75 / 0.45)" : "none",
+                  textShadow: link.featured ? "0 0 12px var(--lab-shadow-5f7e454a)" : "none",
                   borderBottom: link.featured
-                    ? "1px solid oklch(0.78 0.14 75 / 0.55)"
+                    ? "1px solid var(--lab-line-696b8c57)"
                     : "1px solid transparent",
                 }}
                 onMouseEnter={(e) => ((e.target as HTMLElement).style.opacity = "0.7")}
@@ -68,15 +71,15 @@ export default function Footer() {
         <div
           className="mt-6 pt-6 text-center text-xs leading-relaxed"
           style={{
-            color: "oklch(0.35 0.03 175)",
-            borderTop: "1px solid oklch(0.78 0.15 175 / 0.08)",
+            color: "var(--lab-ink-6884b65b)",
+            borderTop: "1px solid var(--lab-line-46538ef9)",
             fontFamily: "'DM Sans', sans-serif",
           }}
         >
           © 2026 Dreams Business Resources · Mike Hinsvark, Senior Agency Partner ·{" "}
           <a
             href="mailto:mikeceo@gmail.com"
-            style={{ color: "oklch(0.78 0.15 175)" }}
+            style={{ color: "var(--lab-ink-415bc7c0)" }}
           >
             mikeceo@gmail.com
           </a>

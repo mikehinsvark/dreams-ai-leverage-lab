@@ -7,25 +7,25 @@ const benefits = [
     icon: "💰",
     title: "Income For Life",
     desc: "Group sales income compounds over time. Help one business owner say yes and earn residual income on their entire team.",
-    color: "oklch(0.78 0.14 75)",
+    color: "var(--lab-ink-29cbe045)",
   },
   {
     icon: "🤝",
     title: "Strategic Partnerships",
     desc: "Business owners who learn AI through you become natural partners for the B2B division — they already trust you.",
-    color: "oklch(0.78 0.15 175)",
+    color: "var(--lab-ink-415bc7c0)",
   },
   {
     icon: "📈",
     title: "Scale Without Limits",
     desc: "One B2B relationship can be worth more than dozens of individual clients. AI makes finding and approaching them effortless.",
-    color: "oklch(0.62 0.18 280)",
+    color: "var(--lab-ink-49cec45e)",
   },
   {
     icon: "🎯",
     title: "Warm Positioning",
     desc: "When you lead with AI training that helps their business, you're not selling — you're serving. The B2B conversation opens naturally.",
-    color: "oklch(0.68 0.15 240)",
+    color: "var(--lab-ink-425a60be)",
   },
 ];
 
@@ -66,16 +66,16 @@ export default function B2BSection() {
           <div
             className="absolute inset-0"
             style={{
-              background: "linear-gradient(135deg, oklch(0.08 0.02 240 / 0.95) 0%, oklch(0.08 0.02 240 / 0.8) 60%, oklch(0.08 0.02 240 / 0.9) 100%)",
+              background: "linear-gradient(135deg, var(--lab-fill-5ae3d7c2) 0%, var(--lab-fill-1e8d8a53) 60%, var(--lab-fill-09e94871) 100%)",
             }}
           />
           <div className="relative z-10 p-8 md:p-12 max-w-2xl">
             <div
               className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full mb-6 text-xs font-bold tracking-widest uppercase"
               style={{
-                background: "oklch(0.78 0.14 75 / 0.1)",
-                border: "1px solid oklch(0.78 0.14 75 / 0.3)",
-                color: "oklch(0.78 0.14 75)",
+                background: "var(--lab-fill-b658a2c2)",
+                border: "1px solid var(--lab-line-916853d5)",
+                color: "var(--lab-ink-29cbe045)",
                 fontFamily: "'Space Grotesk', sans-serif",
               }}
             >
@@ -87,32 +87,32 @@ export default function B2BSection() {
                 fontFamily: "'Space Grotesk', sans-serif",
                 fontSize: "clamp(1.8rem, 4vw, 2.8rem)",
                 fontWeight: 800,
-                color: "oklch(0.93 0.02 175)",
+                color: "var(--lab-ink-698f925b)",
                 lineHeight: 1.15,
               }}
             >
               A Bigger Vision:{" "}
-              <span style={{ color: "oklch(0.78 0.14 75)", textShadow: "0 0 30px oklch(0.78 0.14 75 / 0.4)" }}>
+              <span style={{ color: "var(--lab-ink-29cbe045)", textShadow: "0 0 30px var(--lab-shadow-e450a6a9)" }}>
                 Business Growth Through AI
               </span>
             </h2>
             <p
               className="text-base leading-relaxed mb-6"
-              style={{ color: "oklch(0.75 0.04 175)", fontFamily: "'DM Sans', sans-serif" }}
+              style={{ color: "var(--lab-ink-c5fa8595)", fontFamily: "'DM Sans', sans-serif" }}
             >
               By Week 12, you won't just be a better producer — you'll be an AI-powered business advisor. That positions you to have a very different conversation with business owners: not "buy my product," but "let me show you how AI can transform your business." And that conversation opens the door to the most powerful income opportunity in the DBR model.
             </p>
             <div
               className="inline-flex items-center gap-2 px-5 py-3 rounded-xl"
               style={{
-                background: "oklch(0.78 0.14 75 / 0.08)",
-                border: "1px solid oklch(0.78 0.14 75 / 0.3)",
+                background: "var(--lab-fill-74f71de7)",
+                border: "1px solid var(--lab-line-916853d5)",
               }}
             >
               <span className="text-xl">💡</span>
               <span
                 className="text-sm font-semibold italic"
-                style={{ color: "oklch(0.78 0.14 75)", fontFamily: "'DM Sans', sans-serif" }}
+                style={{ color: "var(--lab-ink-29cbe045)", fontFamily: "'DM Sans', sans-serif" }}
               >
                 "Help them see the light — and earn income for life on group sales."
               </span>
@@ -127,7 +127,7 @@ export default function B2BSection() {
               key={i}
               className="reveal rounded-2xl p-6 text-center"
               style={{
-                background: "oklch(0.11 0.025 240)",
+                background: "var(--lab-fill-2ac98ed8)",
                 border: `1px solid color-mix(in oklch, ${b.color} 25%, transparent)`,
                 transitionDelay: `${i * 70}ms`,
               }}
@@ -141,7 +141,7 @@ export default function B2BSection() {
               </h3>
               <p
                 className="text-sm leading-relaxed"
-                style={{ color: "oklch(0.65 0.05 175)", fontFamily: "'DM Sans', sans-serif" }}
+                style={{ color: "var(--lab-ink-376fb9df)", fontFamily: "'DM Sans', sans-serif" }}
               >
                 {b.desc}
               </p>
@@ -153,19 +153,19 @@ export default function B2BSection() {
         <div
           className="p-8 rounded-2xl reveal"
           style={{
-            background: "oklch(0.11 0.025 240)",
-            border: "1px solid oklch(0.78 0.15 175 / 0.15)",
+            background: "var(--lab-fill-2ac98ed8)",
+            border: "1px solid var(--lab-line-71f7c2b1)",
           }}
         >
           <h3
             className="text-lg font-bold mb-2 text-center"
-            style={{ fontFamily: "'Space Grotesk', sans-serif", color: "oklch(0.93 0.02 175)" }}
+            style={{ fontFamily: "'Space Grotesk', sans-serif", color: "var(--lab-ink-698f925b)" }}
           >
             Who You Can Now Approach
           </h3>
           <p
             className="text-sm text-center mb-6"
-            style={{ color: "oklch(0.55 0.06 175)", fontFamily: "'DM Sans', sans-serif" }}
+            style={{ color: "var(--lab-ink-86a2f68a)", fontFamily: "'DM Sans', sans-serif" }}
           >
             Every business owner you help with AI becomes a potential strategic partner for the B2B division.
           </p>
@@ -175,9 +175,9 @@ export default function B2BSection() {
                 key={i}
                 className="px-4 py-2 rounded-full text-sm font-medium"
                 style={{
-                  background: "oklch(0.78 0.15 175 / 0.06)",
-                  border: "1px solid oklch(0.78 0.15 175 / 0.2)",
-                  color: "oklch(0.78 0.15 175)",
+                  background: "var(--lab-fill-ed6188af)",
+                  border: "1px solid var(--lab-line-9357156d)",
+                  color: "var(--lab-ink-415bc7c0)",
                   fontFamily: "'DM Sans', sans-serif",
                 }}
               >
@@ -192,27 +192,27 @@ export default function B2BSection() {
           <div
             className="p-8 rounded-2xl reveal"
             style={{
-              background: "linear-gradient(135deg, oklch(0.78 0.14 75 / 0.05), oklch(0.62 0.18 280 / 0.05))",
-              border: "1px solid oklch(0.78 0.14 75 / 0.2)",
+              background: "linear-gradient(135deg, var(--lab-fill-07c6d28e), var(--lab-fill-6ce3d322))",
+              border: "1px solid var(--lab-line-7cebec22)",
             }}
           >
             <div className="grid md:grid-cols-2 gap-8 items-center">
               <div>
                 <h3
                   className="text-xl font-bold mb-4"
-                  style={{ fontFamily: "'Space Grotesk', sans-serif", color: "oklch(0.93 0.02 175)" }}
+                  style={{ fontFamily: "'Space Grotesk', sans-serif", color: "var(--lab-ink-698f925b)" }}
                 >
                   The AI Prospecting Advantage for B2B
                 </h3>
                 <p
                   className="text-sm leading-relaxed mb-4"
-                  style={{ color: "oklch(0.65 0.05 175)", fontFamily: "'DM Sans', sans-serif" }}
+                  style={{ color: "var(--lab-ink-376fb9df)", fontFamily: "'DM Sans', sans-serif" }}
                 >
                   With the skills from this program, you can research any business owner in your market, understand their challenges, and craft outreach that speaks directly to their pain points — before you ever pick up the phone.
                 </p>
                 <p
                   className="text-sm leading-relaxed"
-                  style={{ color: "oklch(0.65 0.05 175)", fontFamily: "'DM Sans', sans-serif" }}
+                  style={{ color: "var(--lab-ink-376fb9df)", fontFamily: "'DM Sans', sans-serif" }}
                 >
                   AI turns cold prospecting into warm conversations. And warm conversations with business owners are where the biggest income opportunities live.
                 </p>
@@ -228,9 +228,9 @@ export default function B2BSection() {
                     <div
                       className="w-7 h-7 rounded-full flex items-center justify-center text-xs font-black flex-shrink-0"
                       style={{
-                        background: "oklch(0.78 0.14 75 / 0.12)",
-                        border: "1px solid oklch(0.78 0.14 75 / 0.3)",
-                        color: "oklch(0.78 0.14 75)",
+                        background: "var(--lab-fill-31eda679)",
+                        border: "1px solid var(--lab-line-916853d5)",
+                        color: "var(--lab-ink-29cbe045)",
                         fontFamily: "'Space Grotesk', sans-serif",
                       }}
                     >
@@ -238,7 +238,7 @@ export default function B2BSection() {
                     </div>
                     <p
                       className="text-sm leading-relaxed"
-                      style={{ color: "oklch(0.65 0.05 175)", fontFamily: "'DM Sans', sans-serif" }}
+                      style={{ color: "var(--lab-ink-376fb9df)", fontFamily: "'DM Sans', sans-serif" }}
                     >
                       {s.text}
                     </p>

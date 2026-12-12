@@ -6,20 +6,20 @@ export default function CTASection() {
   const ref = useScrollReveal();
 
   return (
-    <section id="register" className="py-24" ref={ref} style={{ background: "oklch(0.09 0.022 240)" }}>
+    <section id="register" className="py-24" ref={ref} style={{ background: "var(--lab-fill-04c2bc37)" }}>
       <div className="container">
         <div
           className="relative rounded-3xl overflow-hidden p-10 md:p-16 text-center reveal"
           style={{
-            background: "linear-gradient(135deg, oklch(0.78 0.15 175 / 0.07) 0%, oklch(0.62 0.18 280 / 0.07) 100%)",
-            border: "1px solid oklch(0.78 0.15 175 / 0.35)",
-            boxShadow: "0 0 80px oklch(0.78 0.15 175 / 0.1), 0 0 80px oklch(0.62 0.18 280 / 0.06)",
+            background: "linear-gradient(135deg, var(--lab-fill-77576b0c) 0%, var(--lab-fill-01136c20) 100%)",
+            border: "1px solid var(--lab-line-428b84f2)",
+            boxShadow: "0 0 80px var(--lab-shadow-e7be3843), 0 0 80px var(--lab-shadow-76aa4e5e)",
           }}
         >
           <div
             className="absolute inset-0 pointer-events-none"
             style={{
-              background: "radial-gradient(ellipse 60% 50% at 50% 50%, oklch(0.78 0.15 175 / 0.05) 0%, transparent 70%)",
+              background: "radial-gradient(ellipse 60% 50% at 50% 50%, var(--lab-fill-51d8dd2a) 0%, transparent 70%)",
             }}
           />
 
@@ -31,18 +31,18 @@ export default function CTASection() {
                 fontFamily: "'Space Grotesk', sans-serif",
                 fontSize: "clamp(1.8rem, 4vw, 2.8rem)",
                 fontWeight: 800,
-                color: "oklch(0.93 0.02 175)",
+                color: "var(--lab-ink-698f925b)",
                 lineHeight: 1.15,
               }}
             >
               Ready to Build Your{" "}
-              <span style={{ color: "oklch(0.78 0.15 175)", textShadow: "0 0 30px oklch(0.78 0.15 175 / 0.5)" }}>
+              <span style={{ color: "var(--lab-ink-415bc7c0)", textShadow: "0 0 30px var(--lab-shadow-8d2ad478)" }}>
                 AI Advantage?
               </span>
             </h2>
             <p
               className="text-base max-w-xl mx-auto mb-8 leading-relaxed"
-              style={{ color: "oklch(0.65 0.05 175)", fontFamily: "'DM Sans', sans-serif" }}
+              style={{ color: "var(--lab-ink-376fb9df)", fontFamily: "'DM Sans', sans-serif" }}
             >
               Seats are limited to keep classes interactive. Register now and get the Week 1 Starter Guide the moment you join. Live on Zoom · Recordings included · Free tools to start.
             </p>
@@ -60,9 +60,9 @@ export default function CTASection() {
                   key={i}
                   className="flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium"
                   style={{
-                    background: "oklch(0.78 0.15 175 / 0.06)",
-                    border: "1px solid oklch(0.78 0.15 175 / 0.2)",
-                    color: "oklch(0.75 0.04 175)",
+                    background: "var(--lab-fill-ed6188af)",
+                    border: "1px solid var(--lab-line-9357156d)",
+                    color: "var(--lab-ink-c5fa8595)",
                     fontFamily: "'DM Sans', sans-serif",
                   }}
                 >
@@ -78,18 +78,18 @@ export default function CTASection() {
                 href="mailto:mikeceo@gmail.com?subject=Register%20Me%20for%20the%20DBR%20AI%20Accelerator"
                 className="px-10 py-4 rounded-full font-bold text-lg transition-all duration-200"
                 style={{
-                  background: "oklch(0.78 0.15 175)",
-                  color: "oklch(0.08 0.02 240)",
+                  background: "var(--lab-fill-e1965260)",
+                  color: "var(--lab-ink-50baacb8)",
                   fontFamily: "'Space Grotesk', sans-serif",
-                  boxShadow: "0 0 40px oklch(0.78 0.15 175 / 0.5), 0 4px 20px oklch(0.78 0.15 175 / 0.35)",
+                  boxShadow: "0 0 40px var(--lab-shadow-8d2ad478), 0 4px 20px var(--lab-shadow-590ba4d5)",
                 }}
                 onMouseEnter={(e) => {
                   (e.currentTarget as HTMLElement).style.transform = "scale(1.05)";
-                  (e.currentTarget as HTMLElement).style.boxShadow = "0 0 60px oklch(0.78 0.15 175 / 0.7), 0 6px 28px oklch(0.78 0.15 175 / 0.5)";
+                  (e.currentTarget as HTMLElement).style.boxShadow = "0 0 60px var(--lab-shadow-66cee293), 0 6px 28px var(--lab-shadow-8d2ad478)";
                 }}
                 onMouseLeave={(e) => {
                   (e.currentTarget as HTMLElement).style.transform = "scale(1)";
-                  (e.currentTarget as HTMLElement).style.boxShadow = "0 0 40px oklch(0.78 0.15 175 / 0.5), 0 4px 20px oklch(0.78 0.15 175 / 0.35)";
+                  (e.currentTarget as HTMLElement).style.boxShadow = "0 0 40px var(--lab-shadow-8d2ad478), 0 4px 20px var(--lab-shadow-590ba4d5)";
                 }}
               >
                 Save My Seat — It's Free to Start →
@@ -103,17 +103,17 @@ export default function CTASection() {
                 download="DBR-AI-Starter-Guide.pdf"
                 className="flex items-center gap-2 px-6 py-3 rounded-full font-bold text-sm transition-all duration-200"
                 style={{
-                  background: "oklch(0.78 0.14 75 / 0.1)",
-                  color: "oklch(0.78 0.14 75)",
-                  border: "1px solid oklch(0.78 0.14 75 / 0.35)",
+                  background: "var(--lab-fill-b658a2c2)",
+                  color: "var(--lab-ink-29cbe045)",
+                  border: "1px solid var(--lab-line-19e50766)",
                   fontFamily: "'Space Grotesk', sans-serif",
                 }}
                 onMouseEnter={(e) => {
-                  (e.currentTarget as HTMLElement).style.background = "oklch(0.78 0.14 75 / 0.18)";
-                  (e.currentTarget as HTMLElement).style.boxShadow = "0 0 20px oklch(0.78 0.14 75 / 0.25)";
+                  (e.currentTarget as HTMLElement).style.background = "var(--lab-fill-bb747028)";
+                  (e.currentTarget as HTMLElement).style.boxShadow = "0 0 20px var(--lab-shadow-6ea3eacd)";
                 }}
                 onMouseLeave={(e) => {
-                  (e.currentTarget as HTMLElement).style.background = "oklch(0.78 0.14 75 / 0.1)";
+                  (e.currentTarget as HTMLElement).style.background = "var(--lab-fill-b658a2c2)";
                   (e.currentTarget as HTMLElement).style.boxShadow = "none";
                 }}
               >
@@ -125,17 +125,17 @@ export default function CTASection() {
                 download="DBR-AI-Accelerator-Week1-Deck.pdf"
                 className="flex items-center gap-2 px-6 py-3 rounded-full font-bold text-sm transition-all duration-200"
                 style={{
-                  background: "oklch(0.62 0.18 280 / 0.1)",
-                  color: "oklch(0.62 0.18 280)",
-                  border: "1px solid oklch(0.62 0.18 280 / 0.35)",
+                  background: "var(--lab-fill-0a93b9a1)",
+                  color: "var(--lab-ink-49cec45e)",
+                  border: "1px solid var(--lab-line-dca8d6c3)",
                   fontFamily: "'Space Grotesk', sans-serif",
                 }}
                 onMouseEnter={(e) => {
-                  (e.currentTarget as HTMLElement).style.background = "oklch(0.62 0.18 280 / 0.18)";
-                  (e.currentTarget as HTMLElement).style.boxShadow = "0 0 20px oklch(0.62 0.18 280 / 0.25)";
+                  (e.currentTarget as HTMLElement).style.background = "var(--lab-fill-4d6b0d94)";
+                  (e.currentTarget as HTMLElement).style.boxShadow = "0 0 20px var(--lab-shadow-0eda3207)";
                 }}
                 onMouseLeave={(e) => {
-                  (e.currentTarget as HTMLElement).style.background = "oklch(0.62 0.18 280 / 0.1)";
+                  (e.currentTarget as HTMLElement).style.background = "var(--lab-fill-0a93b9a1)";
                   (e.currentTarget as HTMLElement).style.boxShadow = "none";
                 }}
               >
@@ -147,12 +147,12 @@ export default function CTASection() {
                 className="flex items-center gap-2 px-6 py-3 rounded-full font-bold text-sm transition-all duration-200"
                 style={{
                   background: "transparent",
-                  color: "oklch(0.65 0.04 175)",
-                  border: "1px solid oklch(0.78 0.15 175 / 0.2)",
+                  color: "var(--lab-ink-66753642)",
+                  border: "1px solid var(--lab-line-9357156d)",
                   fontFamily: "'Space Grotesk', sans-serif",
                 }}
                 onMouseEnter={(e) => {
-                  (e.currentTarget as HTMLElement).style.background = "oklch(0.78 0.15 175 / 0.06)";
+                  (e.currentTarget as HTMLElement).style.background = "var(--lab-fill-ed6188af)";
                 }}
                 onMouseLeave={(e) => {
                   (e.currentTarget as HTMLElement).style.background = "transparent";
@@ -164,7 +164,7 @@ export default function CTASection() {
 
             <p
               className="text-xs"
-              style={{ color: "oklch(0.45 0.04 175)", fontFamily: "'DM Sans', sans-serif" }}
+              style={{ color: "var(--lab-ink-62952d30)", fontFamily: "'DM Sans', sans-serif" }}
             >
               Live on Zoom · Recordings included · Free tools to start · Bring a colleague
             </p>
@@ -175,7 +175,7 @@ export default function CTASection() {
         <p
           className="text-center text-xs mt-8 max-w-2xl mx-auto leading-relaxed"
           style={{
-            color: "oklch(0.35 0.03 175)",
+            color: "var(--lab-ink-6884b65b)",
             fontFamily: "'DM Sans', sans-serif",
             borderTop: "1px solid oklch(0.78 0.15 175 / 0.08)",
             paddingTop: "2rem",

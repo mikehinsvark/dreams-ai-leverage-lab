@@ -81,21 +81,21 @@ export default function SectionScrollNav() {
         disabled={activeIndex === 0}
         className="w-9 h-9 rounded-full flex items-center justify-center transition-all duration-200"
         style={{
-          background: activeIndex === 0 ? "oklch(0.12 0.02 240 / 0.7)" : "oklch(0.14 0.025 240 / 0.92)",
-          border: "1px solid oklch(0.78 0.15 175 / 0.18)",
+          background: activeIndex === 0 ? "var(--lab-fill-01d536f2)" : "var(--lab-fill-6dc641bc)",
+          border: "1px solid var(--lab-line-d2fdc639)",
           backdropFilter: "blur(10px)",
-          color: activeIndex === 0 ? "oklch(0.35 0.03 175)" : "oklch(0.78 0.15 175)",
-          boxShadow: activeIndex === 0 ? "none" : "0 0 14px oklch(0.78 0.15 175 / 0.15)",
+          color: activeIndex === 0 ? "var(--lab-ink-6884b65b)" : "var(--lab-ink-415bc7c0)",
+          boxShadow: activeIndex === 0 ? "none" : "0 0 14px var(--lab-shadow-b0dd3ee6)",
           cursor: activeIndex === 0 ? "default" : "pointer",
         }}
         onMouseEnter={(e) => {
           if (activeIndex === 0) return;
-          (e.currentTarget as HTMLElement).style.boxShadow = "0 0 22px oklch(0.78 0.15 175 / 0.35)";
-          (e.currentTarget as HTMLElement).style.background = "oklch(0.18 0.03 240 / 0.95)";
+          (e.currentTarget as HTMLElement).style.boxShadow = "0 0 22px var(--lab-shadow-590ba4d5)";
+          (e.currentTarget as HTMLElement).style.background = "var(--lab-fill-f2ef9fa4)";
         }}
         onMouseLeave={(e) => {
-          (e.currentTarget as HTMLElement).style.boxShadow = activeIndex === 0 ? "none" : "0 0 14px oklch(0.78 0.15 175 / 0.15)";
-          (e.currentTarget as HTMLElement).style.background = activeIndex === 0 ? "oklch(0.12 0.02 240 / 0.7)" : "oklch(0.14 0.025 240 / 0.92)";
+          (e.currentTarget as HTMLElement).style.boxShadow = activeIndex === 0 ? "none" : "0 0 14px var(--lab-shadow-b0dd3ee6)";
+          (e.currentTarget as HTMLElement).style.background = activeIndex === 0 ? "var(--lab-fill-01d536f2)" : "var(--lab-fill-6dc641bc)";
         }}
         title="Previous section"
         aria-label="Scroll to previous section"
@@ -123,10 +123,10 @@ export default function SectionScrollNav() {
                 width: "100%",
                 height: "100%",
                 background: i === activeIndex
-                  ? "oklch(0.78 0.15 175)"
-                  : "oklch(0.35 0.04 175 / 0.7)",
+                  ? "var(--lab-fill-e1965260)"
+                  : "var(--lab-fill-4466fd20)",
                 boxShadow: i === activeIndex
-                  ? "0 0 10px oklch(0.78 0.15 175 / 0.8), 0 0 20px oklch(0.78 0.15 175 / 0.4)"
+                  ? "0 0 10px var(--lab-shadow-2c5d1f4f), 0 0 20px var(--lab-shadow-bad1c3d9)"
                   : "none",
               }}
             />
@@ -134,9 +134,9 @@ export default function SectionScrollNav() {
             <span
               className="absolute right-full mr-3 px-2 py-1 rounded text-xs font-medium whitespace-nowrap pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-150"
               style={{
-                background: "oklch(0.12 0.025 240 / 0.95)",
-                color: "oklch(0.78 0.15 175)",
-                border: "1px solid oklch(0.78 0.15 175 / 0.2)",
+                background: "var(--lab-fill-61eb4769)",
+                color: "var(--lab-ink-415bc7c0)",
+                border: "1px solid var(--lab-line-9357156d)",
                 fontFamily: "'Space Grotesk', sans-serif",
                 fontSize: "10px",
               }}
@@ -154,23 +154,23 @@ export default function SectionScrollNav() {
         className="w-9 h-9 rounded-full flex items-center justify-center transition-all duration-200"
         style={{
           background: activeIndex === SECTIONS.length - 1
-            ? "oklch(0.12 0.02 240 / 0.7)"
-            : "oklch(0.14 0.025 240 / 0.92)",
-          border: `1px solid ${activeIndex === SECTIONS.length - 1 ? "oklch(0.78 0.15 175 / 0.1)" : "oklch(0.78 0.15 175 / 0.4)"}`,
+            ? "var(--lab-fill-01d536f2)"
+            : "var(--lab-fill-6dc641bc)",
+          border: `1px solid ${activeIndex === SECTIONS.length - 1 ? "var(--lab-line-095264fe)" : "var(--lab-line-72dfcad7)"}`,
           backdropFilter: "blur(10px)",
-          color: activeIndex === SECTIONS.length - 1 ? "oklch(0.35 0.03 175)" : "oklch(0.78 0.15 175)",
-          boxShadow: activeIndex === SECTIONS.length - 1 ? "none" : "0 0 18px oklch(0.78 0.15 175 / 0.3)",
+          color: activeIndex === SECTIONS.length - 1 ? "var(--lab-ink-6884b65b)" : "var(--lab-ink-415bc7c0)",
+          boxShadow: activeIndex === SECTIONS.length - 1 ? "none" : "0 0 18px var(--lab-shadow-2a86d3bc)",
           cursor: activeIndex === SECTIONS.length - 1 ? "default" : "pointer",
         }}
         onMouseEnter={(e) => {
           if (activeIndex === SECTIONS.length - 1) return;
-          (e.currentTarget as HTMLElement).style.boxShadow = "0 0 28px oklch(0.78 0.15 175 / 0.5)";
-          (e.currentTarget as HTMLElement).style.background = "oklch(0.18 0.03 240 / 0.95)";
+          (e.currentTarget as HTMLElement).style.boxShadow = "0 0 28px var(--lab-shadow-8d2ad478)";
+          (e.currentTarget as HTMLElement).style.background = "var(--lab-fill-f2ef9fa4)";
         }}
         onMouseLeave={(e) => {
           const isLast = activeIndex === SECTIONS.length - 1;
-          (e.currentTarget as HTMLElement).style.boxShadow = isLast ? "none" : "0 0 18px oklch(0.78 0.15 175 / 0.3)";
-          (e.currentTarget as HTMLElement).style.background = isLast ? "oklch(0.12 0.02 240 / 0.7)" : "oklch(0.14 0.025 240 / 0.92)";
+          (e.currentTarget as HTMLElement).style.boxShadow = isLast ? "none" : "0 0 18px var(--lab-shadow-2a86d3bc)";
+          (e.currentTarget as HTMLElement).style.background = isLast ? "var(--lab-fill-01d536f2)" : "var(--lab-fill-6dc641bc)";
         }}
         title="Next section"
         aria-label="Scroll to next section"

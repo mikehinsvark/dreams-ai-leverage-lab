@@ -51,10 +51,10 @@ export function ManusDialog({
       open={onOpenChange ? open : internalOpen}
       onOpenChange={handleOpenChange}
     >
-      <DialogContent className="py-5 bg-[#f8f8f7] rounded-[20px] w-[400px] shadow-[0px_4px_11px_0px_rgba(0,0,0,0.08)] border border-[rgba(0,0,0,0.08)] backdrop-blur-2xl p-0 gap-0 text-center">
+      <DialogContent className="py-5 bg-[var(--lab-fill-4c5c615f)] rounded-[20px] w-[400px] shadow-[0px_4px_11px_0px_var(--lab-fill-57f8ce58)] border border-[var(--lab-fill-57f8ce58)] backdrop-blur-2xl p-0 gap-0 text-center">
         <div className="flex flex-col items-center gap-2 p-5 pt-12">
           {logo ? (
-            <div className="w-16 h-16 bg-white rounded-xl border border-[rgba(0,0,0,0.08)] flex items-center justify-center">
+            <div className="w-16 h-16 bg-white rounded-xl border border-[var(--lab-fill-57f8ce58)] flex items-center justify-center">
               <img src={logo} alt="Dialog graphic" className="w-10 h-10 rounded-md" />
             </div>
           ) : null}

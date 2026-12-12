@@ -7,11 +7,11 @@ const tools = [
     icon: "🧠",
     name: "Claude",
     tag: "Home Base",
-    tagColor: "oklch(0.78 0.15 175)",
-    tagBg: "oklch(0.78 0.15 175 / 0.1)",
-    tagBorder: "oklch(0.78 0.15 175 / 0.25)",
+    tagColor: "var(--lab-ink-415bc7c0)",
+    tagBg: "var(--lab-fill-658f85cc)",
+    tagBorder: "var(--lab-line-50aeb09f)",
     cardClass: "glow-card-teal",
-    nameColor: "oklch(0.78 0.15 175)",
+    nameColor: "var(--lab-ink-415bc7c0)",
     desc: "Your thinking partner for writing, strategy, scripts, and research.",
     features: [
       "Projects keep your business context loaded",
@@ -24,11 +24,11 @@ const tools = [
     icon: "⚙️",
     name: "Claude Cowork",
     tag: "The Doer",
-    tagColor: "oklch(0.62 0.18 280)",
-    tagBg: "oklch(0.62 0.18 280 / 0.1)",
-    tagBorder: "oklch(0.62 0.18 280 / 0.25)",
+    tagColor: "var(--lab-ink-49cec45e)",
+    tagBg: "var(--lab-fill-0a93b9a1)",
+    tagBorder: "var(--lab-line-ab17ec77)",
     cardClass: "glow-card-purple",
-    nameColor: "oklch(0.62 0.18 280)",
+    nameColor: "var(--lab-ink-49cec45e)",
     desc: "Builds real documents, spreadsheets, and decks — and runs tasks on a schedule.",
     features: [
       "Automatic morning briefings",
@@ -41,11 +41,11 @@ const tools = [
     icon: "💬",
     name: "ChatGPT",
     tag: "Second Opinion",
-    tagColor: "oklch(0.68 0.15 240)",
-    tagBg: "oklch(0.68 0.15 240 / 0.1)",
-    tagBorder: "oklch(0.68 0.15 240 / 0.25)",
+    tagColor: "var(--lab-ink-425a60be)",
+    tagBg: "var(--lab-fill-2c534b9e)",
+    tagBorder: "var(--lab-line-d51cbfcb)",
     cardClass: "glow-card-blue",
-    nameColor: "oklch(0.68 0.15 240)",
+    nameColor: "var(--lab-ink-425a60be)",
     desc: "Voice mode for practicing scripts and objections out loud, plus image generation.",
     features: [
       "Role-play your toughest objection",
@@ -58,11 +58,11 @@ const tools = [
     icon: "🚀",
     name: "Manus",
     tag: "The Delegator",
-    tagColor: "oklch(0.78 0.14 75)",
-    tagBg: "oklch(0.78 0.14 75 / 0.1)",
-    tagBorder: "oklch(0.78 0.14 75 / 0.25)",
+    tagColor: "var(--lab-ink-29cbe045)",
+    tagBg: "var(--lab-fill-b658a2c2)",
+    tagBorder: "var(--lab-line-3af7a51a)",
     cardClass: "glow-card-gold",
-    nameColor: "oklch(0.78 0.14 75)",
+    nameColor: "var(--lab-ink-29cbe045)",
     desc: "Hand it whole projects and get back finished work — reports, decks, simple pages.",
     features: [
       "Reports, decks & pages from one prompt",
@@ -75,11 +75,11 @@ const tools = [
     icon: "📚",
     name: "NotebookLM",
     tag: "Learning Engine",
-    tagColor: "oklch(0.78 0.15 155)",
-    tagBg: "oklch(0.78 0.15 155 / 0.1)",
-    tagBorder: "oklch(0.78 0.15 155 / 0.25)",
+    tagColor: "var(--lab-ink-224954bd)",
+    tagBg: "var(--lab-fill-12f7976b)",
+    tagBorder: "var(--lab-line-b0322dcc)",
     cardClass: "glow-card-green",
-    nameColor: "oklch(0.78 0.15 155)",
+    nameColor: "var(--lab-ink-224954bd)",
     desc: "Turn your documents into podcasts, quizzes, and a personal tutor that only knows YOUR business.",
     features: [
       "Audio Overviews — learn in the car",
@@ -94,7 +94,7 @@ export default function ToolStackSection() {
   const ref = useScrollReveal();
 
   return (
-    <section id="tools" className="py-24" ref={ref} style={{ background: "oklch(0.09 0.022 240)" }}>
+    <section id="tools" className="py-24" ref={ref} style={{ background: "var(--lab-fill-04c2bc37)" }}>
       <div className="container">
         <div className="sec-divider reveal">
           <div className="sec-divider-line" />
@@ -110,37 +110,37 @@ export default function ToolStackSection() {
                 fontFamily: "'Space Grotesk', sans-serif",
                 fontSize: "clamp(1.8rem, 4vw, 2.6rem)",
                 fontWeight: 800,
-                color: "oklch(0.93 0.02 175)",
+                color: "var(--lab-ink-698f925b)",
                 lineHeight: 1.15,
               }}
             >
               Five Tools.{" "}
-              <span style={{ color: "oklch(0.78 0.15 175)", textShadow: "0 0 30px oklch(0.78 0.15 175 / 0.4)" }}>
+              <span style={{ color: "var(--lab-ink-415bc7c0)", textShadow: "0 0 30px var(--lab-shadow-bad1c3d9)" }}>
                 All Start Free.
               </span>
             </h2>
             <p
               className="mb-6 text-base leading-relaxed reveal"
-              style={{ color: "oklch(0.65 0.05 175)", fontFamily: "'DM Sans', sans-serif" }}
+              style={{ color: "var(--lab-ink-376fb9df)", fontFamily: "'DM Sans', sans-serif" }}
             >
               Students need only free accounts for Weeks 1–6. Paid upgrades are introduced only when you're already getting results and know exactly what you're paying for.
             </p>
             <div
               className="p-4 rounded-xl reveal"
               style={{
-                background: "oklch(0.78 0.14 75 / 0.06)",
-                border: "1px solid oklch(0.78 0.14 75 / 0.2)",
+                background: "var(--lab-fill-830690a3)",
+                border: "1px solid var(--lab-line-7cebec22)",
               }}
             >
               <p
                 className="text-sm font-semibold"
-                style={{ color: "oklch(0.78 0.14 75)", fontFamily: "'Space Grotesk', sans-serif" }}
+                style={{ color: "var(--lab-ink-29cbe045)", fontFamily: "'Space Grotesk', sans-serif" }}
               >
                 💡 No tool overwhelm. We introduce each tool only when you're ready for it — and only when it will immediately make you money.
               </p>
             </div>
           </div>
-          <div className="reveal rounded-2xl overflow-hidden" style={{ boxShadow: "0 0 40px oklch(0.78 0.15 175 / 0.15)" }}>
+          <div className="reveal rounded-2xl overflow-hidden" style={{ boxShadow: "0 0 40px var(--lab-shadow-b0dd3ee6)" }}>
             <img
               src={TOOLS_IMAGE}
               alt="AI Tool Stack"
@@ -191,13 +191,13 @@ export default function ToolStackSection() {
               </div>
               <p
                 className="text-sm mb-4 leading-relaxed"
-                style={{ color: "oklch(0.65 0.05 175)", fontFamily: "'DM Sans', sans-serif" }}
+                style={{ color: "var(--lab-ink-376fb9df)", fontFamily: "'DM Sans', sans-serif" }}
               >
                 {tool.desc}
               </p>
               <ul className="space-y-2 mb-4">
                 {tool.features.map((f, fi) => (
-                  <li key={fi} className="flex items-start gap-2 text-xs" style={{ color: "oklch(0.65 0.05 175)", fontFamily: "'DM Sans', sans-serif" }}>
+                  <li key={fi} className="flex items-start gap-2 text-xs" style={{ color: "var(--lab-ink-376fb9df)", fontFamily: "'DM Sans', sans-serif" }}>
                     <span
                       className="w-1.5 h-1.5 rounded-full flex-shrink-0 mt-1.5"
                       style={{ background: tool.nameColor, boxShadow: `0 0 6px ${tool.tagBorder}` }}
@@ -208,7 +208,7 @@ export default function ToolStackSection() {
               </ul>
               <div
                 className="text-xs font-semibold"
-                style={{ color: "oklch(0.45 0.04 175)", fontFamily: "'Space Grotesk', sans-serif" }}
+                style={{ color: "var(--lab-ink-62952d30)", fontFamily: "'Space Grotesk', sans-serif" }}
               >
                 {tool.week}
               </div>

@@ -18,15 +18,15 @@ export default function Home() {
     // Outer shell: very dark navy gutter fills the viewport
     <div
       className="home-page min-h-screen"
-      style={{ background: "oklch(0.045 0.015 240)" }}
+      style={{ background: "var(--lab-fill-0bfb3bf2)" }}
     >
       {/* Boxed inner frame: centered, max-width, with subtle border */}
       <div
         className="mx-auto w-full relative"
         style={{
           maxWidth: "1100px",
-          background: "oklch(0.08 0.02 240)",
-          boxShadow: "0 0 0 1px oklch(0.78 0.15 175 / 0.08), 0 0 80px oklch(0.07 0.02 240 / 0.8)",
+          background: "var(--lab-fill-500c10eb)",
+          boxShadow: "0 0 0 1px var(--lab-shadow-2ba7caa9), 0 0 80px var(--lab-shadow-52cd2a43)",
           minHeight: "100vh",
         }}
       >

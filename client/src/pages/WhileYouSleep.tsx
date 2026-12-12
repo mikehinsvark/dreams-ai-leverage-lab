@@ -36,6 +36,7 @@ import nightShiftArt from "@/assets/while-you-sleep/while-you-sleep-night-shift.
 import duplicateArt from "@/assets/while-you-sleep/while-you-sleep-duplicate.webp";
 import quantumBolt from "@/assets/brand/ai-leverage-lab-icon.svg";
 import "./while-you-sleep.css";
+import ThemeToggle from "@/components/ThemeToggle";
 
 const CLAUDE_REFERRAL_URL = "https://claude.ai/referral/UhFq2KPTiQ?s=cowork&v=apps";
 const AI_LEVERAGE_LAB_HOME_URL = "https://aileveragelab.pro/";
@@ -242,6 +243,7 @@ export default function WhileYouSleep() {
             </span>
           </a>
           <nav aria-label="While You Sleep sections">
+            <ThemeToggle />
             <a className="wys-home-link" href={AI_LEVERAGE_LAB_HOME_URL}><ArrowLeft size={15} /> Main Lab</a>
             <a href={CLAUDE_REFERRAL_URL} target="_blank" rel="noreferrer" className="wys-button wys-button--small">
               Get Claude Desktop <ExternalLink size={14} />
