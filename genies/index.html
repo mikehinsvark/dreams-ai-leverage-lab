@@ -20,6 +20,9 @@
     <script type="module" src="./genie-app.js"></script>
       <link rel="stylesheet" href="/lab-theme.css">
     <link rel="stylesheet" href="/lab-static-theme.css">
+    <link rel="stylesheet" href="/lab-static-contrast.css?v=20261212-contrast">
+    <link rel="stylesheet" href="/dbr-ecosystem/dbr-ecosystem.css?v=20261212-contrast">
+    <script src="/dbr-ecosystem/dbr-ecosystem.js?v=20261212-contrast" defer></script>
   <link rel="canonical" href="https://aileveragelab.pro/genies/" />
   <meta property="og:title" content="AI Genie Team | AI Leverage Lab" />
   <meta property="og:description" content="Meet a practical AI Genie Team for recruiting, prospect research, follow-up, reporting, and daily business execution." />
@@ -57,7 +60,18 @@
         true,
       );
     </script>
-      <script
+    <script>
+    /* Independent footer mount: never add nodes inside the React/SSR root. */
+    document.addEventListener('DOMContentLoaded', function () {
+      var root = document.getElementById('root');
+      if (!root || document.querySelector('[data-dbr-ecosystem]')) return;
+      var footer = document.createElement('div');
+      footer.setAttribute('data-dbr-ecosystem', '');
+      root.insertAdjacentElement('afterend', footer);
+      if (window.DBRFooter) window.DBRFooter.mount(footer);
+    }, { once: true });
+  </script>
+    <script
       defer
       src="https://manus-analytics.com/umami"
       data-website-id="fc866902-2b74-419e-9a20-32b76c4c363f"></script>

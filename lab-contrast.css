@@ -1,0 +1,112 @@
+/* Daylight Contrast: dark command headers, colorful paper surfaces and an ecosystem finish.
+   The original Electric Blueprint dark styles remain authoritative. */
+html[data-theme="light"] {
+  --lab-copy: #3e5572;
+  --lab-cyan: #006c75;
+  --lab-gold: #865700;
+  --lab-edge: rgba(0,108,117,.34);
+}
+html[data-theme="light"] .lab-nav,
+html[data-theme="light"] .wys-topbar {
+  --lab-ink: #effbff;
+  --lab-copy: #bdd4e1;
+  --lab-paper: #10283d;
+  --lab-cyan: #55e8db;
+  --lab-gold: #f3d18d;
+  --lab-edge: rgba(95,222,222,.36);
+  --wys-ink: #effbff;
+  --wys-copy: #c6dce8;
+  --wys-dim: #bdd4e1;
+  --wys-teal: #55e8db;
+  background: linear-gradient(115deg,#06121f,#0b2437)!important;
+  border-bottom: 1px solid #4fcdd852!important;
+  box-shadow: 0 9px 28px #102b4826;
+}
+html[data-theme="light"] .lab-nav .lab-brand-dark { display:block; }
+html[data-theme="light"] .lab-nav .lab-brand-light { display:none; }
+html[data-theme="light"] .lab-nav { --lab-ink-66753642:#c6dce8; --lab-ink-62952d30:#b8d0de; }
+html[data-theme="light"] .lab-nav .lab-theme-toggle,
+html[data-theme="light"] .wys-topbar .lab-theme-toggle { background:#10283d; color:#effbff; border-color:#4a92a3; }
+html[data-theme="light"] .lab-nav nav a:hover { color:#72f0df; }
+html[data-theme="light"] .lab-nav .lab-theme-rail__label { color:#b8d0de; }
+html[data-theme="light"] .lab-nav :focus-visible,
+html[data-theme="light"] .wys-topbar :focus-visible { outline-color:#80ede3; }
+
+/* Topic briefs use a precise 96px dark introduction, then return to light paper. */
+.lab-topic-cap,.lab-wys-cap { display:none; }
+html[data-theme="light"] .lab-topic-cap,
+html[data-theme="light"] .lab-wys-cap {
+  position:relative;display:flex;align-items:center;min-height:96px;
+  padding-inline:clamp(20px,3vw,32px);
+  background:radial-gradient(ellipse at 85% 20%,#0b59633d,transparent 65%),linear-gradient(115deg,#06121f,#0b2437);
+  border-bottom:1px solid #4fcdd852;color:#d9eff6;
+}
+html[data-theme="light"] .lab-topic-cap a { color:#c6e9ef;display:inline-flex;align-items:center;gap:8px;font:600 13px/1.5 "DM Sans",sans-serif; }
+html[data-theme="light"] .lab-topic-hero { padding-top:0;background:linear-gradient(135deg,#f3fcff,#e9f2ff)!important; }
+html[data-theme="light"] .lab-topic-hero > .container { padding-top:32px; }
+html[data-theme="light"] .lab-topic-back { display:none; }
+html[data-theme="light"] .lab-topic-card {
+  background:linear-gradient(135deg,#fff,color-mix(in srgb,var(--topic-accent) 13%,#fff))!important;
+  border:1px solid color-mix(in srgb,var(--topic-accent) 42%,#fff)!important;
+  border-left:4px solid var(--topic-accent)!important;
+  box-shadow:0 8px 28px color-mix(in srgb,var(--topic-accent) 13%,transparent)!important;
+}
+html[data-theme="light"] .lab-topic-primary {color:#fff!important;}
+
+/* Distinct tonal cards rather than a flat white-on-white page. */
+html[data-theme="light"] :is(.glow-card-teal,.glow-card-purple,.glow-card-blue,.glow-card-gold,.glow-card-green,.glow-card-coral) {
+  --card-tone:#11a8b2;--card-tint:#d5f4f2;
+  background:linear-gradient(135deg,#fff 4%,var(--card-tint))!important;
+  border:1px solid color-mix(in srgb,var(--card-tone) 56%,#fff)!important;
+  border-top:3px solid var(--card-tone)!important;
+  box-shadow:0 9px 28px color-mix(in srgb,var(--card-tone) 16%,transparent),inset 0 1px #fff!important;
+}
+html[data-theme="light"] .glow-card-purple {--card-tone:#9763e5;--card-tint:#e9ddff;}
+html[data-theme="light"] .glow-card-blue {--card-tone:#4382ed;--card-tint:#dceaff;}
+html[data-theme="light"] .glow-card-gold {--card-tone:#d7a130;--card-tint:#ffedc7;}
+html[data-theme="light"] .glow-card-green {--card-tone:#43aa75;--card-tint:#d8f3df;}
+html[data-theme="light"] .glow-card-coral {--card-tone:#dc749b;--card-tint:#fbe0eb;}
+html[data-theme="light"] [class*="glow-card-"]:hover {box-shadow:0 14px 36px color-mix(in srgb,var(--card-tone) 26%,transparent)!important;}
+html[data-theme="light"] #about {background:linear-gradient(145deg,#f5fcff,#edf5fc)!important;}
+html[data-theme="light"] #who {background:linear-gradient(140deg,#f2fafa,#edf1ff)!important;}
+html[data-theme="light"] #master {background:linear-gradient(120deg,#f8fbff,#f2effb)!important;}
+html[data-theme="light"] #tools {background:linear-gradient(135deg,#eefaff,#edf4ff)!important;}
+html[data-theme="light"] #curriculum {background:linear-gradient(135deg,#f7faff,#eef4ff)!important;}
+html[data-theme="light"] #b2b {background:linear-gradient(140deg,#f1fbf7,#fff6e8)!important;}
+html[data-theme="light"] .lab-comparison {border-color:#67b2bb!important;box-shadow:0 6px 18px #007b8310;}
+html[data-theme="light"] .lab-comparison > div > div:first-child {background:#fff0f4;}
+html[data-theme="light"] .lab-comparison > div > div:last-child {background:#ddf5e9;}
+html[data-theme="light"] .lab-stat-card {background:linear-gradient(140deg,#fff,#d9f4f3)!important;border-color:#61b5b8!important;border-top:3px solid #1fa6ac!important;}
+html[data-theme="light"] .lab-stat-card:nth-child(2){background:linear-gradient(140deg,#fff,#e5e0fb)!important;border-color:#aa91d3!important;border-top-color:#9163cb!important;}
+html[data-theme="light"] .lab-stat-card:nth-child(3){background:linear-gradient(140deg,#fff,#ffedce)!important;border-color:#d3b578!important;border-top-color:#d1a23e!important;}
+html[data-theme="light"] .lab-week-card {background:linear-gradient(110deg,#fff,color-mix(in srgb,var(--phase-accent) 13%,#fff))!important;border:1px solid color-mix(in srgb,var(--phase-accent) 42%,#fff)!important;border-left:4px solid var(--phase-accent)!important;box-shadow:0 4px 16px #102b4809!important;}
+
+/* While You Sleep: a dark one-inch title ribbon above the pale command deck. */
+html[data-theme="light"] .wys-hero {display:block;}
+html[data-theme="light"] .lab-wys-cap {justify-content:space-between;padding-inline:max(20px,calc((100% - 1180px)/2));font:700 11px/1.5 "Space Grotesk",sans-serif;letter-spacing:.14em;text-transform:uppercase;}
+html[data-theme="light"] .lab-wys-cap span {padding:10px 13px;border:1px solid #42b2bd60;border-radius:999px;background:#0b2e3a;color:#90eee1;}
+html[data-theme="light"] .wys-hero__copy > .wys-eyebrow {display:none;}
+html[data-theme="light"] .wys-hero__content {padding-top:32px;}
+html[data-theme="light"] .wys-agent-card {--wys-tone:#11a8b2;--wys-tint:#d5f4f2;background:linear-gradient(140deg,#fff,var(--wys-tint))!important;border-color:color-mix(in srgb,var(--wys-tone) 52%,#fff);border-top:3px solid var(--wys-tone);box-shadow:0 8px 25px color-mix(in srgb,var(--wys-tone) 13%,transparent);}
+html[data-theme="light"] .wys-agent-card--violet{--wys-tone:#9763e5;--wys-tint:#e9ddff;}
+html[data-theme="light"] .wys-agent-card--gold{--wys-tone:#d7a130;--wys-tint:#ffedc7;}
+html[data-theme="light"] .wys-agent-card--green{--wys-tone:#43aa75;--wys-tint:#d8f3df;}
+html[data-theme="light"] .wys-agent-card--blue{--wys-tone:#4382ed;--wys-tint:#dceaff;}
+html[data-theme="light"] .wys-command {background:linear-gradient(145deg,#efffff,#dceafa)!important;border-color:#529bb5;box-shadow:0 18px 50px #1b53611f;}
+html[data-theme="light"] .wys-command__header {background:#e0f3f7;}
+html[data-theme="light"] .wys-command__footer {background:#e7edff;}
+html[data-theme="light"] .wys-fixes__grid article {background:linear-gradient(140deg,#fff,#fff0d1);border-color:#c7a468;border-top:3px solid #d7a130;}
+html[data-theme="light"] .wys-prompt {background:#edf5ff;border-color:#81a9d2;}
+html[data-theme="light"] .wys-prompt__bar {background:#deebfb;}
+html[data-theme="light"] .wys-first-win {background:linear-gradient(140deg,#f4fffa,#d7f4e9);border-color:#5eae91;}
+html[data-theme="light"] .wys-session--two {background:linear-gradient(145deg,#f5f3fc,#eef7fc);}
+html[data-theme="light"] .wys-session--three {background:linear-gradient(145deg,#fff7e9,#eff8fc);}
+
+.lab-footer-tail {background:#06131f;border-top:1px solid #3894a43b;padding:22px 28px;color:#b8d1df;font:12px/1.8 "DM Sans",sans-serif;}
+.lab-footer-tail nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin-bottom:12px;}
+.lab-footer-tail a{color:#91e4e0;}
+.lab-footer-tail a:hover{color:#f3d18d;}
+html[data-theme="light"] .lab-footer-tail{background:#e9f1fa;border-color:#c6d7e7;color:#3e5572;}
+html[data-theme="light"] .lab-footer-tail a{color:#006c75;}
+@media(max-width:639px){html[data-theme="light"] .lab-wys-cap{font-size:9px;letter-spacing:.08em;min-height:96px}.lab-footer-tail{padding-inline:20px;}html[data-theme="light"] .lab-topic-hero>.container{padding-top:25px;}}
+@media(prefers-reduced-motion:reduce){html[data-theme="light"] [class*="glow-card-"]{transition:none;}}
