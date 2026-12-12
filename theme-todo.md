@@ -33,3 +33,8 @@
 - [x] Pass canonical and managed TypeScript/static builds, complete 72-case Lab generated-static QA, and the additional-site interaction suites.
 
 Release gates: publish tested canonical artifacts to the existing GitHub Pages main branches, verify exact builds and live themes/footers/preferences, and save one managed review checkpoint. Publication evidence is recorded separately so build success is never mistaken for live release success.
+
+- [x] Publish the tested canonical source and artifacts to the existing GitHub Pages repositories without changing their CNAMEs or Pages configuration.
+- [x] Verify all three exact Pages commits are built and live; final live Lab 16-view, Human OS 4-view and four-page Renewals 16-view suites pass.
+- [x] Verify live footer assets, keyboard/reload/preferences and original study portal/calculator/carousel interactions.
+- [x] Save the managed review checkpoint 0ec991e and confirm the existing preview remains healthy; automatic publication was submitted, not separately duplicated.
