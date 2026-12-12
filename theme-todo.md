@@ -38,3 +38,10 @@ Release gates: publish tested canonical artifacts to the existing GitHub Pages m
 - [x] Verify all three exact Pages commits are built and live; final live Lab 16-view, Human OS 4-view and four-page Renewals 16-view suites pass.
 - [x] Verify live footer assets, keyboard/reload/preferences and original study portal/calculator/carousel interactions.
 - [x] Save the managed review checkpoint 0ec991e and confirm the existing preview remains healthy; automatic publication was submitted, not separately duplicated.
+
+## Topic title-box follow-up
+
+- [x] Add light-mode full-width dark badge/title/description boxes across all eight topic pages.
+- [x] Make the 96px Back to AI Leverage Lab strip white with readable navy link and keyboard focus.
+- [x] Preserve original dark topic layout, main navigation, unrelated heroes, footers and calls to action.
+- [x] Pass both full builds, 32 targeted topic cases and desktop/mobile back-link/preference/keyboard/reload journeys.

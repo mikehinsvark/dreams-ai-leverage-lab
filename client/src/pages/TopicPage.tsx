@@ -332,39 +332,41 @@ export default function TopicPage() {
             Back to AI Leverage Lab
           </a>
 
-          {/* Topic badge */}
-          <div
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-5 text-xs font-bold tracking-widest uppercase"
-            style={{
-              background: `color-mix(in oklch, ${topic.color} 10%, transparent)`,
-              border: `1px solid color-mix(in oklch, ${topic.color} 30%, transparent)`,
-              color: topic.color,
-              fontFamily: "'Space Grotesk', sans-serif",
-            }}
-          >
-            <span className="h-1.5 w-1.5 rounded-full" style={{ background: topic.color, boxShadow: `0 0 7px ${topic.color}` }} aria-hidden="true" />
-            <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "9px" }}>{topic.id.toUpperCase()} · ACTIVE</span>
-          </div>
+          <div className="lab-topic-title-box" style={{ "--topic-accent": topic.color } as CSSProperties}>
+            {/* Topic badge */}
+            <div
+              className="lab-topic-badge inline-flex items-center gap-2 px-4 py-2 rounded-full mb-5 text-xs font-bold tracking-widest uppercase"
+              style={{
+                background: `color-mix(in oklch, ${topic.color} 10%, transparent)`,
+                border: `1px solid color-mix(in oklch, ${topic.color} 30%, transparent)`,
+                color: topic.color,
+                fontFamily: "'Space Grotesk', sans-serif",
+              }}
+            >
+              <span className="h-1.5 w-1.5 rounded-full" style={{ background: topic.color, boxShadow: `0 0 7px ${topic.color}` }} aria-hidden="true" />
+              <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "9px" }}>{topic.id.toUpperCase()} · ACTIVE</span>
+            </div>
 
-          <h1
-            className="mb-4"
-            style={{
-              fontFamily: "'Space Grotesk', sans-serif",
-              fontSize: "clamp(2rem, 5vw, 3.5rem)",
-              fontWeight: 800,
-              color: "var(--lab-ink-698f925b)",
-              letterSpacing: "-0.03em",
-              lineHeight: 1.1,
-            }}
-          >
-            {content.headline}
-          </h1>
-          <p
-            className="text-lg max-w-2xl mb-8"
-            style={{ color: "var(--lab-ink-376fb9df)", fontFamily: "'DM Sans', sans-serif", lineHeight: 1.6 }}
-          >
-            {content.sub}
-          </p>
+            <h1
+              className="mb-4"
+              style={{
+                fontFamily: "'Space Grotesk', sans-serif",
+                fontSize: "clamp(2rem, 5vw, 3.5rem)",
+                fontWeight: 800,
+                color: "var(--lab-ink-698f925b)",
+                letterSpacing: "-0.03em",
+                lineHeight: 1.1,
+              }}
+            >
+              {content.headline}
+            </h1>
+            <p
+              className="text-lg max-w-2xl mb-8"
+              style={{ color: "var(--lab-ink-376fb9df)", fontFamily: "'DM Sans', sans-serif", lineHeight: 1.6 }}
+            >
+              {content.sub}
+            </p>
+          </div>
 
           {/* Action buttons */}
           <div className="flex flex-wrap gap-3">

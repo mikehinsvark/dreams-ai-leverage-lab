@@ -32,7 +32,7 @@ html[data-theme="light"] .lab-nav .lab-theme-rail__label { color:#b8d0de; }
 html[data-theme="light"] .lab-nav :focus-visible,
 html[data-theme="light"] .wys-topbar :focus-visible { outline-color:#80ede3; }
 
-/* Topic briefs use a precise 96px dark introduction, then return to light paper. */
+/* Topic return links sit on white; While You Sleep keeps its dark intro lane. */
 .lab-topic-cap,.lab-wys-cap { display:none; }
 html[data-theme="light"] .lab-topic-cap,
 html[data-theme="light"] .lab-wys-cap {
@@ -41,10 +41,30 @@ html[data-theme="light"] .lab-wys-cap {
   background:radial-gradient(ellipse at 85% 20%,#0b59633d,transparent 65%),linear-gradient(115deg,#06121f,#0b2437);
   border-bottom:1px solid #4fcdd852;color:#d9eff6;
 }
-html[data-theme="light"] .lab-topic-cap a { color:#c6e9ef;display:inline-flex;align-items:center;gap:8px;font:600 13px/1.5 "DM Sans",sans-serif; }
+html[data-theme="light"] .lab-topic-cap {background:#fff;border-bottom-color:#c7dde8;color:#102b48;}
+html[data-theme="light"] .lab-topic-cap a { color:#102b48;display:inline-flex;align-items:center;gap:8px;font:600 13px/1.5 "DM Sans",sans-serif;border-radius:6px;padding:10px 0;transition:color .15s,text-shadow .15s; }
+html[data-theme="light"] .lab-topic-cap a:hover {color:#006c75;text-shadow:0 0 14px #0ca6b333;}
+html[data-theme="light"] .lab-topic-cap a:focus-visible {outline:2px solid #006c75;outline-offset:5px;}
 html[data-theme="light"] .lab-topic-hero { padding-top:0;background:linear-gradient(135deg,#f3fcff,#e9f2ff)!important; }
 html[data-theme="light"] .lab-topic-hero > .container { padding-top:32px; }
 html[data-theme="light"] .lab-topic-back { display:none; }
+.lab-topic-title-box {display:contents;}
+html[data-theme="light"] .lab-topic-title-box {
+  display:block;position:relative;width:100%;margin-bottom:26px;
+  padding:clamp(22px,3vw,34px);border-radius:20px;
+  background:radial-gradient(ellipse at 100% 0%,color-mix(in srgb,var(--topic-accent) 25%,transparent),transparent 65%),linear-gradient(115deg,#061625,#102c43);
+  border:1px solid color-mix(in srgb,var(--topic-accent) 45%,#abc9de);
+  border-top:3px solid color-mix(in srgb,var(--topic-accent) 60%,#d5faff);
+  box-shadow:0 14px 32px #102b481f,0 0 24px color-mix(in srgb,var(--topic-accent) 13%,transparent),inset 0 1px #ffffff0d;
+}
+html[data-theme="light"] .lab-topic-title-box h1 {color:#f4fbff!important;text-shadow:0 2px 14px #00000026;}
+html[data-theme="light"] .lab-topic-title-box p {color:#c6dce9!important;max-width:850px;margin-bottom:0;}
+html[data-theme="light"] .lab-topic-title-box .lab-topic-badge {
+  background:color-mix(in srgb,var(--topic-accent) 17%,#102c43)!important;
+  border-color:color-mix(in srgb,var(--topic-accent) 45%,#b9d9ed)!important;
+  color:color-mix(in srgb,var(--topic-accent) 35%,#fff)!important;
+}
+html[data-theme="light"] .lab-topic-badge > span:first-child {background:color-mix(in srgb,var(--topic-accent) 40%,#fff)!important;}
 html[data-theme="light"] .lab-topic-card {
   background:linear-gradient(135deg,#fff,color-mix(in srgb,var(--topic-accent) 13%,#fff))!important;
   border:1px solid color-mix(in srgb,var(--topic-accent) 42%,#fff)!important;
