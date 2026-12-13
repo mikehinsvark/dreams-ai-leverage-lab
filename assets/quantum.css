@@ -211,6 +211,10 @@ html:has(dialog[open]){overflow:hidden}
  .q-rail{right:3px}.q-rail button{width:32px}.q-reading .container{padding-inline:50px}
  .q-online{display:none}.q-status{grid-template-columns:20% 21% 19% 40%}.q-features span{padding:0 1.26em}
 }
+/* Keep the two beveled edges behind the labels during composited motion. */
+.q-tool::before{z-index:-2}
+.q-tool::after{z-index:-1}
+.q-tool .q-face{z-index:1}
 /* Higher-contrast reading colors on the original training content. */
 [data-theme=dark] .q-reading{--lab-ink-376fb9df:#b5cddc;--lab-ink-62952d30:#9bb3c3}
 [data-theme=dark] .q-reading p:not([class*=text-gradient]){color:#b9cfdd!important}
