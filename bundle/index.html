@@ -1335,6 +1335,1407 @@ a:focus-visible, button:focus-visible {
   <meta property="og:url" content="https://aileveragelab.pro/bundle/" />
   <meta property="og:type" content="website" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aileveragelab.pro/"},{"@type":"ListItem","position":2,"name":"Dreams Cloud Agency Bundle","item":"https://aileveragelab.pro/bundle/"}]}</script>
+  <style id="dc-bundle-hero-styles">
+/* ==========================================================================
+   DREAMS CLOUD AGENCY BUNDLE — Interactive 3D Futuristic Hero (Dark & Light)
+   Loaded AFTER sitewide lab-static stylesheets so both themes render cleanly.
+   ========================================================================== */
+body[data-lab-route="bundle"] {
+  width: min(100%, 1248px);
+}
+body[data-lab-route="bundle"] .page {
+  max-width: 1080px;
+  padding-top: 0;
+}
+body[data-lab-route="bundle"] .page::before {
+  top: 46px;
+}
+body[data-lab-route="bundle"] #why.sec-header {
+  margin-top: 1.75rem;
+}
+body[data-lab-route="bundle"] .lab-contrast-intro {
+  display: none !important;
+}
+@media (min-width: 1440px) {
+  body[data-lab-route="bundle"] .page-rail {
+    right: max(12px, calc((100vw - 1248px) / 2 - 60px));
+  }
+}
+@media (max-width: 1439px) {
+  body[data-lab-route="bundle"] .page-rail {
+    right: 8px;
+    transition: opacity .25s ease, transform .25s ease;
+  }
+  body[data-lab-route="bundle"].dc-hero-in-view .page-rail {
+    opacity: 0 !important;
+    pointer-events: none !important;
+    transform: translate(18px, -50%) !important;
+  }
+}
+
+/* ── DARK ~1-INCH EXECUTIVE NAVBAR (Persistent Dark in Dark & Light modes) ── */
+body[data-lab-route="bundle"] .navbar,
+html[data-theme="light"] body[data-lab-route="bundle"] .navbar {
+  position: sticky;
+  top: 0;
+  z-index: 140;
+  min-height: 76px;
+  padding: 12px 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  background:
+    radial-gradient(45% 130% at 15% 0%, rgba(255, 200, 61, .11), transparent 65%),
+    radial-gradient(45% 130% at 85% 0%, rgba(0, 216, 255, .14), transparent 65%),
+    linear-gradient(180deg, #061329 0%, #030B1A 100%) !important;
+  border-bottom: 1px solid rgba(56, 206, 255, .28) !important;
+  box-shadow: 0 10px 30px rgba(2, 8, 23, .45), inset 0 -1px 0 rgba(255, 204, 77, .22) !important;
+  backdrop-filter: blur(14px);
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .navbar {
+  min-height: 82px;
+  border-bottom: 2px solid rgba(244, 185, 59, .42) !important;
+  box-shadow: 0 10px 28px rgba(7, 21, 37, .24) !important;
+}
+body[data-lab-route="bundle"] .nav-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+body[data-lab-route="bundle"] .nav-brand-emblem {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 10px rgba(255, 200, 61, .35));
+}
+body[data-lab-route="bundle"] .nav-wordmark,
+html[data-theme="light"] body[data-lab-route="bundle"] .nav-wordmark {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 16.5px;
+  letter-spacing: .04em;
+  line-height: 1.05;
+  color: #F7FBFF !important;
+  -webkit-text-fill-color: #F7FBFF !important;
+}
+body[data-lab-route="bundle"] .nav-wordmark .nav-wordmark-gold,
+html[data-theme="light"] body[data-lab-route="bundle"] .nav-wordmark .nav-wordmark-gold {
+  background: linear-gradient(180deg, #FFE68F 0%, #F7B733 58%, #D98B14 100%);
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+}
+body[data-lab-route="bundle"] .nav-wordmark sup {
+  font-size: 9px;
+  font-weight: 700;
+  margin-left: 1px;
+  opacity: .85;
+  color: #CFE6FF !important;
+  -webkit-text-fill-color: #CFE6FF !important;
+}
+body[data-lab-route="bundle"] .nav-byline,
+html[data-theme="light"] body[data-lab-route="bundle"] .nav-byline {
+  margin-top: 3px;
+  font-family: var(--font-body);
+  font-size: 10.5px;
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: .02em;
+  text-transform: none;
+  color: #A8C4DF !important;
+}
+body[data-lab-route="bundle"] .nav-divider {
+  width: 1px;
+  height: 28px;
+  background: rgba(130, 185, 230, .24);
+  margin: 0 4px;
+  flex-shrink: 0;
+}
+body[data-lab-route="bundle"] .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-left: auto;
+}
+body[data-lab-route="bundle"] .nav-links a:not(.nav-cta),
+html[data-theme="light"] body[data-lab-route="bundle"] .nav-links a:not(.nav-cta) {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
+  color: #E2EEF9 !important;
+  -webkit-text-fill-color: #E2EEF9 !important;
+  text-decoration: none;
+  transition: color .2s ease, text-shadow .2s ease;
+}
+body[data-lab-route="bundle"] .nav-links a:not(.nav-cta):hover,
+html[data-theme="light"] body[data-lab-route="bundle"] .nav-links a:not(.nav-cta):hover {
+  color: #5BE8FF !important;
+  -webkit-text-fill-color: #5BE8FF !important;
+  text-shadow: 0 0 14px rgba(0, 216, 255, .45);
+}
+
+/* Segmented Dark | Light Theme Pill */
+.dc-theme-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(7, 22, 46, .88);
+  border: 1px solid rgba(90, 198, 255, .36);
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, .45), 0 0 16px rgba(0, 216, 255, .14);
+  flex-shrink: 0;
+}
+.dc-theme-opt {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: #9CB8D4;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  padding: 7px 11px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  transition: all .2s ease;
+}
+.dc-theme-opt svg {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+}
+.dc-theme-opt:hover {
+  color: #FFFFFF;
+}
+.dc-theme-opt[aria-pressed="true"][data-dc-theme="dark"] {
+  background: linear-gradient(135deg, rgba(16, 146, 224, .52), rgba(0, 216, 255, .28));
+  color: #FFFFFF;
+  box-shadow: 0 0 14px rgba(0, 216, 255, .42), inset 0 0 0 1px rgba(124, 236, 255, .65);
+}
+.dc-theme-opt[aria-pressed="true"][data-dc-theme="light"] {
+  background: linear-gradient(135deg, #FFE48A 0%, #F7BC3C 62%, #E29B18 100%);
+  color: #09162B;
+  box-shadow: 0 0 14px rgba(255, 200, 61, .45);
+}
+
+/* Sculpted Metallic Gold Navbar CTA */
+body[data-lab-route="bundle"] .navbar .nav-cta,
+html[data-theme="light"] body[data-lab-route="bundle"] .navbar .nav-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 236, 165, .82);
+  background: linear-gradient(180deg, #FFE588 0%, #F8BD3C 52%, #DF9415 100%) !important;
+  color: #091426 !important;
+  -webkit-text-fill-color: #091426 !important;
+  font-family: var(--font-head);
+  font-size: 13.5px;
+  font-weight: 800;
+  letter-spacing: -.01em;
+  text-decoration: none;
+  box-shadow: 0 6px 20px rgba(244, 181, 46, .34), inset 0 1px 0 rgba(255, 255, 255, .62) !important;
+  transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
+  white-space: nowrap;
+}
+body[data-lab-route="bundle"] .navbar .nav-cta:hover,
+html[data-theme="light"] body[data-lab-route="bundle"] .navbar .nav-cta:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+  box-shadow: 0 8px 28px rgba(255, 198, 66, .52), inset 0 1px 0 rgba(255, 255, 255, .75) !important;
+}
+
+/* ── INTERACTIVE 3D FUTURISTIC HERO SHELL ── */
+.dc-hero-wrap {
+  padding: 12px 18px 6px;
+  position: relative;
+  z-index: 2;
+}
+.dc-hero-shell {
+  --mx: 50%;
+  --my: 45%;
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  padding: 15px 24px 12px;
+  background-color: #020A1B;
+  border: 1.5px solid rgba(56, 206, 255, .42);
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, .58),
+    0 0 46px rgba(0, 186, 255, .16),
+    inset 0 1px 0 rgba(140, 236, 255, .38),
+    inset 0 0 60px rgba(0, 130, 255, .09);
+  isolation: isolate;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-hero-shell {
+  background-color: #EAF3FC;
+  border: 1.5px solid rgba(255, 255, 255, .92);
+  box-shadow:
+    0 20px 56px rgba(15, 45, 82, .14),
+    0 0 0 1px rgba(24, 134, 188, .26),
+    inset 0 1px 0 rgba(255, 255, 255, .98),
+    inset 0 0 48px rgba(165, 218, 255, .28);
+}
+
+/* Atmospheric Dual-Theme Backdrops */
+.dc-hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.dc-hero-bg img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity .35s ease;
+}
+.dc-hero-bg__dark {
+  object-position: center 78%;
+  opacity: 1;
+}
+.dc-hero-bg__light {
+  object-position: center center;
+  opacity: 0;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-hero-bg__dark { opacity: 0; }
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-hero-bg__light { opacity: .94; }
+
+/* Readability Scrim + Subtle Cursor Halo */
+.dc-hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(520px circle at var(--mx) var(--my), rgba(0, 216, 255, .13), transparent 62%),
+    linear-gradient(96deg, rgba(2, 9, 24, .92) 0%, rgba(3, 13, 34, .76) 33%, rgba(3, 13, 34, .22) 58%, rgba(2, 10, 26, .34) 100%),
+    linear-gradient(180deg, rgba(2, 9, 24, .36) 0%, transparent 24%, transparent 76%, rgba(2, 9, 24, .74) 100%);
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-hero-scrim {
+  background:
+    radial-gradient(540px circle at var(--mx) var(--my), rgba(255, 206, 86, .16), transparent 60%),
+    linear-gradient(96deg, rgba(248, 252, 255, .94) 0%, rgba(243, 249, 255, .86) 34%, rgba(240, 248, 255, .30) 58%, rgba(236, 246, 255, .20) 100%),
+    linear-gradient(180deg, rgba(255, 255, 255, .38) 0%, transparent 22%, transparent 74%, rgba(236, 245, 255, .76) 100%);
+}
+
+/* Live Orbital Plasma Energy Canvas */
+.dc-energy-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* ── MAIN 2-COLUMN HERO STAGE ── */
+.dc-hero-grid {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: minmax(290px, 368px) minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+  min-height: 396px;
+}
+
+/* LEFT COPY COLUMN */
+.dc-hero-copy {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 6px 0 4px 4px;
+}
+.dc-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--font-head);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: #FCD269;
+  text-shadow: 0 0 18px rgba(255, 200, 61, .35);
+  margin-bottom: 10px;
+}
+.dc-eyebrow::before,
+.dc-eyebrow::after {
+  content: '';
+  width: 18px;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, #F6BC3B);
+}
+.dc-eyebrow::after {
+  background: linear-gradient(90deg, #F6BC3B, transparent);
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-eyebrow {
+  color: #163357;
+  text-shadow: none;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-eyebrow::before {
+  background: linear-gradient(90deg, transparent, #C68A12);
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-eyebrow::after {
+  background: linear-gradient(90deg, #C68A12, transparent);
+}
+
+.dc-hero-title {
+  font-family: var(--font-head);
+  font-size: clamp(32px, 3.65vw, 46px);
+  font-weight: 800;
+  line-height: 1.03;
+  letter-spacing: -.035em;
+  color: #FFFFFF;
+  margin: 0;
+  text-shadow: 0 6px 26px rgba(0, 0, 0, .55);
+}
+.dc-hero-title span {
+  display: block;
+}
+.dc-hero-title .dc-h1-accent {
+  display: block;
+  font-style: italic;
+  text-shadow: none !important;
+  background: linear-gradient(95deg, #27ECFF 0%, #6EF6FF 48%, #15B8FF 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 18px rgba(0, 224, 255, .36));
+  padding-right: 4px;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-hero-title {
+  color: #0B1F3A !important;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, .9);
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-hero-title .dc-h1-accent {
+  text-shadow: none !important;
+  background: linear-gradient(100deg, #8F5600 0%, #D1880C 38%, #E6A619 56%, #995C00 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 6px rgba(130, 78, 0, .22));
+}
+
+.dc-title-beam {
+  width: 210px;
+  height: 2px;
+  margin: 10px 0 11px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, transparent 0%, #FFD56B 35%, #5BE8FF 78%, transparent 100%);
+  box-shadow: 0 0 16px rgba(255, 206, 75, .7);
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-title-beam {
+  background: linear-gradient(90deg, transparent 0%, #D79814 35%, #008B9C 82%, transparent 100%);
+  box-shadow: 0 0 10px rgba(215, 152, 20, .32);
+}
+
+.dc-tagline {
+  font-family: var(--font-head);
+  font-size: clamp(17px, 1.8vw, 21px);
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: -.015em;
+  color: #F4F9FF;
+  margin-bottom: 8px;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-tagline {
+  color: #0D2442 !important;
+}
+
+.dc-hero-desc {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #C7DBEE;
+  max-width: 345px;
+  margin-bottom: 15px;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-hero-desc {
+  color: #324C6B !important;
+}
+
+/* Hero CTAs */
+.dc-cta-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  width: 100%;
+  max-width: 306px;
+}
+.dc-btn-gold,
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 12px 20px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 240, 178, .85);
+  background: linear-gradient(180deg, #FFE893 0%, #F8BF3D 50%, #DC9013 100%) !important;
+  color: #091529 !important;
+  -webkit-text-fill-color: #091529 !important;
+  font-family: var(--font-head);
+  font-size: 14.5px;
+  font-weight: 800;
+  letter-spacing: -.01em;
+  text-decoration: none;
+  box-shadow: 0 10px 28px rgba(244, 181, 46, .38), inset 0 1px 0 rgba(255, 255, 255, .68) !important;
+  transition: transform .18s cubic-bezier(.23,1,.32,1), box-shadow .2s ease, filter .18s ease;
+}
+.dc-btn-gold:hover,
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-btn-gold:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  box-shadow: 0 14px 36px rgba(255, 200, 61, .55), inset 0 1px 0 rgba(255, 255, 255, .82) !important;
+}
+
+.dc-cta-row2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+.dc-btn-glass {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(56, 214, 255, .62);
+  background: linear-gradient(180deg, rgba(10, 34, 68, .72), rgba(4, 18, 42, .88));
+  color: #F0FAFF;
+  font-family: var(--font-head);
+  font-size: 13px;
+  font-weight: 700;
+  font-style: italic;
+  text-decoration: none;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 0 22px rgba(0, 216, 255, .18), inset 0 1px 0 rgba(160, 240, 255, .28);
+  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.dc-btn-glass:hover {
+  transform: translateY(-2px);
+  border-color: #6CEEFF;
+  background: linear-gradient(180deg, rgba(14, 52, 98, .85), rgba(6, 26, 58, .94));
+  box-shadow: 0 0 30px rgba(0, 216, 255, .36), inset 0 1px 0 rgba(190, 246, 255, .42);
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-btn-glass {
+  background: linear-gradient(180deg, rgba(255, 255, 255, .94), rgba(235, 245, 255, .92)) !important;
+  color: #0D2545 !important;
+  -webkit-text-fill-color: #0D2545 !important;
+  border: 1.5px solid rgba(28, 108, 168, .44) !important;
+  box-shadow: 0 6px 18px rgba(15, 45, 82, .09), inset 0 1px 0 #FFFFFF !important;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-btn-glass:hover {
+  border-color: #007B8C !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 10px 24px rgba(0, 123, 140, .18) !important;
+}
+.dc-btn-gallery {
+  flex: 0 0 auto;
+  padding: 10px 12px;
+  font-style: normal;
+  font-size: 11.5px;
+  letter-spacing: .01em;
+  color: #7CEEFF;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-btn-gallery {
+  color: #006D7A !important;
+  -webkit-text-fill-color: #006D7A !important;
+}
+
+/* Tight inline metrics row right below CTAs */
+.dc-micro-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-top: 12px;
+  font-family: var(--font-label);
+  font-size: 9px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: #93B8D8;
+}
+.dc-micro-metrics strong {
+  color: #5CE8FF;
+  font-weight: 700;
+}
+.dc-micro-metrics .dc-metric-gold {
+  color: #FFD36B;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-micro-metrics {
+  color: #466280;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-micro-metrics strong {
+  color: #006F7C;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-micro-metrics .dc-metric-gold {
+  color: #9A6200;
+}
+
+/* ── RIGHT 3D PERSPECTIVE ORBITAL STAGE ── */
+.dc-stage-3d {
+  position: relative;
+  height: 396px;
+  perspective: 1150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+.dc-stage-scene {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform .16s ease-out;
+  will-change: transform;
+}
+
+/* Glowing 3D Orbital Rings behind the Centerpiece */
+.dc-orbit-rings {
+  position: absolute;
+  left: 50%;
+  top: 52%;
+  width: 470px;
+  height: 470px;
+  transform: translate(-50%, -50%) translateZ(-26px);
+  pointer-events: none;
+  transform-style: preserve-3d;
+}
+.dc-orbit-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(56, 214, 255, .26);
+  box-shadow: 0 0 28px rgba(0, 216, 255, .14), inset 0 0 24px rgba(0, 216, 255, .08);
+}
+.dc-orbit-ring--a {
+  inset: 34px;
+  border: 1.5px dashed rgba(255, 206, 86, .34);
+  transform: rotateX(68deg) rotateZ(0deg);
+  animation: dcSpinRing 24s linear infinite;
+}
+.dc-orbit-ring--b {
+  inset: 82px;
+  border: 1.5px solid rgba(56, 226, 255, .42);
+  transform: rotateX(74deg) rotateY(14deg);
+  animation: dcSpinRingRev 18s linear infinite;
+}
+.dc-orbit-ring--c {
+  inset: 56px;
+  border: 1px solid rgba(155, 130, 255, .25);
+  transform: rotateX(64deg) rotateY(-18deg);
+  animation: dcSpinRing 30s linear infinite;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-orbit-ring--a {
+  border-color: rgba(202, 138, 14, .44);
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-orbit-ring--b {
+  border-color: rgba(0, 142, 178, .38);
+  box-shadow: 0 0 22px rgba(0, 152, 198, .18);
+}
+@keyframes dcSpinRing {
+  from { transform: rotateX(68deg) rotateZ(0deg); }
+  to   { transform: rotateX(68deg) rotateZ(360deg); }
+}
+@keyframes dcSpinRingRev {
+  from { transform: rotateX(74deg) rotateY(14deg) rotateZ(360deg); }
+  to   { transform: rotateX(74deg) rotateY(14deg) rotateZ(0deg); }
+}
+
+/* Central Floating 3D Dreams Cloud Hub */
+.dc-core-hub {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 304px;
+  max-width: 45%;
+  transform: translate(-50%, -50%) translateZ(22px);
+  transform-style: preserve-3d;
+  z-index: 6;
+  cursor: pointer;
+  animation: dcFloatHub 5.4s ease-in-out infinite;
+}
+@keyframes dcFloatHub {
+  0%, 100% { transform: translate(-50%, -50%) translateZ(22px) translateY(0); }
+  50%      { transform: translate(-50%, -50%) translateZ(28px) translateY(-7px); }
+}
+.dc-core-halo {
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  width: 118%;
+  height: 92%;
+  transform: translate(-50%, -50%) translateZ(-12px);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 206, 255, .36) 0%, rgba(255, 198, 66, .16) 44%, transparent 72%);
+  filter: blur(18px);
+  pointer-events: none;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-core-halo {
+  background: radial-gradient(circle, rgba(16, 178, 255, .28) 0%, rgba(246, 185, 52, .22) 48%, transparent 72%);
+}
+.dc-core-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  position: relative;
+  z-index: 2;
+  filter: drop-shadow(0 18px 34px rgba(0, 10, 30, .62)) drop-shadow(0 0 24px rgba(0, 186, 255, .26));
+  transition: filter .25s ease, transform .25s ease;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-core-img {
+  filter: drop-shadow(0 18px 28px rgba(14, 46, 88, .28)) drop-shadow(0 0 18px rgba(24, 152, 232, .22));
+}
+.dc-core-hub:hover .dc-core-img {
+  filter: drop-shadow(0 20px 38px rgba(0, 10, 30, .7)) drop-shadow(0 0 36px rgba(0, 224, 255, .44));
+}
+
+/* Crisp HTML 3D Brand Lockup Centered on the Crystal Cloud */
+.dc-core-brand {
+  position: absolute;
+  left: 50%;
+  top: 64.5%;
+  transform: translate(-50%, -50%) translateZ(38px);
+  z-index: 5;
+  text-align: center;
+  pointer-events: none;
+  line-height: .92;
+  width: 82%;
+}
+.dc-core-brand__top {
+  display: block;
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-style: italic;
+  font-size: clamp(20px, 2.3vw, 27px);
+  letter-spacing: .04em;
+  background: linear-gradient(180deg, #FFFFFF 0%, #EAF7FF 58%, #A8D4F5 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 3px 6px rgba(2, 12, 34, .95)) drop-shadow(0 0 12px rgba(0, 216, 255, .45));
+}
+.dc-core-brand__bot {
+  display: block;
+  margin-top: 2px;
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-style: italic;
+  font-size: clamp(24px, 2.85vw, 34px);
+  letter-spacing: .035em;
+  background: linear-gradient(180deg, #FFF0A6 0%, #FFC83D 50%, #D98508 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 4px 8px rgba(2, 10, 28, .96)) drop-shadow(0 0 16px rgba(255, 198, 52, .52));
+}
+
+/* ── 4 INTERACTIVE FLOATING 3D GLASS PODS ── */
+.dc-pod {
+  --pod-accent: #38E4FF;
+  --pod-rgb: 56 228 255;
+  --pod-rx: 0deg;
+  --pod-ry: 0deg;
+  --pod-tz: 38px;
+  --pod-mx: 50%;
+  --pod-my: 50%;
+  appearance: none;
+  position: absolute;
+  width: 222px;
+  padding: 7px 8px 8px;
+  border-radius: 16px;
+  border: 1.5px solid rgb(var(--pod-rgb) / .52);
+  background:
+    radial-gradient(140px circle at var(--pod-mx) var(--pod-my), rgb(var(--pod-rgb) / .24), transparent 72%),
+    linear-gradient(155deg, rgba(11, 36, 76, .88), rgba(4, 15, 36, .92));
+  box-shadow:
+    0 18px 38px rgba(0, 5, 18, .56),
+    0 0 26px rgb(var(--pod-rgb) / .22),
+    inset 0 1px 0 rgba(255, 255, 255, .36);
+  backdrop-filter: blur(10px);
+  color: #FFFFFF;
+  text-align: left;
+  cursor: pointer;
+  z-index: 8;
+  transform-style: preserve-3d;
+  transform: rotateY(var(--pod-ry)) rotateX(var(--pod-rx)) translateZ(var(--pod-tz));
+  transition:
+    transform .28s cubic-bezier(.23, 1, .32, 1),
+    border-color .24s ease,
+    box-shadow .26s ease,
+    filter .24s ease;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-pod {
+  background:
+    radial-gradient(140px circle at var(--pod-mx) var(--pod-my), rgb(var(--pod-rgb) / .22), transparent 72%),
+    linear-gradient(155deg, rgba(255, 255, 255, .92), rgba(226, 241, 255, .90));
+  border: 1.5px solid rgb(var(--pod-rgb) / .68);
+  box-shadow:
+    0 16px 32px rgba(14, 46, 86, .18),
+    0 0 22px rgb(var(--pod-rgb) / .20),
+    inset 0 1px 0 rgba(255, 255, 255, .98);
+  color: #0B203D;
+}
+
+/* Exact 3D Orbital Corner Positions Framing the Center Hub */
+.dc-pod[data-pillar="cloud"] {
+  top: 14px;
+  left: 0;
+  --pod-accent: #3CE6FF;
+  --pod-rgb: 60 230 255;
+  --pod-ry: 14deg;
+  --pod-rx: -3deg;
+}
+.dc-pod[data-pillar="genies"] {
+  top: 10px;
+  right: 0;
+  --pod-accent: #FFD15C;
+  --pod-rgb: 255 209 92;
+  --pod-ry: -14deg;
+  --pod-rx: -3deg;
+}
+.dc-pod[data-pillar="grok"] {
+  bottom: 16px;
+  left: -4px;
+  --pod-accent: #42F5C8;
+  --pod-rgb: 66 245 200;
+  --pod-ry: 12deg;
+  --pod-rx: 3deg;
+}
+.dc-pod[data-pillar="clips"] {
+  bottom: 12px;
+  right: -2px;
+  --pod-accent: #B388FF;
+  --pod-rgb: 179 136 255;
+  --pod-ry: -12deg;
+  --pod-rx: 3deg;
+}
+
+.dc-pod:hover {
+  transform: rotateY(calc(var(--pod-ry) * .45)) rotateX(0deg) translateZ(64px) scale(1.045);
+  border-color: var(--pod-accent);
+  box-shadow:
+    0 24px 48px rgba(0, 8, 26, .66),
+    0 0 38px rgb(var(--pod-rgb) / .48),
+    inset 0 1px 0 rgba(255, 255, 255, .55);
+  z-index: 12;
+}
+.dc-pod.is-active {
+  transform: rotateY(calc(var(--pod-ry) * .55)) rotateX(0deg) translateZ(60px) scale(1.04);
+  border-color: #FFD76A;
+  box-shadow:
+    0 24px 48px rgba(0, 8, 26, .68),
+    0 0 0 1px rgba(255, 215, 106, .55),
+    0 0 42px rgb(var(--pod-rgb) / .52),
+    0 0 26px rgba(255, 200, 61, .34),
+    inset 0 1px 0 rgba(255, 245, 200, .7);
+  z-index: 11;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-pod.is-active {
+  border-color: #E29B18;
+  box-shadow:
+    0 20px 40px rgba(14, 46, 86, .24),
+    0 0 0 2px rgba(242, 184, 54, .62),
+    0 0 30px rgb(var(--pod-rgb) / .34),
+    inset 0 1px 0 #FFFFFF;
+}
+
+.dc-pod-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 6px;
+  padding: 0 2px;
+}
+.dc-pod-title-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+.dc-pod-ico {
+  width: 22px;
+  height: 22px;
+  border-radius: 7px;
+  display: grid;
+  place-items: center;
+  background: rgb(var(--pod-rgb) / .18);
+  border: 1px solid rgb(var(--pod-rgb) / .45);
+  color: var(--pod-accent);
+  flex-shrink: 0;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-pod-ico {
+  background: linear-gradient(135deg, #0D294D, #154275);
+  border-color: rgba(255, 255, 255, .45);
+  color: var(--pod-accent);
+}
+.dc-pod-ico svg {
+  width: 13px;
+  height: 13px;
+}
+.dc-pod-name {
+  font-family: var(--font-head);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  color: #F6FBFF;
+  white-space: nowrap;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-pod-name {
+  color: #0B203D;
+}
+.dc-pod-badge {
+  font-family: var(--font-label);
+  font-size: 7.2px;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  padding: 2.5px 6px;
+  border-radius: 999px;
+  background: rgb(var(--pod-rgb) / .16);
+  border: 1px solid rgb(var(--pod-rgb) / .38);
+  color: #EAF8FF;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-pod-badge {
+  background: rgba(11, 32, 61, .08);
+  border-color: rgba(11, 32, 61, .18);
+  color: #163A66;
+}
+
+.dc-pod-media {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: #041026;
+  border: 1px solid rgba(255, 255, 255, .16);
+}
+.dc-pod-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .42s cubic-bezier(.23, 1, .32, 1);
+}
+.dc-pod:hover .dc-pod-media img,
+.dc-pod.is-active .dc-pod-media img {
+  transform: scale(1.06);
+}
+.dc-pod-media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(125deg, rgba(255, 255, 255, .16) 0%, transparent 36%, transparent 72%, rgb(var(--pod-rgb) / .16) 100%);
+  pointer-events: none;
+}
+
+/* ── BOTTOM LUMINOUS SWITCHER DOCK & LIVE SPOTLIGHT BAR ── */
+.dc-dock-wrap {
+  position: relative;
+  z-index: 9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  margin-top: 2px;
+}
+.dc-dock-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding: 5px 8px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(6, 22, 52, .90), rgba(3, 12, 32, .95));
+  border: 1px solid rgba(68, 206, 255, .44);
+  box-shadow: 0 12px 34px rgba(0, 0, 0, .55), 0 0 26px rgba(0, 186, 255, .18), inset 0 1px 0 rgba(160, 235, 255, .24);
+  backdrop-filter: blur(12px);
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-bar {
+  background: linear-gradient(180deg, rgba(255, 255, 255, .96), rgba(235, 246, 255, .94));
+  border: 1.5px solid rgba(255, 255, 255, .98);
+  box-shadow: 0 12px 28px rgba(15, 45, 82, .14), 0 0 0 1px rgba(20, 134, 188, .28), inset 0 1px 0 #FFFFFF;
+}
+
+.dc-dock-ctrl {
+  appearance: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid rgba(90, 200, 255, .32);
+  background: rgba(12, 38, 78, .62);
+  color: #C7E8FF;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: all .18s ease;
+}
+.dc-dock-ctrl:hover {
+  border-color: #6CEEFF;
+  color: #FFFFFF;
+  background: rgba(0, 186, 255, .26);
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-ctrl {
+  background: rgba(14, 48, 92, .07);
+  border-color: rgba(14, 48, 92, .18);
+  color: #163A66;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-ctrl:hover {
+  background: #0D294D;
+  color: #FFFFFF;
+  border-color: #0D294D;
+}
+.dc-dock-ctrl svg {
+  width: 13px;
+  height: 13px;
+}
+
+.dc-dock-tabs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.dc-dock-tab {
+  appearance: none;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #D5E8FA;
+  font-family: var(--font-head);
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 7px 14px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  transition: all .22s ease;
+  white-space: nowrap;
+}
+.dc-dock-tab svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  color: #62E4FF;
+}
+.dc-dock-tab:hover {
+  color: #FFFFFF;
+  background: rgba(56, 206, 255, .12);
+}
+.dc-dock-tab.is-active {
+  color: #FFFDF5;
+  border-color: #FFD36B;
+  background: linear-gradient(135deg, rgba(244, 178, 38, .38), rgba(188, 114, 10, .28));
+  box-shadow: 0 0 22px rgba(255, 200, 61, .42), inset 0 1px 0 rgba(255, 240, 185, .55);
+}
+.dc-dock-tab.is-active svg {
+  color: #FFE48A;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-tab {
+  color: #102B4D;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-tab svg {
+  color: #1862B0;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-tab:hover {
+  background: rgba(24, 98, 176, .08);
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-tab.is-active {
+  color: #FFFFFF;
+  border-color: rgba(102, 204, 255, .75);
+  background: linear-gradient(135deg, #0D5FD6 0%, #073B8F 100%);
+  box-shadow: 0 6px 18px rgba(13, 95, 214, .36), inset 0 1px 0 rgba(168, 232, 255, .48);
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-tab.is-active svg {
+  color: #FFE07D;
+}
+
+.dc-dock-sep {
+  width: 1px;
+  height: 18px;
+  background: rgba(120, 185, 235, .24);
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-sep {
+  background: rgba(16, 43, 77, .16);
+}
+
+/* Live 1-Line Spotlight Readout Strip */
+.dc-spotlight-readout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  flex-wrap: wrap;
+  max-width: 1020px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: rgba(4, 15, 36, .66);
+  border: 1px solid rgba(56, 206, 255, .2);
+  font-size: 12px;
+  color: #D2E6F8;
+  text-align: center;
+}
+@media (min-width: 921px) {
+  .dc-spotlight-readout {
+    flex-wrap: nowrap;
+  }
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-spotlight-readout {
+  background: rgba(255, 255, 255, .82);
+  border-color: rgba(20, 114, 168, .22);
+  color: #213D5E;
+}
+.dc-spotlight-tag {
+  font-family: var(--font-label);
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+  color: #FFD36B;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-spotlight-tag {
+  color: #9A6100;
+}
+.dc-spotlight-link {
+  font-family: var(--font-head);
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #5CE8FF;
+  text-decoration: none;
+  white-space: nowrap;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+.dc-spotlight-link:hover {
+  text-decoration: underline;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-spotlight-link {
+  color: #006D7A;
+}
+
+/* Signature Kicker Line */
+.dc-hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-head);
+  font-size: 13.5px;
+  font-style: italic;
+  color: #DCEBFB;
+  letter-spacing: .01em;
+  padding-top: 1px;
+}
+.dc-hero-kicker strong {
+  color: #FFD56B;
+  font-weight: 800;
+}
+.dc-hero-kicker::before,
+.dc-hero-kicker::after {
+  content: '';
+  width: 34px;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, rgba(255, 210, 102, .7));
+}
+.dc-hero-kicker::after {
+  background: linear-gradient(90deg, rgba(255, 210, 102, .7), transparent);
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-hero-kicker {
+  color: #0F2747;
+  font-weight: 600;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-hero-kicker strong {
+  color: #0B1F3A;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-hero-kicker::before {
+  background: linear-gradient(90deg, transparent, #D29214);
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-hero-kicker::after {
+  background: linear-gradient(90deg, #D29214, transparent);
+}
+
+/* ── 10-TOOL VISUAL SHOWCASE MODAL (Preserves all 10 carousel cards cleanly) ── */
+.dc-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(2, 8, 22, .82);
+  backdrop-filter: blur(10px);
+}
+.dc-modal.is-open {
+  display: flex;
+}
+.dc-modal-card {
+  position: relative;
+  width: min(100%, 820px);
+  max-height: 92vh;
+  overflow-y: auto;
+  border-radius: 22px;
+  padding: 22px 24px 20px;
+  background: linear-gradient(155deg, #091C3B 0%, #030D21 100%);
+  border: 1.5px solid rgba(56, 206, 255, .44);
+  box-shadow: 0 28px 90px rgba(0, 0, 0, .7), 0 0 42px rgba(0, 186, 255, .2);
+  color: #F4FAFF;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-modal-card {
+  background: linear-gradient(155deg, #FFFFFF 0%, #EEF6FE 100%);
+  border-color: rgba(22, 118, 168, .4);
+  color: #0E2644;
+  box-shadow: 0 28px 80px rgba(10, 30, 62, .28);
+}
+.dc-modal-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.dc-modal-title {
+  font-family: var(--font-head);
+  font-size: 18px;
+  font-weight: 800;
+}
+.dc-modal-close {
+  appearance: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(110, 195, 255, .36);
+  background: rgba(255, 255, 255, .06);
+  color: inherit;
+  font-size: 19px;
+  cursor: pointer;
+}
+.dc-modal-close:hover {
+  background: rgba(0, 216, 255, .2);
+}
+.dc-modal-stage {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 22px;
+  align-items: center;
+}
+.dc-modal-img-wrap {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(56, 206, 255, .35);
+  background: #020817;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, .4);
+}
+.dc-modal-img-wrap img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.dc-modal-tag {
+  font-family: var(--font-label);
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: #5CE8FF;
+  margin-bottom: 6px;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-modal-tag {
+  color: #007280;
+}
+.dc-modal-name {
+  font-family: var(--font-head);
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+.dc-modal-desc {
+  font-size: 14.5px;
+  line-height: 1.6;
+  opacity: .88;
+  margin-bottom: 16px;
+}
+.dc-modal-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.dc-modal-thumbs {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 7px;
+  margin-top: 14px;
+}
+.dc-modal-thumb {
+  appearance: none;
+  border: 1px solid rgba(110, 195, 255, .24);
+  background: rgba(12, 34, 68, .5);
+  color: #D2E6F8;
+  border-radius: 9px;
+  padding: 7px 6px;
+  font-family: var(--font-head);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all .16s ease;
+  text-align: center;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-modal-thumb {
+  background: #F4F9FE;
+  border-color: rgba(20, 96, 152, .22);
+  color: #16375E;
+}
+.dc-modal-thumb.is-active {
+  border-color: #FFD36B;
+  background: rgba(244, 181, 46, .22);
+  color: #FFE9A6;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-modal-thumb.is-active {
+  background: #0D3C7A;
+  border-color: #0D3C7A;
+  color: #FFFFFF;
+}
+
+/* ── RESPONSIVE BREAKPOINTS ── */
+@media (max-width: 1080px) {
+  .dc-hero-grid {
+    grid-template-columns: minmax(265px, 330px) minmax(0, 1fr);
+  }
+  .dc-pod {
+    width: 192px;
+  }
+  .dc-core-hub {
+    width: 268px;
+  }
+  .dc-stage-3d {
+    height: 386px;
+  }
+}
+@media (max-width: 920px) {
+  body[data-lab-route="bundle"] .nav-divider { display: none; }
+  .dc-hero-wrap { padding: 12px 12px 6px; }
+  .dc-hero-shell { padding: 20px 18px 16px; border-radius: 20px; }
+  .dc-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    min-height: 0;
+  }
+  .dc-hero-copy {
+    align-items: center;
+    text-align: center;
+    padding: 0;
+  }
+  .dc-hero-desc { max-width: 480px; }
+  .dc-cta-stack { max-width: 340px; }
+  .dc-micro-metrics { justify-content: center; }
+  .dc-stage-3d {
+    height: auto;
+    perspective: none;
+    padding: 6px 0 8px;
+  }
+  .dc-stage-scene {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    transform: none !important;
+  }
+  .dc-orbit-rings { display: none; }
+  .dc-core-hub {
+    position: relative;
+    left: auto;
+    top: auto;
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: 245px;
+    max-width: 72%;
+    transform: none !important;
+    animation: none;
+    margin-bottom: 4px;
+  }
+  .dc-pod {
+    position: relative;
+    top: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    width: 100%;
+    transform: none !important;
+  }
+  .dc-pod:hover,
+  .dc-pod.is-active {
+    transform: translateY(-2px) !important;
+  }
+  .dc-modal-stage {
+    grid-template-columns: 1fr;
+  }
+  .dc-modal-thumbs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  body[data-lab-route="bundle"] .navbar,
+  html[data-theme="light"] body[data-lab-route="bundle"] .navbar {
+    padding: 10px 14px;
+    min-height: 66px;
+    gap: 10px;
+  }
+  body[data-lab-route="bundle"] .nav-links { gap: 8px; }
+  body[data-lab-route="bundle"] .nav-links a:not(.nav-cta) { display: none; }
+  body[data-lab-route="bundle"] .nav-byline { display: none; }
+  body[data-lab-route="bundle"] .nav-wordmark { font-size: 13.5px; }
+  body[data-lab-route="bundle"] .navbar .nav-cta { padding: 8px 13px; font-size: 12px; }
+  .dc-theme-opt { padding: 6px 8px; font-size: 11px; }
+  .dc-dock-sep { display: none; }
+  .dc-dock-bar { border-radius: 18px; padding: 8px; }
+  .dc-dock-tab { padding: 6px 10px; font-size: 11.5px; }
+}
+@media (max-width: 500px) {
+  .dc-pod-badge { display: none; }
+  .dc-pod-name { font-size: 10.5px; }
+  .dc-hero-kicker::before,
+  .dc-hero-kicker::after { width: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dc-core-hub,
+  .dc-orbit-ring--a,
+  .dc-orbit-ring--b,
+  .dc-orbit-ring--c { animation: none !important; }
+  .dc-stage-scene { transform: none !important; }
+}
+  </style>
 </head>
 <body id="top" data-lab-route="bundle">
     <script>
@@ -1348,60 +2749,257 @@ a:focus-visible, button:focus-visible {
     </script>
 <nav class="navbar" aria-label="AI Genie Bundle navigation">
   <a class="nav-brand" href="/" aria-label="Return to AI Leverage Lab">
-    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M24 3 6 10v13c0 11.5 7.7 19.6 18 22 10.3-2.4 18-10.5 18-22V10L24 3Z" stroke="#00D8FF" stroke-width="2.4" fill="rgba(0,216,255,.07)"/>
-      <path d="M26.5 12 17 26h6l-2 10 9.5-14h-6l2-10Z" fill="#00D8FF"/>
+    <svg class="nav-brand-emblem" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <linearGradient id="dcShieldGold" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#FFF0A8"/>
+          <stop offset="50%" stop-color="#F7BC3C"/>
+          <stop offset="100%" stop-color="#C87E0A"/>
+        </linearGradient>
+        <linearGradient id="dcShieldFill" x1="24" y1="4" x2="24" y2="44" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#124A9E"/>
+          <stop offset="100%" stop-color="#051636"/>
+        </linearGradient>
+      </defs>
+      <path d="M24 3 7 9.8V22.5C7 33.8 14.2 41.6 24 44.2 33.8 41.6 41 33.8 41 22.5V9.8L24 3Z" fill="url(#dcShieldFill)" stroke="url(#dcShieldGold)" stroke-width="2.6"/>
+      <rect x="14.5" y="25" width="4.4" height="8.5" rx="1.2" fill="url(#dcShieldGold)"/>
+      <rect x="21.8" y="20" width="4.4" height="13.5" rx="1.2" fill="url(#dcShieldGold)"/>
+      <rect x="29.1" y="14.5" width="4.4" height="19" rx="1.2" fill="url(#dcShieldGold)"/>
+      <path d="M14.5 20.5 21 15.2 26 17.5 33.2 11.2" stroke="#5CEBFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>
-    <div class="nav-brand-copy"><div class="nav-wordmark">AI <span>LEVERAGE</span> LAB</div><div class="nav-byline">by Dreams Business Resources</div></div>
+    <div class="nav-brand-copy">
+      <div class="nav-wordmark">AI LEVERAGE <span class="nav-wordmark-gold">LAB</span><sup>™</sup></div>
+      <div class="nav-byline">by Dreams Business Resources®</div>
+    </div>
   </a>
+  <span class="nav-divider" aria-hidden="true"></span>
   <div class="nav-links">
     <a href="#why">Why</a>
     <a href="#tools">The Tools</a>
     <a href="#activate">Activate</a>
     <a href="#math">The Math</a>
-    <button type="button" class="lab-theme-toggle" data-lab-static-toggle aria-label="Switch between light and dark theme"><span class="lab-theme-toggle__light"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>Light</span></span><span class="lab-theme-toggle__dark"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg><span>Dark</span></span></button>
-    <a class="nav-cta" href="https://dreamsclips.com/?refid=AA0233" target="_blank" rel="noopener noreferrer">Get the Bundle →</a>
+    <div class="dc-theme-pill" role="group" aria-label="Color theme">
+      <button type="button" class="dc-theme-opt" data-dc-theme="dark" aria-pressed="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg>
+        <span>Dark</span>
+      </button>
+      <button type="button" class="dc-theme-opt" data-dc-theme="light" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <span>Light</span>
+      </button>
+    </div>
+    <a class="nav-cta" href="https://dreamsclips.com/?refid=AA0233" target="_blank" rel="noopener noreferrer">Get the Bundle <span aria-hidden="true">›</span></a>
   </div>
 </nav>
 
 <div class="lab-contrast-intro" aria-label="Page introduction"><strong>Dreams Cloud · The Agency Bundle</strong><span>One connected system for your next stage of growth.</span></div>
-<main class="page">
 
-  <div class="bh-hero">
-    <div class="bh-left">
-      <div class="hero-eyebrow">DBR Growth Tools · The Agency Bundle + AI Genies</div>
-      <div class="hero-badge"><div class="hero-dot"></div>Powered by Dreams Business Resources</div>
-      <h1>One Screen. A Whole Sales Team.<br><span>Working While You Build.</span></h1>
-      <p class="hero-sub">Find prospects. Start conversations. Follow up automatically. Five AI Genies keep the entire system moving — 24/7 — so you spend your time setting appointments, closing, and building your team.</p>
-      <div class="hero-buttons">
-        <a href="https://dreamsclips.com/?refid=AA0233" class="btn-primary" target="_blank" rel="noopener noreferrer">Get the Bundle — $497/mo →</a>
-        <a href="#tools" class="btn-secondary">Explore all 10 tools →</a>
+<section class="dc-hero-wrap" aria-label="Dreams Cloud Agency Bundle Interactive 3D Ecosystem">
+  <div class="dc-hero-shell" id="dcHeroShell">
+    <div class="dc-hero-bg" aria-hidden="true">
+      <img class="dc-hero-bg__dark" src="/bundle/assets/hero-bg-dark.webp" alt="" fetchpriority="high">
+      <img class="dc-hero-bg__light" src="/bundle/assets/hero-bg-light.webp" alt="" fetchpriority="high">
+    </div>
+    <div class="dc-hero-scrim" aria-hidden="true"></div>
+    <canvas class="dc-energy-canvas" id="dcEnergyCanvas" aria-hidden="true"></canvas>
+
+    <div class="dc-hero-grid">
+      <!-- LEFT COLUMN: TIGHT EXECUTIVE CONVERSION COPY -->
+      <div class="dc-hero-copy">
+        <div class="dc-eyebrow">DREAMS CLOUD • THE AGENCY BUNDLE</div>
+        <h1 class="dc-hero-title">
+          <span>One Screen.</span>
+          <span>A Whole</span>
+          <em class="dc-h1-accent">AI Sales Team.</em>
+        </h1>
+        <div class="dc-title-beam" aria-hidden="true"></div>
+        <p class="dc-tagline">Working while you build.</p>
+        <p class="dc-hero-desc">Prospect. Connect. Present. Follow up. One connected AI ecosystem for your agency — running 24/7 while you close and build your team.</p>
+        <div class="dc-cta-stack">
+          <a href="https://dreamsclips.com/?refid=AA0233" class="dc-btn-gold" target="_blank" rel="noopener noreferrer">Get the Bundle — $497/mo <span aria-hidden="true">›</span></a>
+          <div class="dc-cta-row2">
+            <a href="#tools" class="dc-btn-glass">Explore the Ecosystem <span aria-hidden="true">›</span></a>
+            <button type="button" class="dc-btn-glass dc-btn-gallery" id="dcOpenGalleryBtn" aria-label="Preview all 10 tool cards">10 Tools ↗</button>
+          </div>
+        </div>
+        <div class="dc-micro-metrics" aria-label="Bundle highlights">
+          <span><strong>10+</strong> Tools</span>
+          <span>·</span>
+          <span><strong>5</strong> AI Genies</span>
+          <span>·</span>
+          <span><strong>4</strong> Grok Bots</span>
+          <span>·</span>
+          <span><strong class="dc-metric-gold">$6,180+</strong> Value</span>
+          <span>·</span>
+          <span><strong>24/7</strong></span>
+        </div>
       </div>
-      <div class="hero-stats">
-        <div><div class="hero-stat-num" data-count="10">0</div><div class="hero-stat-label">Tools</div></div>
-        <div><div class="hero-stat-num" data-count="5">0</div><div class="hero-stat-label">AI Genies</div></div>
-        <div><div class="hero-stat-num">$6,180+</div><div class="hero-stat-label">Value</div></div>
-        <div><div class="hero-stat-num">24/7</div><div class="hero-stat-label">Always Working</div></div>
+
+      <!-- RIGHT COLUMN: INTERACTIVE 3D HOLOGRAPHIC ORBITAL STAGE -->
+      <div class="dc-stage-3d" id="dcStage3d">
+        <div class="dc-stage-scene" id="dcStageScene">
+          <div class="dc-orbit-rings" aria-hidden="true">
+            <div class="dc-orbit-ring dc-orbit-ring--a"></div>
+            <div class="dc-orbit-ring dc-orbit-ring--b"></div>
+            <div class="dc-orbit-ring dc-orbit-ring--c"></div>
+          </div>
+
+          <!-- Central Floating 3D Dreams Cloud Core -->
+          <div class="dc-core-hub" id="dcCoreHub" role="button" tabindex="0" aria-label="Dreams Cloud Core — click to preview all 10 tools">
+            <div class="dc-core-halo" aria-hidden="true"></div>
+            <img class="dc-core-img" src="/bundle/assets/hero-core-hub.webp" alt="Dreams Cloud 3D AI Genie and AI Bot Ecosystem Hub">
+            <div class="dc-core-brand" aria-hidden="true">
+              <span class="dc-core-brand__top">DREAMS</span>
+              <span class="dc-core-brand__bot">CLOUD</span>
+            </div>
+          </div>
+
+          <!-- Pod 1: Cloud Tools -->
+          <button type="button" class="dc-pod is-active" data-pillar="cloud" aria-pressed="true">
+            <div class="dc-pod-head">
+              <span class="dc-pod-title-group">
+                <span class="dc-pod-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+                </span>
+                <span class="dc-pod-name">Cloud Tools</span>
+              </span>
+              <span class="dc-pod-badge">10+ Tools</span>
+            </div>
+            <div class="dc-pod-media">
+              <img src="/bundle/assets/hero-pod-cloud-tools.webp" alt="Dreams Cloud CRM and connected cloud sales tools">
+            </div>
+          </button>
+
+          <!-- Pod 2: AI Genies -->
+          <button type="button" class="dc-pod" data-pillar="genies" aria-pressed="false">
+            <div class="dc-pod-head">
+              <span class="dc-pod-title-group">
+                <span class="dc-pod-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8L12 3z"/><path d="M5 19h14"/></svg>
+                </span>
+                <span class="dc-pod-name">AI Genies</span>
+              </span>
+              <span class="dc-pod-badge">5 Genies</span>
+            </div>
+            <div class="dc-pod-media">
+              <img src="/bundle/assets/hero-pod-ai-genies.webp" alt="Five specialist Dreams AI Genies team">
+            </div>
+          </button>
+
+          <!-- Pod 3: Grok Bots -->
+          <button type="button" class="dc-pod" data-pillar="grok" aria-pressed="false">
+            <div class="dc-pod-head">
+              <span class="dc-pod-title-group">
+                <span class="dc-pod-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4"/><circle cx="9.5" cy="13.5" r="1.2" fill="currentColor"/><circle cx="14.5" cy="13.5" r="1.2" fill="currentColor"/></svg>
+                </span>
+                <span class="dc-pod-name">Grok Bots</span>
+              </span>
+              <span class="dc-pod-badge">4 Bots</span>
+            </div>
+            <div class="dc-pod-media">
+              <img src="/bundle/assets/hero-pod-grok-bots.webp" alt="Four Dreams specialist Grok Bots">
+            </div>
+          </button>
+
+          <!-- Pod 4: AI Smart CLIPs -->
+          <button type="button" class="dc-pod" data-pillar="clips" aria-pressed="false">
+            <div class="dc-pod-head">
+              <span class="dc-pod-title-group">
+                <span class="dc-pod-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg>
+                </span>
+                <span class="dc-pod-name">AI Smart CLIPs</span>
+              </span>
+              <span class="dc-pod-badge">Live AI</span>
+            </div>
+            <div class="dc-pod-media">
+              <img src="/bundle/assets/hero-pod-smart-clips.webp" alt="Interactive Dreams AI Smart CLIPs video presentations">
+            </div>
+          </button>
+        </div>
       </div>
     </div>
 
-    <div class="bh-right">
-      <div class="bh-carousel" onmouseenter="bhStop()" onmouseleave="bhStart()">
-        <div class="bh-stage">
-          <div class="bh-platform"></div>
-          <button class="bh-arrow prev" onclick="bhPrev()" aria-label="Previous">‹</button>
-          <div class="bh-frame"><img id="bhImg" src="/bundle/assets/ai-genies-hero.jpg" alt="AI Genies"></div>
-          <button class="bh-arrow next" onclick="bhNext()" aria-label="Next">›</button>
+    <!-- BOTTOM LUMINOUS SWITCHER DOCK & TELEMETRY STRIP -->
+    <div class="dc-dock-wrap">
+      <div class="dc-dock-bar" role="tablist" aria-label="Dreams Cloud ecosystem pillars">
+        <button type="button" class="dc-dock-ctrl" id="dcPrevBtn" aria-label="Previous ecosystem pillar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <div class="dc-dock-tabs">
+          <button type="button" class="dc-dock-tab is-active" role="tab" aria-selected="true" data-pillar="cloud">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+            <span>Cloud Tools</span>
+          </button>
+          <span class="dc-dock-sep" aria-hidden="true"></span>
+          <button type="button" class="dc-dock-tab" role="tab" aria-selected="false" data-pillar="genies">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8L12 3z"/><path d="M5 19h14"/></svg>
+            <span>AI Genies</span>
+          </button>
+          <span class="dc-dock-sep" aria-hidden="true"></span>
+          <button type="button" class="dc-dock-tab" role="tab" aria-selected="false" data-pillar="grok">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4"/><circle cx="9.5" cy="13.5" r="1.2" fill="currentColor"/><circle cx="14.5" cy="13.5" r="1.2" fill="currentColor"/></svg>
+            <span>Grok Bots</span>
+          </button>
+          <span class="dc-dock-sep" aria-hidden="true"></span>
+          <button type="button" class="dc-dock-tab" role="tab" aria-selected="false" data-pillar="clips">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg>
+            <span>AI Smart CLIPs</span>
+          </button>
         </div>
-        <div class="bh-cap">
-          <div class="bh-cap-tag" id="bhTag" style="color:#00D8FF;">YOUR AI GROWTH TEAM</div>
-          <div class="bh-cap-title" id="bhTitle">AI Genies</div>
-          <div class="bh-cap-desc" id="bhDesc">Five specialist AI teammates that prospect, sell, onboard, and coach — working 24/7.</div>
-        </div>
-        <div class="bh-dots" id="bhDots"></div>
+        <button type="button" class="dc-dock-ctrl" id="dcPauseBtn" aria-label="Pause auto-rotation" aria-pressed="false">
+          <svg id="dcPauseIcon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+          <svg id="dcPlayIcon" viewBox="0 0 24 24" fill="currentColor" style="display:none" aria-hidden="true"><polygon points="7,5 19,12 7,19"/></svg>
+        </button>
+        <button type="button" class="dc-dock-ctrl" id="dcNextBtn" aria-label="Next ecosystem pillar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+
+      <div class="dc-spotlight-readout" aria-live="polite">
+        <span class="dc-spotlight-tag" id="dcSpotTag">CLOUD TOOLS · 10+</span>
+        <span id="dcSpotText">Dreams Cloud CRM, Sales Connector, Engager Pro, AI Assistant &amp; Follow-Up — $6,180+/mo stack in one login.</span>
+        <a class="dc-spotlight-link" id="dcSpotLink" href="#tools">See all tools →</a>
+      </div>
+
+      <div class="dc-hero-kicker">
+        <span>AI does the prep.</span> <strong>You do the people.</strong>
       </div>
     </div>
   </div>
+</section>
+
+<!-- Interactive 10-Tool Visual Showcase Modal -->
+<div class="dc-modal" id="dcToolsModal" role="dialog" aria-modal="true" aria-labelledby="dcModalTitle">
+  <div class="dc-modal-card">
+    <div class="dc-modal-top">
+      <div class="dc-modal-title" id="dcModalTitle">Dreams Cloud Agency Bundle — 10-Tool Visual Showcase</div>
+      <button type="button" class="dc-modal-close" id="dcCloseModalBtn" aria-label="Close showcase">×</button>
+    </div>
+    <div class="dc-modal-stage">
+      <div class="dc-modal-img-wrap"><img id="dcModalImg" src="/bundle/assets/ai-genies-hero.jpg" alt="AI Genies"></div>
+      <div>
+        <div class="dc-modal-tag" id="dcModalTag">YOUR AI GROWTH TEAM</div>
+        <div class="dc-modal-name" id="dcModalName">AI Genies</div>
+        <p class="dc-modal-desc" id="dcModalDesc">Five specialist AI teammates that prospect, sell, onboard, and coach — working 24/7.</p>
+        <div class="dc-modal-nav">
+          <button type="button" class="dc-dock-ctrl" id="dcModalPrev" aria-label="Previous tool">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <span id="dcModalCounter" style="font-family:var(--font-label);font-size:10px;letter-spacing:.12em;opacity:.8;">01 / 10</span>
+          <button type="button" class="dc-dock-ctrl" id="dcModalNext" aria-label="Next tool">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+        <a href="https://dreamsclips.com/?refid=AA0233" class="dc-btn-gold" style="max-width:270px;padding:10px 18px;font-size:13.5px;" target="_blank" rel="noopener noreferrer">Get the Bundle — $497/mo ›</a>
+      </div>
+    </div>
+    <div class="dc-modal-thumbs" id="dcModalThumbs"></div>
+  </div>
+</div>
+
+<main class="page">
 
   <div class="sec-header" id="why"><div class="sec-line"></div><div class="sec-label">Why Most Agents Stay Stuck</div><div class="sec-line rev"></div></div>
   <p class="sec-intro">It's almost never talent. Two quiet things cap nearly every agent — and this system removes both.</p>
@@ -1695,29 +3293,346 @@ activationSwitches.forEach(button => {
 updateActivationReadout();
 </script>
 <script>
-const BH=[{"img": "/bundle/assets/ai-genies-hero.jpg", "title": "AI Genies", "tag": "YOUR AI GROWTH TEAM", "desc": "Five specialist AI teammates that prospect, sell, onboard, and coach \u2014 working 24/7.", "accent": "#00D8FF"}, {"img": "/bundle/assets/claude-cowork-carousel.jpg", "title": "Claude Co-Work", "tag": "YOUR COMMAND CENTER", "desc": "One screen that runs your whole business, with AI doing the work behind it.", "accent": "#A78BFA"}, {"img": "/bundle/assets/dreams-cloud-crm-carousel.jpg", "title": "Dreams Cloud CRM", "tag": "MANAGE \u00b7 AUTOMATE \u00b7 GROW", "desc": "Pipeline, follow-ups, funnels and reporting \u2014 the brain of your business.", "accent": "#1677FF"}, {"img": "/bundle/assets/ai-genie-database-carousel.jpg", "title": "AI Genie Database", "tag": "BUILD YOUR LIST", "desc": "Turn your contacts, LinkedIn and Gmail into one live, active pipeline.", "accent": "#8CFF00"}, {"img": "/bundle/assets/dreams-partner-program-carousel.jpg", "title": "Dreams Partner Program", "tag": "MULTIPLY REACH & REVENUE", "desc": "Strategic alliances that pay you recurring income for every business you touch.", "accent": "#FFC83D"}, {"img": "/bundle/assets/engager-pro-carousel.jpg", "title": "Engager Pro", "tag": "AI DM AUTOMATION", "desc": "10\u201350 warm Facebook & LinkedIn conversations a day \u2014 fully on autopilot.", "accent": "#A78BFA"}, {"img": "/bundle/assets/sales-connector-carousel.jpg", "title": "Sales Connector", "tag": "FIND \u00b7 VERIFY \u00b7 FOLLOW UP", "desc": "Ideal LinkedIn prospects with 97% verified emails and multi-step sequences.", "accent": "#00D8FF"}, {"img": "/bundle/assets/ai-assistant-carousel.jpg", "title": "AI Assistant", "tag": "BOT + VOICE \u00b7 24/7", "desc": "Qualifies leads and books appointments around the clock \u2014 even at 2 a.m.", "accent": "#FF7A6B"}, {"img": "/bundle/assets/social-media-carousel.jpg", "title": "Social Media", "tag": "POST SMARTER, GROW EVERYWHERE", "desc": "Schedule and auto-post across every network from one dashboard.", "accent": "#1677FF"}, {"img": "/bundle/assets/craigslist-recruiting-carousel.jpg", "title": "Craigslist Recruiting", "tag": "ATTRACT ACTION-TAKERS", "desc": "A proven posting system that recruits your team on autopilot.", "accent": "#8CFF00"}];
-let bhI=0,bhTimer=null;
+(function () {
+  /* 1. Segmented Dark | Light theme pill synced with sitewide window.__labTheme */
+  const themeBtns = Array.from(document.querySelectorAll('[data-dc-theme]'));
+  function syncThemePill(mode) {
+    const cur = mode || document.documentElement.dataset.theme || 'dark';
+    themeBtns.forEach(btn => {
+      btn.setAttribute('aria-pressed', String(btn.dataset.dcTheme === cur));
+    });
+  }
+  themeBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const next = btn.dataset.dcTheme === 'light' ? 'light' : 'dark';
+      if (window.__labTheme && typeof window.__labTheme.setTheme === 'function') {
+        window.__labTheme.setTheme(next);
+      } else {
+        document.documentElement.dataset.theme = next;
+        document.documentElement.classList.toggle('dark', next === 'dark');
+      }
+      syncThemePill(next);
+    });
+  });
+  window.addEventListener('lab-theme-change', (e) => syncThemePill(e.detail?.theme));
+  syncThemePill();
 
-function bhRender(){
-  const s=BH[bhI], img=document.getElementById('bhImg');
-  img.style.opacity=0;
-  setTimeout(()=>{
-    img.src=s.img; img.alt=s.title;
-    document.getElementById('bhTitle').textContent=s.title;
-    const tag=document.getElementById('bhTag'); tag.textContent=s.tag; tag.style.color=s.accent;
-    document.getElementById('bhDesc').textContent=s.desc;
-    img.style.opacity=1;
-  },160);
-  document.querySelectorAll('.bh-dot').forEach((d,i)=>d.classList.toggle('active',i===bhI));
-}
-function bhGo(n){bhI=(n%BH.length+BH.length)%BH.length;bhRender();}
-function bhNext(){bhGo(bhI+1);} function bhPrev(){bhGo(bhI-1);}
-function bhStart(){bhStop();bhTimer=setInterval(bhNext,5000);}
-function bhStop(){if(bhTimer)clearInterval(bhTimer);bhTimer=null;}
-(function(){
-  const dots=document.getElementById('bhDots');
-  BH.forEach((_,i)=>{const d=document.createElement('button');d.type='button';d.className='bh-dot'+(i===0?' active':'');d.setAttribute('aria-label',`Show ${BH[i].title}`);d.onclick=()=>{bhGo(i);bhStart();};dots.appendChild(d);});
-  bhStart();
+  /* 2. Interactive 4-Pillar 3D Ecosystem Spotlight */
+  const PILLARS = [
+    {
+      id: 'cloud',
+      tag: 'CLOUD TOOLS · 10+',
+      text: 'Dreams Cloud CRM, Sales Connector, Engager Pro, AI Assistant & Follow-Up — $6,180+/mo stack in one login.',
+      cta: 'See all tools →',
+      href: '#tools',
+      rgb: [60, 230, 255]
+    },
+    {
+      id: 'genies',
+      tag: 'AI GENIES · 5 TEAM',
+      text: 'Partnership, B2B Sales, Intelligence, Onboarding & Accountability Genies — included and price locked for life.',
+      cta: 'Explore the Genies →',
+      href: '#activate',
+      rgb: [255, 209, 92]
+    },
+    {
+      id: 'grok',
+      tag: 'GROK BOTS · 4 BOTS',
+      text: 'Four specialist AI assistants for Trumark 125, R&D Tax Credits, Dreams Business Resources & Dreams Score.',
+      cta: 'View Grok Bots map →',
+      href: '#infographics',
+      rgb: [66, 245, 200]
+    },
+    {
+      id: 'clips',
+      tag: 'AI SMART CLIPS',
+      text: 'Interactive video presentations that educate prospects, guide high-trust conversations & move deals forward 24/7.',
+      cta: 'See Smart CLIPs →',
+      href: '#infographics',
+      rgb: [179, 136, 255]
+    }
+  ];
+
+  const pods = Array.from(document.querySelectorAll('.dc-pod'));
+  const tabs = Array.from(document.querySelectorAll('.dc-dock-tab'));
+  const spotTag = document.getElementById('dcSpotTag');
+  const spotText = document.getElementById('dcSpotText');
+  const spotLink = document.getElementById('dcSpotLink');
+  const prevBtn = document.getElementById('dcPrevBtn');
+  const nextBtn = document.getElementById('dcNextBtn');
+  const pauseBtn = document.getElementById('dcPauseBtn');
+  const pauseIcon = document.getElementById('dcPauseIcon');
+  const playIcon = document.getElementById('dcPlayIcon');
+  const shell = document.getElementById('dcHeroShell');
+  const stage3d = document.getElementById('dcStage3d');
+  const stageScene = document.getElementById('dcStageScene');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  let activeIdx = 0;
+  let isPaused = false;
+  let cycleTimer = null;
+
+  function setPillar(idx) {
+    activeIdx = ((idx % PILLARS.length) + PILLARS.length) % PILLARS.length;
+    const p = PILLARS[activeIdx];
+    pods.forEach(pod => {
+      const on = pod.dataset.pillar === p.id;
+      pod.classList.toggle('is-active', on);
+      pod.setAttribute('aria-pressed', String(on));
+    });
+    tabs.forEach(tab => {
+      const on = tab.dataset.pillar === p.id;
+      tab.classList.toggle('is-active', on);
+      tab.setAttribute('aria-selected', String(on));
+    });
+    if (spotTag) spotTag.textContent = p.tag;
+    if (spotText) spotText.textContent = p.text;
+    if (spotLink) {
+      spotLink.textContent = p.cta;
+      spotLink.setAttribute('href', p.href);
+    }
+  }
+
+  function startCycle() {
+    if (cycleTimer) clearInterval(cycleTimer);
+    if (isPaused || reducedMotion.matches) return;
+    cycleTimer = setInterval(() => setPillar(activeIdx + 1), 5200);
+  }
+  function stopCycle() {
+    if (cycleTimer) clearInterval(cycleTimer);
+    cycleTimer = null;
+  }
+
+  pods.forEach(pod => {
+    const idx = PILLARS.findIndex(p => p.id === pod.dataset.pillar);
+    pod.addEventListener('click', () => { setPillar(idx); startCycle(); });
+    pod.addEventListener('mouseenter', () => { setPillar(idx); stopCycle(); });
+    pod.addEventListener('mouseleave', () => { if (!isPaused) startCycle(); });
+    pod.addEventListener('mousemove', (e) => {
+      const r = pod.getBoundingClientRect();
+      pod.style.setProperty('--pod-mx', ((e.clientX - r.left) / r.width * 100).toFixed(1) + '%');
+      pod.style.setProperty('--pod-my', ((e.clientY - r.top) / r.height * 100).toFixed(1) + '%');
+    });
+  });
+
+  tabs.forEach(tab => {
+    const idx = PILLARS.findIndex(p => p.id === tab.dataset.pillar);
+    tab.addEventListener('click', () => { setPillar(idx); startCycle(); });
+  });
+
+  prevBtn?.addEventListener('click', () => { setPillar(activeIdx - 1); startCycle(); });
+  nextBtn?.addEventListener('click', () => { setPillar(activeIdx + 1); startCycle(); });
+  pauseBtn?.addEventListener('click', () => {
+    isPaused = !isPaused;
+    pauseBtn.setAttribute('aria-pressed', String(isPaused));
+    pauseBtn.setAttribute('aria-label', isPaused ? 'Resume auto-rotation' : 'Pause auto-rotation');
+    if (pauseIcon) pauseIcon.style.display = isPaused ? 'none' : 'block';
+    if (playIcon) playIcon.style.display = isPaused ? 'block' : 'none';
+    if (isPaused) stopCycle(); else startCycle();
+  });
+
+  /* 3. Mouse-Following 3D Stage Tilt & Shell Specular Halo */
+  let targetRX = 0, targetRY = 0, curRX = 0, curRY = 0;
+  if (shell) {
+    shell.addEventListener('mousemove', (e) => {
+      const r = shell.getBoundingClientRect();
+      const nx = (e.clientX - r.left) / r.width;
+      const ny = (e.clientY - r.top) / r.height;
+      shell.style.setProperty('--mx', (nx * 100).toFixed(1) + '%');
+      shell.style.setProperty('--my', (ny * 100).toFixed(1) + '%');
+      if (!reducedMotion.matches && window.innerWidth > 920) {
+        targetRY = (nx - 0.58) * 11;
+        targetRX = (0.5 - ny) * 8;
+      }
+    });
+    shell.addEventListener('mouseleave', () => { targetRX = 0; targetRY = 0; });
+  }
+
+  /* 4. Live 60fps Canvas Orbital Energy Streams & Holographic Sparks */
+  const canvas = document.getElementById('dcEnergyCanvas');
+  const coreHub = document.getElementById('dcCoreHub');
+  const ctx = canvas ? canvas.getContext('2d') : null;
+  const sparks = Array.from({ length: 34 }, () => ({
+    x: Math.random(),
+    y: Math.random(),
+    r: 0.7 + Math.random() * 1.8,
+    vy: 0.00018 + Math.random() * 0.00038,
+    vx: (Math.random() - 0.5) * 0.00022,
+    phase: Math.random() * Math.PI * 2,
+    gold: Math.random() > 0.55
+  }));
+
+  function resizeCanvas() {
+    if (!canvas || !shell) return;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = shell.clientWidth;
+    const h = shell.clientHeight;
+    canvas.width = Math.round(w * dpr);
+    canvas.height = Math.round(h * dpr);
+    if (ctx) ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  resizeCanvas();
+  window.addEventListener('resize', resizeCanvas, { passive: true });
+
+  function drawFrame(ts) {
+    const t = ts * 0.001;
+    if (stageScene && window.innerWidth > 920 && !reducedMotion.matches) {
+      curRX += (targetRX - curRX) * 0.08;
+      curRY += (targetRY - curRY) * 0.08;
+      stageScene.style.transform = `rotateX(${curRX.toFixed(2)}deg) rotateY(${curRY.toFixed(2)}deg)`;
+    }
+
+    if (ctx && canvas && shell) {
+      const w = shell.clientWidth;
+      const h = shell.clientHeight;
+      ctx.clearRect(0, 0, w, h);
+      const isLight = document.documentElement.dataset.theme === 'light';
+
+      /* Draw glowing curved conduits from Dreams Cloud Core to all 4 floating pods */
+      if (coreHub && window.innerWidth > 920) {
+        const sr = shell.getBoundingClientRect();
+        const cr = coreHub.getBoundingClientRect();
+        const cx = cr.left - sr.left + cr.width * 0.5;
+        const cy = cr.top - sr.top + cr.height * 0.62;
+
+        pods.forEach((pod, idx) => {
+          const pr = pod.getBoundingClientRect();
+          const px = pr.left - sr.left + pr.width * 0.5;
+          const py = pr.top - sr.top + pr.height * 0.5;
+          const active = idx === activeIdx;
+          const mx = (cx + px) * 0.5;
+          const my = (cy + py) * 0.5 + (py < cy ? -32 : 32);
+          const [r, g, b] = PILLARS[idx].rgb;
+
+          /* Outer glow beam */
+          ctx.save();
+          ctx.beginPath();
+          ctx.moveTo(cx, cy);
+          ctx.quadraticCurveTo(mx, my, px, py);
+          ctx.strokeStyle = active
+            ? (isLight ? 'rgba(224, 152, 16, 0.58)' : 'rgba(255, 211, 107, 0.62)')
+            : (isLight ? `rgba(12, 134, 186, 0.24)` : `rgba(${r}, ${g}, ${b}, 0.22)`);
+          ctx.lineWidth = active ? 3.2 : 1.5;
+          ctx.shadowBlur = active ? 16 : 8;
+          ctx.shadowColor = active ? 'rgba(255, 200, 61, 0.75)' : `rgba(${r}, ${g}, ${b}, 0.5)`;
+          ctx.stroke();
+          ctx.restore();
+
+          /* Animated plasma energy packet travelling along curve */
+          const speed = active ? 0.42 : 0.22;
+          const u = (t * speed + idx * 0.27) % 1;
+          const inv = 1 - u;
+          const bx = inv * inv * cx + 2 * inv * u * mx + u * u * px;
+          const by = inv * inv * cy + 2 * inv * u * my + u * u * py;
+
+          ctx.save();
+          ctx.beginPath();
+          ctx.arc(bx, by, active ? 4.2 : 2.5, 0, Math.PI * 2);
+          ctx.fillStyle = active ? '#FFF5C2' : `rgba(${r}, ${g}, ${b}, 0.9)`;
+          ctx.shadowBlur = active ? 18 : 10;
+          ctx.shadowColor = active ? '#FFC83D' : `rgb(${r}, ${g}, ${b})`;
+          ctx.fill();
+          ctx.restore();
+        });
+      }
+
+      /* Subtle drifting holographic light motes */
+      sparks.forEach(s => {
+        s.y -= s.vy;
+        s.x += s.vx;
+        if (s.y < -0.02) { s.y = 1.02; s.x = Math.random(); }
+        if (s.x < 0) s.x = 1;
+        if (s.x > 1) s.x = 0;
+        const a = (0.28 + 0.45 * Math.sin(t * 2.2 + s.phase)) * (isLight ? 0.52 : 0.72);
+        ctx.fillStyle = s.gold
+          ? (isLight ? `rgba(216, 148, 18, ${a})` : `rgba(255, 214, 102, ${a})`)
+          : (isLight ? `rgba(0, 152, 198, ${a})` : `rgba(88, 228, 255, ${a})`);
+        ctx.beginPath();
+        ctx.arc(s.x * w, s.y * h, s.r, 0, Math.PI * 2);
+        ctx.fill();
+      });
+    }
+
+    if (!reducedMotion.matches) requestAnimationFrame(drawFrame);
+  }
+  setPillar(0);
+  startCycle();
+  if (!reducedMotion.matches) requestAnimationFrame(drawFrame);
+
+  /* 5. Preserved 10-Tool Visual Showcase Modal */
+  const TOOLS = [
+    { img: '/bundle/assets/ai-genies-hero.jpg', title: 'AI Genies', tag: 'YOUR AI GROWTH TEAM', desc: 'Five specialist AI teammates that prospect, sell, onboard, and coach — working 24/7.' },
+    { img: '/bundle/assets/claude-cowork-carousel.jpg', title: 'Claude Co-Work', tag: 'YOUR COMMAND CENTER', desc: 'One screen that runs your whole business, with AI doing the work behind it.' },
+    { img: '/bundle/assets/dreams-cloud-crm-carousel.jpg', title: 'Dreams Cloud CRM', tag: 'MANAGE · AUTOMATE · GROW', desc: 'Pipeline, follow-ups, funnels and reporting — the brain of your business.' },
+    { img: '/bundle/assets/ai-genie-database-carousel.jpg', title: 'AI Genie Database', tag: 'BUILD YOUR LIST', desc: 'Turn your contacts, LinkedIn and Gmail into one live, active pipeline.' },
+    { img: '/bundle/assets/dreams-partner-program-carousel.jpg', title: 'Dreams Partner Program', tag: 'MULTIPLY REACH & REVENUE', desc: 'Strategic alliances that pay you recurring income for every business you touch.' },
+    { img: '/bundle/assets/engager-pro-carousel.jpg', title: 'Engager Pro', tag: 'AI DM AUTOMATION', desc: '10–50 warm Facebook & LinkedIn conversations a day — fully on autopilot.' },
+    { img: '/bundle/assets/sales-connector-carousel.jpg', title: 'Sales Connector', tag: 'FIND · VERIFY · FOLLOW UP', desc: 'Ideal LinkedIn prospects with 97% verified emails and multi-step sequences.' },
+    { img: '/bundle/assets/ai-assistant-carousel.jpg', title: 'AI Assistant', tag: 'BOT + VOICE · 24/7', desc: 'Qualifies leads and books appointments around the clock — even at 2 a.m.' },
+    { img: '/bundle/assets/social-media-carousel.jpg', title: 'Social Media', tag: 'POST SMARTER, GROW EVERYWHERE', desc: 'Schedule and auto-post across every network from one dashboard.' },
+    { img: '/bundle/assets/craigslist-recruiting-carousel.jpg', title: 'Craigslist Recruiting', tag: 'ATTRACT ACTION-TAKERS', desc: 'A proven posting system that recruits your team on autopilot.' }
+  ];
+  const modal = document.getElementById('dcToolsModal');
+  const modalImg = document.getElementById('dcModalImg');
+  const modalTag = document.getElementById('dcModalTag');
+  const modalName = document.getElementById('dcModalName');
+  const modalDesc = document.getElementById('dcModalDesc');
+  const modalCounter = document.getElementById('dcModalCounter');
+  const modalThumbs = document.getElementById('dcModalThumbs');
+  let mIdx = 0;
+
+  function renderModal(n) {
+    mIdx = ((n % TOOLS.length) + TOOLS.length) % TOOLS.length;
+    const item = TOOLS[mIdx];
+    if (modalImg) { modalImg.src = item.img; modalImg.alt = item.title; }
+    if (modalTag) modalTag.textContent = item.tag;
+    if (modalName) modalName.textContent = item.title;
+    if (modalDesc) modalDesc.textContent = item.desc;
+    if (modalCounter) modalCounter.textContent = `${String(mIdx + 1).padStart(2, '0')} / ${TOOLS.length}`;
+    modalThumbs?.querySelectorAll('.dc-modal-thumb').forEach((b, i) => b.classList.toggle('is-active', i === mIdx));
+  }
+  function openModal(start = 0) {
+    if (!modal) return;
+    renderModal(start);
+    modal.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal() {
+    if (!modal) return;
+    modal.classList.remove('is-open');
+    document.body.style.overflow = '';
+  }
+
+  if (modalThumbs) {
+    TOOLS.forEach((item, i) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'dc-modal-thumb' + (i === 0 ? ' is-active' : '');
+      b.textContent = item.title;
+      b.addEventListener('click', () => renderModal(i));
+      modalThumbs.appendChild(b);
+    });
+  }
+  document.getElementById('dcOpenGalleryBtn')?.addEventListener('click', () => openModal(0));
+  coreHub?.addEventListener('click', () => openModal(0));
+  coreHub?.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openModal(0); } });
+  document.getElementById('dcCloseModalBtn')?.addEventListener('click', closeModal);
+  document.getElementById('dcModalPrev')?.addEventListener('click', () => renderModal(mIdx - 1));
+  document.getElementById('dcModalNext')?.addEventListener('click', () => renderModal(mIdx + 1));
+  modal?.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+  window.addEventListener('keydown', (e) => {
+    if (!modal?.classList.contains('is-open')) return;
+    if (e.key === 'Escape') closeModal();
+    if (e.key === 'ArrowLeft') renderModal(mIdx - 1);
+    if (e.key === 'ArrowRight') renderModal(mIdx + 1);
+  });
+
+  /* 6. Auto-hide floating .page-rail while viewing the hero on <1440px screens */
+  function syncHeroRail() {
+    document.body.classList.toggle('dc-hero-in-view', window.scrollY < 260);
+  }
+  syncHeroRail();
+  window.addEventListener('scroll', syncHeroRail, { passive: true });
 })();
 </script>
 <script>
