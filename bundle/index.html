@@ -2339,7 +2339,7 @@ html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-ctrl:hover {
   align-items: center;
   gap: 7px;
   cursor: pointer;
-  transition: all .22s ease;
+  transition: background .2s ease, border-color .2s ease, box-shadow .2s ease;
   white-space: nowrap;
 }
 .dc-dock-tab svg {
@@ -2361,23 +2361,30 @@ html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-ctrl:hover {
 .dc-dock-tab.is-active svg {
   color: #FFE48A;
 }
-html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-tab {
-  color: #102B4D;
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-tab,
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-tab span {
+  color: #102B4D !important;
+  -webkit-text-fill-color: #102B4D !important;
 }
 html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-tab svg {
-  color: #1862B0;
+  color: #1862B0 !important;
 }
 html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-tab:hover {
   background: rgba(24, 98, 176, .08);
 }
 html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-tab.is-active {
-  color: #FFFFFF;
-  border-color: rgba(102, 204, 255, .75);
-  background: linear-gradient(135deg, #0D5FD6 0%, #073B8F 100%);
-  box-shadow: 0 6px 18px rgba(13, 95, 214, .36), inset 0 1px 0 rgba(168, 232, 255, .48);
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+  border-color: rgba(102, 204, 255, .75) !important;
+  background: linear-gradient(135deg, #0D5FD6 0%, #073B8F 100%) !important;
+  box-shadow: 0 6px 18px rgba(13, 95, 214, .36), inset 0 1px 0 rgba(168, 232, 255, .48) !important;
+}
+html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-tab.is-active span {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
 }
 html[data-theme="light"] body[data-lab-route="bundle"] .dc-dock-tab.is-active svg {
-  color: #FFE07D;
+  color: #FFE07D !important;
 }
 
 .dc-dock-sep {
