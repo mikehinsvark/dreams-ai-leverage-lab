@@ -2743,6 +2743,56 @@ html[data-theme="light"] body[data-lab-route="bundle"] .dc-modal-thumb.is-active
   .dc-stage-scene { transform: none !important; }
 }
   </style>
+<style id="bundle-clips-styles">
+/* Give CLIPs the two remaining columns beside Agency Automation. */
+.products-grid:has(#smart-clips) { container-type:inline-size; }
+#smart-clips {
+  position:relative; isolation:isolate; overflow:hidden; border-radius:18px;
+  scroll-margin-top:122px; display:flex; align-items:center;
+  padding:clamp(19px,2.3cqi,26px); color:#f7fbff;
+  background:linear-gradient(118deg,#061e38 0%,#0d1836 49%,#211844 100%);
+  border:1px solid #548fc3; box-shadow:0 9px 26px #03081b30,inset 0 1px #91faff30;
+  transition:box-shadow .2s,border-color .2s;
+}
+#smart-clips img {
+  display:block; pointer-events:none; position:absolute; z-index:-2;
+  width:49%; height:auto; right:0; top:50%; transform:translateY(-50%);
+  mask-image:linear-gradient(90deg,transparent,#000 18%,#000 86%,transparent),linear-gradient(transparent,#000 14%,#000 85%,transparent);
+  mask-composite:intersect;
+}
+#smart-clips::before {
+  content:''; position:absolute; inset:0; pointer-events:none; z-index:-1;
+  background:radial-gradient(240px circle at var(--cx,20%) var(--cy,0%),#33dfff25,transparent);
+}
+#smart-clips:is(:hover,:focus-within) { border-color:#59e2ff; box-shadow:0 5px 26px #159de543; }
+#smart-clips .clips-content { max-width:55%; }
+#smart-clips .clips-included { color:#78e9ff; font:700 10.5px/1.5 var(--font-body); text-transform:uppercase; letter-spacing:.105em; }
+#smart-clips h3 { margin:7px 0; font:800 clamp(22px,2.6cqi,29px)/1.14 var(--font-head); letter-spacing:-.04em; color:#fff; }
+#smart-clips p { margin:0 0 16px; font:400 14px/1.52 var(--font-body); color:#d6e4f6; }
+#smart-clips a {
+  display:inline-flex; align-items:center; justify-content:center; gap:10px;
+  border-radius:24px; padding:0 17px; min-height:44px; text-decoration:none;
+  font:700 13px var(--font-head); background:linear-gradient(#ffea97,#ffc348); color:#09172b;
+}
+#smart-clips a::after { content:''; position:absolute; inset:0; border-radius:18px; }
+#smart-clips a:focus-visible, #clips-control :focus-visible { outline:3px solid #49ceff; outline-offset:4px; }
+#smart-clips:hover a { filter:none; background:#ffe294; }
+@container (min-width:576px) { #smart-clips { grid-column:span 2; } }
+@container (max-width:575.99px) {
+  #smart-clips { padding:166px 48px 20px 18px; }
+  #smart-clips h3 { font-size:clamp(20px,6.1cqi,23px); }
+  #smart-clips img { top:0; left:46%; transform:translateX(-50%); width:min(96%,300px); }
+  #smart-clips .clips-content { max-width:100%; }
+}
+#clips-control { border-color:rgb(var(--tool-rgb) / .6); background:linear-gradient(105deg,#171737,#071329 85%); }
+#clips-control .tool-icon, #clips-control .tool-plan, #clips-control .tool-switch[aria-checked="true"] { color:var(--tool-accent); }
+#clips-control::before, #clips-control .tool-switch[aria-checked="true"] .switch-knob { background:var(--tool-accent); }
+#clips-control .tool-name a { color:inherit; text-decoration:none; }
+#clips-control .tool-name a:hover { text-decoration:underline; text-underline-offset:3px; }
+#clips-control .tool-name a span { color:var(--tool-accent); }
+html[data-theme="light"] #clips-control { background:linear-gradient(110deg,#f1edff,#fff 85%); }
+@media (prefers-reduced-motion:reduce) { #smart-clips { transition:none; } }
+</style>
 <link rel="stylesheet" href="/bundle/media/player.css">
 </head>
 <body id="top" data-lab-route="bundle">
@@ -3079,6 +3129,15 @@ html[data-theme="light"] body[data-lab-route="bundle"] .dc-modal-thumb.is-active
   <div class="prod-desc">Workflows, campaigns &amp; reporting that run themselves.</div>
   <div class="prod-features"><div class="prod-feat">Automate the busywork</div><div class="prod-feat">Campaign management in one place</div><div class="prod-feat">Real-time reporting</div><div class="prod-feat">Scale without more headcount</div></div>
 </div>
+<article id="smart-clips" aria-labelledby="clips-heading">
+  <img src="/bundle/assets/hero-pod-smart-clips.webp" width="760" height="428" alt="" loading="lazy">
+  <div class="clips-content">
+    <div class="clips-included">Included in the Dreams Cloud Bundle</div>
+    <h3 id="clips-heading">Dreams Smart CLIPs</h3>
+    <p>Share a personalized presentation with one link. Prospects can request a meeting or answer questions that guide your AI follow-up.</p>
+    <a href="https://dreamsclips.com/?refid=AA0233" target="_blank" rel="noopener noreferrer">Explore Smart CLIPs <span aria-hidden="true">↗</span></a>
+  </div>
+</article>
   </div>
   <div class="products-grid" style="margin-top:16px;">
     <div class="prod-card green reveal">
@@ -3100,6 +3159,16 @@ html[data-theme="light"] body[data-lab-route="bundle"] .dc-modal-thumb.is-active
       </div>
 
       <div class="tool-switchboard" aria-describedby="activation-note">
+        <article id="clips-control" class="tool-row is-violet" data-tool="Dreams Smart CLIPs">
+          <div class="tool-icon" aria-hidden="true">
+            <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m10 8 6 4-6 4z" fill="currentColor" stroke="none"/></svg>
+          </div>
+          <div class="tool-copy">
+            <div class="tool-name-line"><h3 class="tool-name"><a href="https://dreamsclips.com/?refid=AA0233" target="_blank" rel="noopener noreferrer">Dreams Smart CLIPs <span aria-hidden="true">↗</span></a></h3><span class="tool-plan">Interactive presentations</span></div>
+            <p class="tool-desc">Personalizes your offer and collects prospect answers for AI follow-up.</p>
+          </div>
+          <button class="tool-switch" type="button" role="switch" aria-checked="true" aria-label="Dreams Smart CLIPs on"><span class="switch-state">ON</span><span class="switch-knob" aria-hidden="true"></span></button>
+        </article>
         <article class="tool-row is-cyan" data-tool="Dreams Cloud CRM">
           <div class="tool-icon" aria-hidden="true">🧠</div>
           <div class="tool-copy"><div class="tool-name-line"><h3 class="tool-name">Dreams Cloud CRM</h3><span class="tool-plan">Command Center</span></div><p class="tool-desc">Centralizes contacts, pipeline, calendars, conversations, and reporting.</p></div>
@@ -3138,7 +3207,7 @@ html[data-theme="light"] body[data-lab-route="bundle"] .dc-modal-thumb.is-active
       </div>
 
       <div class="activation-readout" aria-live="polite">
-        <div class="activation-status"><div class="active-count" id="activeCount">7/7</div><div class="active-copy" id="activeCopy">Systems illuminated</div></div>
+        <div class="activation-status"><div class="active-count" id="activeCount">8/8</div><div class="active-copy" id="activeCopy">Systems illuminated</div></div>
         <div class="activation-metrics">
           <div class="activation-metric"><strong>5</strong><span>Specialist AI Genies</span></div>
           <div class="activation-metric"><strong>24/7</strong><span>Prospect coverage</span></div>
@@ -3243,6 +3312,7 @@ html[data-theme="light"] body[data-lab-route="bundle"] .dc-modal-thumb.is-active
     <button class="rail-dot" type="button" role="listitem" data-target="why" data-label="Why" aria-label="Go to why agents stay stuck"></button>
     <button class="rail-dot" type="button" role="listitem" data-target="jobs" data-label="Three jobs" aria-label="Go to the three jobs"></button>
     <button class="rail-dot" type="button" role="listitem" data-target="tools" data-label="Tools" aria-label="Go to every tool"></button>
+    <button class="rail-dot" type="button" role="listitem" data-target="smart-clips" data-label="Smart CLIPs" aria-label="Go to Dreams Smart CLIPs"></button>
     <button class="rail-dot" type="button" role="listitem" data-target="activate" data-label="Activate" aria-label="Go to the toolkit activation console"></button>
     <button class="rail-dot" type="button" role="listitem" data-target="math" data-label="The math" aria-label="Go to the value math"></button>
     <button class="rail-dot" type="button" role="listitem" data-target="commit" data-label="Get started" aria-label="Go to the bundle offer"></button>
@@ -3274,6 +3344,19 @@ const cio = new IntersectionObserver((entries) => {
 document.querySelectorAll('[data-count]').forEach(el => cio.observe(el));
 </script>
 <script>
+const clipsCard = document.getElementById('smart-clips');
+if (matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches) {
+  clipsCard.addEventListener('pointermove', event => {
+    const rect = clipsCard.getBoundingClientRect();
+    clipsCard.style.setProperty('--cx', `${event.clientX - rect.left}px`);
+    clipsCard.style.setProperty('--cy', `${event.clientY - rect.top}px`);
+  });
+  clipsCard.addEventListener('pointerleave', () => {
+    clipsCard.style.removeProperty('--cx');
+    clipsCard.style.removeProperty('--cy');
+  });
+}
+
 const activationSwitches = Array.from(document.querySelectorAll('.tool-switch'));
 const activeCount = document.getElementById('activeCount');
 const activeCopy = document.getElementById('activeCopy');
@@ -3356,7 +3439,7 @@ updateActivationReadout();
       tag: 'AI SMART CLIPS',
       text: 'Interactive video presentations that educate prospects, guide high-trust conversations & move deals forward 24/7.',
       cta: 'See Smart CLIPs →',
-      href: '#infographics',
+      href: '#smart-clips',
       rgb: [179, 136, 255]
     }
   ];
@@ -3672,10 +3755,11 @@ function setActiveRailSection(index, syncHash = false) {
 
 function currentRailSection() {
   if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 8) return railSections.length - 1;
-  const marker = window.scrollY + Math.max(92, Math.min(124, window.innerHeight * .14));
+  // The hero and tools grid have different offset parents. Compare viewport positions instead.
+  const marker = 138;
   let index = 0;
   railSections.forEach((item, itemIndex) => {
-    if (item.target.offsetTop <= marker) index = itemIndex;
+    if (item.target.getBoundingClientRect().top <= marker) index = itemIndex;
   });
   return index;
 }
