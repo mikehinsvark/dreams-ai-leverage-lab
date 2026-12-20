@@ -2743,6 +2743,7 @@ html[data-theme="light"] body[data-lab-route="bundle"] .dc-modal-thumb.is-active
   .dc-stage-scene { transform: none !important; }
 }
   </style>
+<link rel="stylesheet" href="/bundle/media/player.css">
 </head>
 <body id="top" data-lab-route="bundle">
     <script>
@@ -3707,5 +3708,28 @@ window.addEventListener('resize', updateRailFromScroll, { passive: true });
 setActiveRailSection(currentRailSection(), false);
 </script>
     
+<aside id="bundle-media" aria-label="Agency Bundle resources">
+  <a id="bundle-watch" href="/bundle/media/send-me-something.mp4" aria-label="Watch video: Send Me Something, 6 minutes" aria-haspopup="dialog" aria-controls="bundle-cinema">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9 7.7a.6.6 0 0 1 1-.5l6.5 4.3a.6.6 0 0 1 0 1L10 16.8a.6.6 0 0 1-1-.5Z"/></svg>
+    <span>Watch Video</span><small>6:00</small>
+  </a>
+  <a id="bundle-pdf" href="/bundle/media/Dreams-Cloud-Agency-Bundle-2027.pdf" download="Dreams-Cloud-Agency-Bundle-2027.pdf" aria-label="Download brochure, 14-page PDF" title="Download the 14-page brochure (PDF, 18 MB)">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+    <span>Download Brochure</span>
+  </a>
+</aside>
+<dialog id="bundle-cinema" aria-labelledby="bundle-film-title">
+  <div class="bundle-film-bar">
+    <h2 id="bundle-film-title">Send Me Something</h2>
+    <button type="button" aria-label="Close video" autofocus>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <video controls playsinline preload="none" aria-label="Send Me Something, Dreams Cloud Agency Bundle 2027">
+    <track kind="captions" src="/bundle/media/send-me-something.en.vtt" srclang="en" label="English">
+  </video>
+  <p hidden>Having trouble playing the film? <a href="/bundle/media/send-me-something.mp4" target="_blank" rel="noopener">Open the video directly</a></p>
+</dialog>
+<script src="/bundle/media/player.js" defer></script>
   </body>
 </html>
